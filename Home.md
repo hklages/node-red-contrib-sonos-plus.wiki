@@ -1,1 +1,20 @@
-Welcome to the node-red-contrib-sonos-plus wiki!
+# SONOS PLAYER CONCEPT
+
+**SONOS Player** may either(!) play a **stream** (continuously playing) from **radio stations** or **songs** (also named tracks) from the **SONOS queue** (an ordered list of songs). 
+
+As sources for both types, there are **Music Libraries** and so-called **services** like TuneIn, Amazon, Spotify, Deezer, etc. MusicLibary is a collection of songs, usually hosted on a NAS server or PC in the network. It has to be set up in the SONOS app settings.
+
+Radio station versus SONOS queue:
+- A Radio station is typically chosen from TuneIn or Spotify, Amazon, etc but you can also specify the stream resource.  When chosen it starts to play.
+
+- Only a non-empty SONOS queue can be activated. There are two modes: normal and shuffle. The SONOS queue can be filled by inserting songs from a playlist, album or even by inserting songs step by step. There are commands to flush the queue, reorder the sequence, delete ranges, ...    
+
+**TuneIn radio id** is the radio identifier. It usually looks like "s24896" - leading "s" and digits.
+
+**SONOS playlists** can easily be created with the SONOS app (e. g. save current queue) and are stored at SONOS.
+
+**My Sonos** contains shortcuts to different sources and is grouped into Stations, Playlists, Album, Songs and My Music Library. 
+
+SONOS players may be **grouped** together (forming a **Zone**) to play the same song/stream in synch. In each group, there is exactly one **leading player**. Several commands (play, stop, activate queue, radio, .. )  will impact all group members when having been send to the leading player. Other commands are only SONOS player specific e. g. mute, volume, ...
+
+
