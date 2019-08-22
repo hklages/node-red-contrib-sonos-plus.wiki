@@ -11,7 +11,7 @@ Radio station versus SONOS queue:
 
 **TuneIn radio id** is the radio identifier. It usually looks like "s24896" - leading "s" and digits.
 
-**Sonos playlists** can easily be created with the SONOS app (e. g. save current queue) and stored.
+**SONOS playlists** can easily be created with the SONOS app (e. g. save current queue) and are stored at SONOS.
 
 **My SONOS** contains shortcuts to different sources and is grouped into Radio stations, Playlists, Album, Songs and My Library. The radio stations are sorted alphabetically.
 
