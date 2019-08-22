@@ -13,7 +13,7 @@ Radio station versus SONOS queue:
 
 **SONOS playlists** can easily be created with the SONOS app (e. g. save current queue) and are stored at SONOS.
 
-**My SONOS** contains shortcuts to different sources and is grouped into Radio stations, Playlists, Album, Songs and My Library. The radio stations are sorted alphabetically.
+**My Sonos** contains shortcuts to different sources and is grouped into Stations, Playlists, Album, Songs and My Music Library. 
 
 SONOS players may be **grouped** together (forming a **Zone**) to play the same song/stream in synch. In each group, there is exactly one **leading player**. Several commands (play, stop, activate queue, radio, .. )  will impact all group members when having been send to the leading player. Other commands are only SONOS player specific e. g. mute, volume, ...
 
