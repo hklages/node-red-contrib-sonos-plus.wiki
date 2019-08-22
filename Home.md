@@ -1,6 +1,6 @@
 # RECOMMENDATIONS
 1. Assign a static IP address (in your router) to your SONOS player and use that in the configuration node
-2. For queue commands please check that queue is not empty
+2. For all SONOS queue related commands (next_song, previous_song, activate_queue please check that the SONOS queue is not empty
 3. Use My Sonos to store your favorite SONOS playlists and stations
 
 # HINTS
