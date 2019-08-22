@@ -1,7 +1,8 @@
 # SONOS PLAYER CONCEPT
 
-**SONOS Player** may either(!) play a **stream** (continuously playing) from **radio stations** or **songs** (also named tracks) from the **SONOS queue** (an ordered list of songs). As sources for both types, there are **Music Libraries** and so-called **services** like TuneIn, Amazon, Spotify, Deezer, ... 
-MusicLibary is a collection of songs, usually hosted on a NAS server or PC in the network. 
+**SONOS Player** may either(!) play a **stream** (continuously playing) from **radio stations** or **songs** (also named tracks) from the **SONOS queue** (an ordered list of songs). 
+
+As sources for both types, there are **Music Libraries** and so-called **services** like TuneIn, Amazon, Spotify, Deezer, ... MusicLibary is a collection of songs, usually hosted on a NAS server or PC in the network. 
 
 Radio station versus SONOS queue:
 - A Radio station is typically chosen from TuneIn or Spotify, Amazon, ... but you can also specify the stream resource.  When chosen it starts to play.
