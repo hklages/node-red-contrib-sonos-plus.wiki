@@ -1,6 +1,7 @@
 # SONOS PLAYER CONCEPT
 
 **SONOS Player** may either(!) play a **stream** (continuously playing) from **radio stations** or **songs** (also named tracks) from the **SONOS queue** (an ordered list of songs). As sources for both types, there are **Music Libraries** and so-called **services** like TuneIn, Amazon, Spotify, Deezer, ... 
+MusicLibary is a collection of songs, usually hosted on a NAS server or PC in the network. 
 
 Radio station versus SONOS queue:
 - A Radio station is typically chosen from TuneIn or Spotify, Amazon, ... but you can also specify the stream resource.  When chosen it starts to play.
@@ -8,8 +9,6 @@ Radio station versus SONOS queue:
 - Only a non-empty SONOS queue can be activated. There are two modes: normal and shuffle. The SONOS queue can be filled by inserting songs from a playlist, album or even by inserting songs step by step. There are commands to flush the queue, reorder the sequence, delete ranges, ...    
 
 **TuneIn radio id** is the radio identifier. It usually looks like "s24896" - leading "s" and digits.
-
-**MusicLibary** is a collection of songs, usually hosted on a NAS server or PC in the network. 
 
 **Sonos playlists** can easily be created with the SONOS app (e. g. save current queue) and stored.
 
