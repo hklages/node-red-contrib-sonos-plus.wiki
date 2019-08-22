@@ -1,6 +1,6 @@
 # SONOS PLAYER CONCEPT
 
-**SONOS Player** may either(!) play a **stream** from **radio stations** or **songs** (also named tracks) from the **SONOS queue**.
+**SONOS Player** may either(!) play a **stream** from **radio stations** or **songs** (also named tracks) from the **SONOS queue**:
 - The radio station can be chosen from TuneIn or other services e. g. Amazon Prime, Amazon, Spotify, .... When chosen they start to play.
 - Before activating the queue mode the SONOS queue must have been filled with songs. This can be done by choosing songs from different sources (Album, single song) or through playlists and inserting them into the SONOS queue. The songs of the SONOS queue can be played in **normal* or **shuffle** order.
 
