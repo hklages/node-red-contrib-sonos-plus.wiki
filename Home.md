@@ -4,8 +4,14 @@
 3. Use My Sonos to store your favorite SONOS playlists and stations
 
 
+***
+
+
 # HINTS
 * For grouping, use the "get_basics" command in node "Get Status" to find out the name of the leading player. The name is in payload.sonosName
+
+
+***
 
 
 # SONOS PLAYER CONCEPT
