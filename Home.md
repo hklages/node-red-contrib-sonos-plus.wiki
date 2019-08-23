@@ -7,12 +7,6 @@
 ***
 
 
-## HINTS
-* For grouping, use the "get_basics" command in node "Get Status" to find out the name of the leading player. The name is in payload.sonosName
-
-
-***
-
 ## HOW TO
 
 ### Group SONOS player
