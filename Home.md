@@ -1,4 +1,4 @@
-# RECOMMENDATIONS
+## RECOMMENDATIONS
 1. Assign a static IP address (in your router) to your SONOS player and use that in the configuration node
 2. For all SONOS queue related commands (next_song, previous_song, activate_queue please check that the SONOS queue is not empty
 3. Use My Sonos to store your favorite SONOS playlists and stations
@@ -7,14 +7,22 @@
 ***
 
 
-# HINTS
+## HINTS
 * For grouping, use the "get_basics" command in node "Get Status" to find out the name of the leading player. The name is in payload.sonosName
 
 
 ***
 
+## HOW TO
 
-# SONOS PLAYER CONCEPT
+### Group SONOS player
+1. Inject payload `get_basics` to the "get status" node of the "lead player". Outgoing message provides its `sonosName`. 
+2. Inject payload `join_group` and the received name as topic to the "control player" node of the joining SONOS player node.
+
+### more coming
+
+
+## SONOS PLAYER CONCEPT
 
 **SONOS Player** may either(!) play a **stream** (continuously playing) from **radio stations** or **songs** (also named tracks) from the **SONOS queue** (an ordered list of songs). 
 
