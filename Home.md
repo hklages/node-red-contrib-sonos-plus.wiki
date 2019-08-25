@@ -5,6 +5,8 @@
 
 3. In settings.js file set your log level to "warn". To get more details about inside note processing set it to "debug".
 
+4. Read the SONOS Concepts paragraph to understand the difference between SONOS queue and streams. 
+
 ***
 
 ## HOW TO
