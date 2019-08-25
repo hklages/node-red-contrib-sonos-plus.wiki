@@ -20,7 +20,7 @@ Use the SONOS app to
 1. create your SONOS playlists - you can see them in My sonos, playlists
 2. insert them into the queue
 
-The queue can then activated, controlled with node-red-contrib-sonos-plus "manage queue" node. 
+The queue can then activated and controlled with node-red-contrib-sonos-plus "manage queue" node. 
 
 ### PLAY YOUR FAVORITE RADIO STATION
 Use the SONOS app to 
