@@ -30,7 +30,7 @@ These stations than can be easily activated with node-red-conrib-sonos-plus "man
 
 ***
 
-## SONOS PLAYER CONCEPT
+## SONOS PLAYER CONCEPT AND GLOSSAR
 
 **SONOS Player** may either(!) play a **stream** (continuously playing) from **radio stations** or **songs** (also named tracks) from the **SONOS queue** (an ordered list of songs). 
 
