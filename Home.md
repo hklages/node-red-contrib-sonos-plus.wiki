@@ -8,6 +8,7 @@
 4. Read the SONOS Concepts paragraph to understand the difference between SONOS queue and streams. 
 
 ***
+***
 
 ## HOW TO
 
@@ -28,8 +29,7 @@ Use the SONOS app to
 
 These stations than can be easily activated with node-red-conrib-sonos-plus "manage radio" node.
 
-
-
+***
 ***
 
 ## SONOS PLAYER CONCEPT
