@@ -1,4 +1,4 @@
-### ![#ff0000](https://placehold.it/14/ff0000?text=+)SONOS PLAYER, MODES and SOURCES
+### ![#3388FF](https://placehold.it/14/3388FF?text=+) SONOS PLAYER, MODES and SOURCES
 **SONOS Player** (Play:1, Play:3, Play:5, bean, ...)  may either(!) play  
 
 * continuously from a **stream** usually a radio station or 
