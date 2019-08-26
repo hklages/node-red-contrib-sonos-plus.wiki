@@ -31,6 +31,6 @@ The SONOS queue can be filled by inserting songs from a playlist, album or even 
 
 &nbsp;
 
-## ![#3388FF](https://placehold.it/18/3388FF?text=+) GROUPING
+## ![#3388FF](https://placehold.it/18/3388FF?text=+) GROUPING (ZONE) SONOS PLAYER
 SONOS players may be **grouped** together (forming a **Zone**) to play the same song/stream in synch. In each group, there is exactly one **leading player**. Several commands (play, stop, activate queue, radio, .. )  will impact all group members when having been send to the leading player. Other commands are only SONOS player specific e. g. mute, volume, ...
 
