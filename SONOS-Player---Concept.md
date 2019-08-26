@@ -1,10 +1,17 @@
 
-**SONOS Player** may either(!) play  
+**SONOS Player** (Play:1, Play:3, Play:5, bean, ...)  may either(!) play  
+
 * continuously from a **stream** usually a **radio station** or 
+
 * **song by song** (also named tracks) from the **SONOS queue** (an ordered list of songs). 
 
-As sources for both types, there are **Music Libraries** and so-called **Music services** like TuneIn, Amazon, Spotify, Deezer, etc. Except for TuneIn the other music services have to be added in the SONOS app. 
-MusicLibary is a collection of songs, usually hosted on a NAS server or PC in the network. Music libraries have to be set up in the SONOS app with "manage music libraries".   
+As sources for both types, there are 
+
+* **Music Libraries**, a collection of songs, usually hosted on a NAS server or PC in the network. Music libraries have to be set up in the SONOS app with "manage music libraries".   
+
+* so-called **Music services** like TuneIn, Amazon, Spotify, Deezer, etc. Except for TuneIn the other music services have to be added in the SONOS app. 
+
+* other sources like TV-in, Music on the smartphone. 
 
 Stream versus SONOS queue:
 * A stram is typically chosen from TuneIn or Spotify, Amazon, etc but you can also specify the stream uri resource.  When chosen it starts to play.
