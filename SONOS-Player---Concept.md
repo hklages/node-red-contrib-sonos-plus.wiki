@@ -5,8 +5,6 @@
 
 * song by song (also named tracks) from the **SONOS queue** (an ordered list of songs). 
 
-&nbsp;
-
 As sources for both types, there are 
 
 * **Music Libraries**, a collection of songs, usually hosted on a NAS server or PC in the network. Music libraries have to be set up in the SONOS app with "manage music libraries".   
