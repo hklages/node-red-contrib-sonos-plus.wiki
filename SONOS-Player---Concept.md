@@ -3,7 +3,7 @@
 * continuously from a **stream** usually a **radio station** or 
 * **song by song** (also named tracks) from the **SONOS queue** (an ordered list of songs). 
 
-As sources for both types, there are **Music Libraries** and so-called **services** like TuneIn, Amazon, Spotify, Deezer, etc. MusicLibary is a collection of songs, usually hosted on a NAS server or PC in the network. It has to be set up in the SONOS app settings.
+As sources for both types, there are **Music Libraries** and so-called **services** like TuneIn, Amazon, Spotify, Deezer, etc. MusicLibary is a collection of songs, usually hosted on a NAS server or PC in the network. They have to be set up in the SONOS app with "manage music libraries" or with "add music service"  
 
 Radio station versus SONOS queue:
 - A Radio station is typically chosen from TuneIn or Spotify, Amazon, etc but you can also specify the stream resource.  When chosen it starts to play.
