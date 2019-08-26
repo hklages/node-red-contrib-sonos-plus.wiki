@@ -1,7 +1,7 @@
 
 **SONOS Player** may either(!) play  
-* **stream** (continuously playing) from **radio stations** or 
-* **songs** (also named tracks) from the **SONOS queue** (an ordered list of songs). 
+* continuously from a stream usually a **radio stations** or 
+* **song by song** (also named tracks) from the **SONOS queue** (an ordered list of songs). 
 
 As sources for both types, there are **Music Libraries** and so-called **services** like TuneIn, Amazon, Spotify, Deezer, etc. MusicLibary is a collection of songs, usually hosted on a NAS server or PC in the network. It has to be set up in the SONOS app settings.
 
