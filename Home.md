@@ -28,5 +28,9 @@ Use the SONOS app to
 
 These stations than can be easily activated with node-red-conrib-sonos-plus "manage radio" node.
 
+## EXAMPLES
+[Examples](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Examples)
+
+## SONOS PLAYER CONCEPT
 [SONOS Player Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/SONOS-Player---Concept)
 
