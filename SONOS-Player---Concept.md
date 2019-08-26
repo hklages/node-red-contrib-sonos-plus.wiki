@@ -3,12 +3,13 @@
 * continuously from a **stream** usually a **radio station** or 
 * **song by song** (also named tracks) from the **SONOS queue** (an ordered list of songs). 
 
-As sources for both types, there are **Music Libraries** and so-called **services** like TuneIn, Amazon, Spotify, Deezer, etc. MusicLibary is a collection of songs, usually hosted on a NAS server or PC in the network. They have to be set up in the SONOS app with "manage music libraries" or with "add music service"  
+As sources for both types, there are **Music Libraries** and so-called **Music services** like TuneIn, Amazon, Spotify, Deezer, etc. Execept TuneIn the other music service have to be added in the SONOS app. 
+MusicLibary is a collection of songs, usually hosted on a NAS server or PC in the network. Musiclibraries have to be set up in the SONOS app with "manage music libraries".   
 
-Radio station versus SONOS queue:
-- A Radio station is typically chosen from TuneIn or Spotify, Amazon, etc but you can also specify the stream resource.  When chosen it starts to play.
+Stream versus SONOS queue:
+* A stram is typically chosen from TuneIn or Spotify, Amazon, etc but you can also specify the stream resource.  When chosen it starts to play.
 
-- Only a non-empty SONOS queue can be activated. There are two modes: normal and shuffle. The SONOS queue can be filled by inserting songs from a playlist, album or even by inserting songs step by step. There are commands to flush the queue, reorder the sequence, delete ranges, ...    
+* Only a non-empty SONOS queue can be activated. There are two modes: normal and shuffle. Shuffle will reorder the songst in queue in random order. The SONOS queue can be filled by inserting songs from a playlist, album or even by inserting songs step by step. There are commands to flush the queue, reorder the sequence, delete ranges, ...    
 
 **TuneIn radio id** is the radio identifier. It usually looks like "s24896" - leading "s" and digits.
 
