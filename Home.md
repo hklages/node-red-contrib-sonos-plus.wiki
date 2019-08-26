@@ -27,3 +27,6 @@ Use the SONOS app to
 1. add your Radio station to My sonos stations
 
 These stations than can be easily activated with node-red-conrib-sonos-plus "manage radio" node.
+
+[SONOS Player Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/SONOS-Player---Concept)
+
