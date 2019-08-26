@@ -7,7 +7,7 @@ As sources for both types, there are **Music Libraries** and so-called **Music s
 MusicLibary is a collection of songs, usually hosted on a NAS server or PC in the network. Music libraries have to be set up in the SONOS app with "manage music libraries".   
 
 Stream versus SONOS queue:
-* A stram is typically chosen from TuneIn or Spotify, Amazon, etc but you can also specify the stream resource.  When chosen it starts to play.
+* A stram is typically chosen from TuneIn or Spotify, Amazon, etc but you can also specify the stream uri resource.  When chosen it starts to play.
 
 * Only a non-empty SONOS queue can be activated. There are two modes: normal and shuffle. Shuffle will reorder the songs in the queue in random order. The SONOS queue can be filled by inserting songs from a playlist, album or even by inserting songs step by step. There are commands to flush the queue, reorder the sequence, delete ranges, ...    
 
