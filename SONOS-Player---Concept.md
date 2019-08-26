@@ -1,7 +1,6 @@
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) SONOS PLAYER, MODES and SOURCES
 **SONOS Player** (Play One, Play:1, Play:3, Play:5, Playbase, Playbar, ...)  may either play  
 * continuously from a **stream** usually a radio station or 
-
 * song by song (also named tracks) from the **SONOS queue** (an ordered list of songs). 
 
 As sources for both types, there are 
