@@ -13,7 +13,7 @@ As sources for both types, there are
 
 * other sources like TV-in, Music on the smartphone. 
 
-### THE STREAM (RADIO)
+### STREAMS (RADIO)
 A stram is typically chosen from TuneIn or Spotify, Amazon, etc but you can also provide the uri resource.  When chosen it starts to play. 
 **TuneIn radio id** is the radio identifier. It usually looks like "s24896" - leading "s" and digits.
 
