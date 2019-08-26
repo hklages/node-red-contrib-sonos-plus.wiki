@@ -1,12 +1,12 @@
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) SONOS PLAYER, STREAM/SONOS QUEUE and SOURCES
-**SONOS Player** (Play One, Play:1, Play:3, Play:5, Playbase, Playbar, ...)  may either play  
+**SONOS player** (Play One, Play:1, Play:3, Play:5, Playbase, Playbar, ...)  may either play  
 * continuously from a **stream** usually a radio station or 
 * song by song (also named tracks) from the **SONOS queue** (an ordered list of songs). 
 
 As sources for both types, there are 
-* **Music Libraries**, a collection of songs, usually hosted on a NAS server or PC in the network. Music libraries have to be set up in the SONOS app with "manage music libraries".   
+* **Music libraries**, a collection of songs, usually hosted on a NAS server or PC in the network. Music libraries have to be set up in the SONOS app with "manage music libraries".   
 
-* so-called **Music services** like TuneIn, Amazon, Spotify, Deezer, etc. Except for TuneIn the other music services have to be added in the SONOS app. 
+* so-called **music services** like TuneIn, Amazon, Spotify, Deezer, etc. Except for TuneIn the other music services have to be added in the SONOS app. 
 
 * other sources like TV-in, Music on the smartphone. 
 
@@ -22,11 +22,11 @@ The SONOS queue can be filled by inserting songs from a playlist, album or even 
 &nbsp;
 
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) MY SONOS
-**My Sonos** contains shortcuts to different sources and is grouped into 
+**My sonos** contains shortcuts to different sources and is grouped into 
 * Stations: Usually from TuneIn but also from Music Services
-* Playlists: SONOS playlist, created by youself but also predefined from Music Services, Libraries
-* Albums: From Music services or Music Libraries
-* Songs: From Music services or Music Libraries
+* Playlists: SONOS playlist, created by yourself but also predefined from music services, libraries
+* Albums: From music services or music libraries
+* Songs: From music services or music libraries
 
 &nbsp;
 
