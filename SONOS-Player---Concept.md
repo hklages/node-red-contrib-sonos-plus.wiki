@@ -1,4 +1,4 @@
-##![#3388FF](https://placehold.it/14/3388FF?text=+) SONOS PLAYER, MODES and SOURCES
+## ![#3388FF](https://placehold.it/14/3388FF?text=+) SONOS PLAYER, MODES and SOURCES
 **SONOS Player** (Play:1, Play:3, Play:5, bean, ...)  may either(!) play  
 
 * continuously from a **stream** usually a radio station or 
@@ -22,9 +22,9 @@ The SONOS queue can be filled by inserting songs from a playlist, album or even 
 
 **SONOS playlists** can easily be created with the SONOS app (e. g. save current queue) and are stored at SONOS.
 
-##![#3388FF](https://placehold.it/14/3388FF?text=+) MY SONOS
+## ![#3388FF](https://placehold.it/14/3388FF?text=+) MY SONOS
 **My Sonos** contains shortcuts to different sources and is grouped into Stations, Playlists, Album, Songs and My Music Library. 
 
-##![#3388FF](https://placehold.it/14/3388FF?text=+) GROUPING
+## ![#3388FF](https://placehold.it/14/3388FF?text=+) GROUPING
 SONOS players may be **grouped** together (forming a **Zone**) to play the same song/stream in synch. In each group, there is exactly one **leading player**. Several commands (play, stop, activate queue, radio, .. )  will impact all group members when having been send to the leading player. Other commands are only SONOS player specific e. g. mute, volume, ...
 
