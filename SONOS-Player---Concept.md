@@ -22,7 +22,7 @@ The SONOS queue can be filled by inserting songs from a playlist, album or even 
 &nbsp;
 
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) MY SONOS
-**My sonos** contains shortcuts to different sources and is grouped into 
+**My sonos** contains shortcuts to different sources and is groups them
 * Stations: Usually from TuneIn but also from Music Services
 * Playlists: SONOS playlist, created by yourself but also predefined from music services, libraries
 * Albums: From music services or music libraries
