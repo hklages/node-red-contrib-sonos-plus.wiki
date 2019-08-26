@@ -24,4 +24,4 @@ Use the SONOS app to
 These stations than can be easily activated with node-red-conrib-sonos-plus "manage radio" node.
 
 ## Examples 
-(![Examples](https://user-images.githubusercontent.com/17273119/63712165-671c9f00-c83d-11e9-9843-4f92c0ab912a.png))
+![Examples](https://user-images.githubusercontent.com/17273119/63712165-671c9f00-c83d-11e9-9843-4f92c0ab912a.png)
