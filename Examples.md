@@ -1,5 +1,4 @@
-## Control SONOS player
-
+### Control SONOS player
 
 ### Group player and ungroup
 
