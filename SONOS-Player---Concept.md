@@ -1,4 +1,4 @@
-## SONOS Playser, Modes and Sourcies
+## SONOS PLAYER, MODES and SOURCES
 
 **SONOS Player** (Play:1, Play:3, Play:5, bean, ...)  may either(!) play  
 
@@ -16,16 +16,18 @@ As sources for both types, there are
 
 * other sources like TV-in, Music on the smartphone. 
 
-Stream versus SONOS queue:
-* A stram is typically chosen from TuneIn or Spotify, Amazon, etc but you can also specify the stream uri resource.  When chosen it starts to play.
-
-* The SONOS queue can be filled by inserting songs from a playlist, album or even by inserting songs step by step. Only a non-empty SONOS queue can be activated. There are two modes: normal and shuffle. Shuffle will reorder the songs in the queue in random order. There are commands to flush the queue, reorder the sequence, delete ranges, ...    
-
+## THE STREAM (RADIO)
+A stram is typically chosen from TuneIn or Spotify, Amazon, etc but you can also provide the uri resource.  When chosen it starts to play. 
 **TuneIn radio id** is the radio identifier. It usually looks like "s24896" - leading "s" and digits.
+
+## THE SONOS QUEUE
+The SONOS queue can be filled by inserting songs from a playlist, album or even by inserting songs step by step. Only a non-empty SONOS queue can be activated. There are two modes: normal and shuffle. Shuffle will reorder the songs in the queue in random order. There are commands to flush the queue, reorder the sequence, delete ranges, ...    
 
 **SONOS playlists** can easily be created with the SONOS app (e. g. save current queue) and are stored at SONOS.
 
+## MY SONOS
 **My Sonos** contains shortcuts to different sources and is grouped into Stations, Playlists, Album, Songs and My Music Library. 
 
+## GROUPING
 SONOS players may be **grouped** together (forming a **Zone**) to play the same song/stream in synch. In each group, there is exactly one **leading player**. Several commands (play, stop, activate queue, radio, .. )  will impact all group members when having been send to the leading player. Other commands are only SONOS player specific e. g. mute, volume, ...
 
