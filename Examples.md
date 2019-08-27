@@ -1,7 +1,7 @@
 ## Control Player Node
 Remark: In the following example I use 2 config nodes "sonos" and "bad", each for a player.
 
-Sending a message with payload "join_group" to a player will have that player join the group with the player named in the topic. You can figure out the names of your player with node "get status" and command "get_basics". 
+Sending a message with payload "join_group" to a player will have that player join the group of that player named in the topic. You can figure out the names of your player with node "get status" and command "get_basics". 
 
 ![example control player](https://user-images.githubusercontent.com/17273119/63801643-10809500-c911-11e9-9709-48aabc95420a.png)
 
