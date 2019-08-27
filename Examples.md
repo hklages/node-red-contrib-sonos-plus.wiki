@@ -1,7 +1,7 @@
 ## Control Player Node
 Remark: In the following example I use 2 config nodes "sonos" and "bad", each for a player.
 
-Sending a message with payload "join_group" to a player will have that player join the group with the player named in the topic. 
+Sending a message with payload "join_group" to a player will have that player join the group with the player named in the topic. You can figure out the names of your player with node "get status" and command "get_basics". 
 
 ![example control player](https://user-images.githubusercontent.com/17273119/63801643-10809500-c911-11e9-9709-48aabc95420a.png)
 
@@ -28,14 +28,3 @@ Remark: In the following example I use 1 config node "sonos". "insert_uri" needs
 ![example manage queue](https://user-images.githubusercontent.com/17273119/63802177-4b36fd00-c912-11e9-8798-fd6f7d892a7e.png)
 
 `[{"id":"65235ce3.ba39e4","type":"inject","z":"b7021e0a.656f8","name":"","topic":"","payload":"activate_queue","payloadType":"str","repeat":"","crontab":"","once":false,"onceDelay":0.1,"x":1021,"y":583,"wires":[["763539b5.b70f38"]]},{"id":"58ffa377.a219cc","type":"inject","z":"b7021e0a.656f8","name":"","topic":"","payload":"flush_queue","payloadType":"str","repeat":"","crontab":"","once":false,"onceDelay":0.1,"x":1011,"y":489,"wires":[["763539b5.b70f38"]]},{"id":"496ac73.9003838","type":"inject","z":"b7021e0a.656f8","name":"","topic":"5","payload":"play_song","payloadType":"str","repeat":"","crontab":"","once":false,"onceDelay":0.1,"x":1011,"y":675,"wires":[["763539b5.b70f38"]]},{"id":"e956396a.94da78","type":"inject","z":"b7021e0a.656f8","name":"","topic":"x-sonosapi-hls-static:catalog%2ftracks%2fB07Q5JHQ7P%2f?sid=201&flags=0&sn=14\"","payload":"insert_uri","payloadType":"str","repeat":"","crontab":"","once":false,"onceDelay":0.1,"x":1003,"y":536,"wires":[["763539b5.b70f38"]]},{"id":"889852f6.79d6e","type":"comment","z":"b7021e0a.656f8","name":"Manage Queue","info":"","x":1000,"y":445,"wires":[]},{"id":"763539b5.b70f38","type":"sonos-manage-queue","z":"b7021e0a.656f8","confignode":"84e94467.f9dd28","songuri":"","position":"","positioninqueue":"","name":"","x":1320,"y":628,"wires":[["abf992bc.8a2ad"]]},{"id":"abf992bc.8a2ad","type":"debug","z":"b7021e0a.656f8","name":"","active":true,"tosidebar":true,"console":false,"tostatus":false,"complete":"true","targetType":"full","x":1510,"y":628,"wires":[]},{"id":"1c8a69c1.e67f96","type":"inject","z":"b7021e0a.656f8","name":"","topic":"","payload":"get_sonos_playlists","payloadType":"str","repeat":"","crontab":"","once":false,"onceDelay":0.1,"x":1031,"y":762,"wires":[["763539b5.b70f38"]]},{"id":"fca8453d.78f728","type":"inject","z":"b7021e0a.656f8","name":"","topic":"","payload":"get_queue","payloadType":"str","repeat":"","crontab":"","once":false,"onceDelay":0.1,"x":1001,"y":720,"wires":[["763539b5.b70f38"]]},{"id":"201ea358.0a4a7c","type":"inject","z":"b7021e0a.656f8","name":"","topic":"file:///jffs/settings/savedqueues.rsq#5","payload":"insert_uri","payloadType":"str","repeat":"","crontab":"","once":false,"onceDelay":0.1,"x":1001,"y":629,"wires":[["763539b5.b70f38"]]},{"id":"84e94467.f9dd28","type":"sonos-config","z":"","name":"sonos","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.41"}]`
-
-
-## Group SONOS player
-1. Inject payload `get_basics` to the "get status" node of the "lead player". The outgoing message provides its `sonosName`. 
-2. Inject payload `join_group` and the received name as a topic to the "control player" node of the joining SONOS player node.
-
-### PLAY YOUR FAVORITE RADIO STATION
-Use the SONOS app to 
-1. add your Radio station to My sonos stations
-
-These stations than can be easily activated with node-red-conrib-sonos-plus "manage radio" node.
