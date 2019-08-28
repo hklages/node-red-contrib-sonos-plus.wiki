@@ -7,7 +7,7 @@
 
 4. Read the SONOS Concepts chapter to understand the difference between SONOS queue and streams. 
 
-## [Examples](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Example-Simple)
+## [Example-Simple](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Example-Simple)
 
 ## [SONOS Player Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/SONOS-Player---Concept)
 
