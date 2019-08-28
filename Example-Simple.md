@@ -1,6 +1,6 @@
 ## Overview
 
-![example-simple](https://user-images.githubusercontent.com/17273119/63873935-d40c7200-c9c0-11e9-9441-8361a8a19f2f.png)
+![example-simple](https://user-images.githubusercontent.com/17273119/63874269-847a7600-c9c1-11e9-971a-f1f36853b62f.png)
 
 ## Description
 
