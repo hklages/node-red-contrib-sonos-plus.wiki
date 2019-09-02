@@ -7,6 +7,16 @@
 
 4. Read the SONOS Concepts chapter to understand the difference between the SONOS queue and streams. 
 
+## Roadmap
+- 2019-08 COMPLETED Update to newest version of dependencies (node-sonos), use My_SONOS to select radio stations, use TuneIn Radio id to select radio stations, improve debugging, logging capabilities, fix join_group, leave_group and get group information
+- 2019-09 COMPLETED Insert a playlist into SONOS queue DONE
+- 2019-09 COMPLETED Notification node 
+- 2019-09/10 Insert Amazon prime playlist into queue
+- 2019-09/10 More queue handling, playlist handling
+- 2019-09/10 Activate line-in
+- 2019-09/10 Spotify functionality
+- 2020: Merge/cooperate with other SONOS nodeRED packages 
+
 ## ADDITIONAL INFORMATION
 * [Example-Simple](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Example-Simple) Demonstrates the usage of each command
 
