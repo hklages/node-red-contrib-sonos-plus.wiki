@@ -2,14 +2,15 @@
 **SONOS player** (Play One, Play:1, Play:3, Play:5, Playbase, Playbar, ...)  may either play  
 * continuously from a **stream** usually a radio station or 
 * song by song (also named tracks) from the **SONOS queue** (an ordered list of songs). 
-* play a notification (returns to previous 
+* play a notification (returns to previous source after having finished)
+* play stream from line-in
 
-As sources for both types, there are 
+As sources for the first two types, there are 
 * **Music libraries**, a collection of songs, usually hosted on a NAS server or PC in the network. Music libraries have to be set up in the SONOS app with "manage music libraries".   
 
 * so-called **music services** like TuneIn, Amazon, Spotify, Deezer, etc. Except for TuneIn the other music services have to be added in the SONOS app. 
 
-* other sources like TV-in, Music on the smartphone. 
+* other sources like Music on the smartphone. 
 
 ### STREAMS (RADIO)
 A stream is typically chosen from TuneIn or Spotify, Amazon, etc but you can also provide the uri resource.  When chosen it starts to play. **TuneIn radio id** is the radio identifier. It usually looks like "s24896" - leading "s" and digits.
