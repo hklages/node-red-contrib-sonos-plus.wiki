@@ -1,4 +1,4 @@
-## RECOMMENDATIONS
+## Recommendations
 1. Assign a static IP address (at your router) to your SONOS player and use that in configuration nodes. If you don't assign an IP address you will receive a warning every time, the IP address is being requested from SONOS player.
 
 2. Use the standard "catch node" to catch all errors and warning and get informed e. g. via email
@@ -7,14 +7,14 @@
 
 4. Read the SONOS Concepts chapter to understand the difference between the SONOS queue and streams. 
 
-## ADDITIONAL INFORMATION
+## Additional Information
 * [Example-Simple](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Example-Simple) Demonstrates the usage of each command
 
 * [Example-Complex](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Example-Complex) Shows some more complex workflows
 
 * [SONOS Player Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/SONOS-Player-Concept) To better understand the overall concept.
 
-## Roadmap
+## Planned but not committed roadmap
 - 2019-08 COMPLETED Update to newest version of dependencies (node-sonos), use My_SONOS to select radio stations, use TuneIn Radio id to select radio stations, improve debugging, logging capabilities, fix join_group, leave_group and get group information
 - 2019-09 COMPLETED Insert a playlist into SONOS queue
 - 2019-09 COMPLETED Notification node 
