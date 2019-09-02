@@ -11,5 +11,5 @@
 
 ### [Example-Complex](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Example-Complex)
 
-### [SONOS Player Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/SONOS-Player---Concept)
+### [SONOS Player Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/SONOS-Player-Concept)
 
