@@ -5,7 +5,7 @@
 
 3. In settings.js file set your log level to "warn". To get more details about inside note processing set it to "debug".
 
-4. Read the SONOS Concepts chapter to understand the difference between the SONOS queue and streams. 
+4. Read the SONOS Concepts chapter to understand the difference between the SONOS queue and streams. Study the examples.
 
 ## Additional Information
 * [Example-Simple](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Example-Simple) Demonstrates the usage of each command
