@@ -3,7 +3,7 @@
 
 2. Use the standard "catch node" to catch all errors and warning and get informed e. g. via email
 
-3. In settings.js file set your log level to "warn". To get more details about inside note processing set it to "debug".
+3. In settings.js file set your log level to "warn". To get more details about inside node processing set it to "debug".
 
 4. Read the SONOS Concepts chapter to understand the difference between the SONOS queue and streams. Study the examples.
 
