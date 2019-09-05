@@ -19,6 +19,7 @@
 - 2019-09 COMPLETED Insert a playlist into SONOS queue
 - 2019-09/10 IN WORK Insert Amazon Prime playlist into queue
 - 2019-09/10 IN WORK Activate line-in
+- 2019-09/10 IN WORK Notification
 - 2019-09/10 Spotify functionality
 - 2019-09/10 More queue handling, playlist handling
 - 2020: Merge/cooperate with other SONOS nodeRED packages 
