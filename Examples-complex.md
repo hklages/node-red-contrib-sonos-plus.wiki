@@ -1,4 +1,14 @@
-## Overview
+## Content
+
+1. Activate (start playing) queue
+2. Replace SONOS queue with first SONOS Playlist in "My Sonos"
+3. Play "Radio Arabella" | "Best of Love" from "My Sonos" radio stations (TuneIn|Amazon prime is used)
+4. Play 2. station from "My Sonos" radio stations (TuneIn, Amazon Prime)  - checks whether 2. exist
+5. Activate (play) stream from line in on a SONOS Play:5
+
+
+***
+
 
 ![example-complex](https://user-images.githubusercontent.com/17273119/63874691-4b8ed100-c9c2-11e9-9bb9-1642d63c10f2.png)
 
