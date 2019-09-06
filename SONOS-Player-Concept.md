@@ -20,7 +20,9 @@ The SONOS queue can be filled by inserting songs from a playlist, album or even 
 
 
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) SONOS Playlists (created by yourself)
-**SONOS playlists** can easily be created, modified, songs reordered or replaced, stored, renamed, deleted, ... with the SONOS app (e. g. save current queue) and are stored with the SONOS system. Their file name is something like `file:///jffs/settings/savedqueues.rsq#28`
+**SONOS playlists** can easily be created, modified, songs reordered or replaced, stored, renamed, deleted, ... within the SONOS app (e. g. save current queue) and are stored with the SONOS system. Their file name is something like `file:///jffs/settings/savedqueues.rsq#28`
+Hint: Don't mix up SONOS playlists with the SONOS queue. 
+Hint: Not all playlists are SONOS playlists. For instance you can add Amazon Prime playlists to My Sonos and they are different to  SONOS playlists for instance can not be modified.  
 
 &nbsp;
 
