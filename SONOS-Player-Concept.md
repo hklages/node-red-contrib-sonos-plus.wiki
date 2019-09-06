@@ -8,9 +8,9 @@
 As sources for the first two types, there are 
 * **Music libraries**, a collection of songs, usually hosted on a NAS server or PC in the network. Music libraries have to be set up in the SONOS APP with "manage music libraries".   
 
-* so-called **music services** like TuneIn, Amazon, Spotify, Deezer, etc. Music services have to be added in the SONOS app except the build in service TuneIn.
+* so-called **music services** like TuneIn, Amazon, Spotify, Deezer, etc. Music services have to be added in the SONOS APP except the build in service TuneIn.
 
-* other sources like Music on the smartphone. 
+* other sources like music on the smartphone. 
 
 ### STREAMS (RADIO)
 A stream is typically chosen from TuneIn or Spotify, Amazon, etc but you can also provide the uri resource.  When chosen it starts to play. **TuneIn radio id** is the radio identifier. It usually looks like "s24896" - leading "s" and digits.
