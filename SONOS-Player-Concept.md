@@ -19,10 +19,14 @@ A stream is typically chosen from TuneIn or Spotify, Amazon, etc but you can als
 The SONOS queue can be filled by inserting songs from a playlist, album or even by inserting songs step by step. Only a non-empty SONOS queue can be activated (that starts playing). There are two modes: normal and shuffle. Shuffle will reorder the songs in the queue in random order. There are commands to flush the queue, reorder the sequence, delete ranges, play a song at a specific position, save as playlist, ...
 
 
-## ![#3388FF](https://placehold.it/18/3388FF?text=+) SONOS Playlists (created by yourself)
-**SONOS playlists** can easily be created, modified, songs reordered or replaced, stored, renamed, deleted, ... within the SONOS app (e. g. save current queue) and are stored with the SONOS system. Their file name is something like `file:///jffs/settings/savedqueues.rsq#28`
+## ![#3388FF](https://placehold.it/18/3388FF?text=+) Playlists 
+There are different types of playlists: 
+- **SONOS playlists** can easily be created, modified, songs reordered or replaced, stored, renamed, deleted, ... with the SONOS APP (e. g. save current queue) and are stored within the SONOS system. Their file name is something like `file:///jffs/settings/savedqueues.rsq#28`
+
+- playlists from other Music serives like Amazon Prime, Deezer, Spotify, ... These can not be modified in the SONOS App.  
+
 Hint: Don't mix up SONOS playlists with the SONOS queue. 
-Hint: Not all playlists are SONOS playlists. For instance you can add Amazon Prime playlists to My Sonos and they are different to  SONOS playlists for instance can not be modified.  
+
 
 &nbsp;
 
