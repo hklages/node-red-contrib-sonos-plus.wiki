@@ -22,7 +22,7 @@ The SONOS queue can be filled by inserting songs from a playlist, album or even 
 There are different types of playlists: 
 - **SONOS playlists** can easily be created, modified, stored, renamed, deleted, songs reordered or replaced with the SONOS APP (e. g. save current queue). SONOS playlists are stored within the SONOS system. Their file name is something like `file:///jffs/settings/savedqueues.rsq#28`
 
-- playlists from other music services. These can not be modified in the SONOS App. Some services provide their own tools to create playlists. 
+- playlists from other music services. These can not be modified in the SONOS App. Some services provide their own tools to create and modify playlists. 
 
 Hint: Don't mix up SONOS playlists with the SONOS queue. 
 
