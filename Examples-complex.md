@@ -8,7 +8,7 @@
 
 4. Play second station from "My Sonos" radio stations (only TuneIn, Amazon Prime)  - checks whether second stations exist
 
-5. Activate (play) stream from "line in" on a SONOS Play:5
+5. Activate (play) stream from "line in" on a SONOS Play:5. "line in" is only available at some players and the URI may differ. You can get the uri by activation "line in" in the SONOS APP and then use "get status" to find the URI. 
 
 
 ***
