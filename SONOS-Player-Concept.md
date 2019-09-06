@@ -6,7 +6,7 @@
 * content via bluetooth at some players
 
 As sources for the first two types, there are 
-* **Music libraries**, a collection of songs, usually hosted on a NAS server or PC in the network. Music libraries have to be set up in the SONOS app with "manage music libraries".   
+* **Music libraries**, a collection of songs, usually hosted on a NAS server or PC in the network. Music libraries have to be set up in the SONOS APP with "manage music libraries".   
 
 * so-called **music services** like TuneIn, Amazon, Spotify, Deezer, etc. Music services have to be added in the SONOS app except the build in service TuneIn.
 
