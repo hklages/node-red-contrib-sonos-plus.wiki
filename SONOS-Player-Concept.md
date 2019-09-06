@@ -18,7 +18,6 @@ A stream is typically chosen from TuneIn or Spotify, Amazon, etc but you can als
 ### THE SONOS QUEUE
 The SONOS queue can be filled by inserting songs from a playlist, album or even by inserting songs step by step. Only a non-empty SONOS queue can be activated (that starts playing). There are two modes: normal and shuffle. Shuffle will reorder the songs in the queue in random order. There are commands to flush the queue, reorder the sequence, delete ranges, play a song at a specific position, save as playlist, ...
 
-
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) Playlists 
 There are different types of playlists: 
 - **SONOS playlists** can easily be created, modified, stored, renamed, deleted, songs reordered or replaced with the SONOS APP (e. g. save current queue). SONOS playlists are stored within the SONOS system. Their file name is something like `file:///jffs/settings/savedqueues.rsq#28`
@@ -27,17 +26,12 @@ There are different types of playlists:
 
 Hint: Don't mix up SONOS playlists with the SONOS queue. 
 
-
-&nbsp;
-
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) MY SONOS
 **My Sonos** contains shortcuts to different sources and groups them
 * Stations: Usually from TuneIn but also from Music Services
 * Playlists: SONOS playlist, created by yourself but also predefined from music services, libraries
 * Albums: From music services or music libraries
 * Songs: From music services or music libraries
-
-&nbsp;
 
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) GROUPING (ZONE) SONOS PLAYER
 SONOS players may be **grouped** together (forming a **Zone**) to play the same song/stream in synch. In each group, there is exactly one **leading player**. Several commands (play, stop, activate queue, radio, .. )  will impact all group members when having been send to the leading player. Other commands are only SONOS player specific e. g. mute, volume, ...
