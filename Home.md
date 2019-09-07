@@ -13,13 +13,6 @@
 
 5. In settings.js file set your log level to "warn". To get more details about inside node processing set it to "debug".
 
-## Additional Information
-* [Examples-simple](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Examples-simple) Demonstrates the usage of each command
-
-* [Examples-complex](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Examples-complex) Shows some more complex workflows
-
-* [SONOS Player Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/SONOS-Player-Concept) To better understand the overall concept.
-
 ## Planned but not committed roadmap
 - 2019-08 COMPLETED Update to newest version of dependencies (node-sonos), use My_SONOS to select radio stations, use TuneIn Radio id to select radio stations, improve debugging, logging capabilities, fix join_group, leave_group and get group information
 - 2019-09 COMPLETED Insert SONOS playlist into SONOS queue
