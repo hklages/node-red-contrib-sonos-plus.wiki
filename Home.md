@@ -1,7 +1,7 @@
 ![SONOS small](https://user-images.githubusercontent.com/17273119/64473688-1759a400-d16a-11e9-834f-c71a1568ba96.png)
 
 ## Recommendations
-1. Have a look at the examples and read the SONOS Concepts chapter to understand 
+1. Have a look at the [Examples-simple](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Examples-simple) and  [Examples-complex](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Examples-complex) and read the [SONOS Player Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/SONOS-Player-Concept) to understand 
 - the difference between the SONOS queue and stations (= radio, streams).  
 - the "My Sonos" favorites (stations, playlists, albums, songs)
 
