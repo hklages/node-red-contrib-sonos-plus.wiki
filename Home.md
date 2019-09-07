@@ -2,8 +2,8 @@
 
 ## Recommendations
 1. Have a look at the examples and read the SONOS Concepts chapter to understand 
-* the difference between the SONOS queue and stations (= radio, streams).  
-* the "My Sonos" favorites (stations, playlists, albums, songs)
+- the difference between the SONOS queue and stations (= radio, streams).  
+- the "My Sonos" favorites (stations, playlists, albums, songs)
 
 2. Use "My Sonos" for stations, playlists, ...
 
