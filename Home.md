@@ -1,9 +1,11 @@
 ![SONOS small](https://user-images.githubusercontent.com/17273119/64473688-1759a400-d16a-11e9-834f-c71a1568ba96.png)
 
 ## Recommendations
-1. Use "My Sonos" for stations, playlists, ...
+1. Have a look at the examples and read the SONOS Concepts chapter to understand 
+* the difference between the SONOS queue and stations (= radio, streams).  
+* the "My Sonos" favorites (stations, playlists, albums, songs)
 
-2. Read the SONOS Concepts chapter to understand the difference between the SONOS queue and stations (= radio, streams).  Study the examples.
+2. Use "My Sonos" for stations, playlists, ...
 
 3. Assign a static IP address (at your router) to your SONOS player and use that in configuration nodes. If you don't assign an IP address you will receive a warning every time, the IP address is being requested from SONOS player.
 
