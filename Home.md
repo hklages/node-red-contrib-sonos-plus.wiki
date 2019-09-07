@@ -1,4 +1,4 @@
-![SONOS](https://user-images.githubusercontent.com/17273119/64473670-e7aa9c00-d169-11e9-8e73-ec27168da9bc.png)
+![SONOS small](https://user-images.githubusercontent.com/17273119/64473688-1759a400-d16a-11e9-834f-c71a1568ba96.png)
 
 ## Recommendations
 1. Use "My Sonos" for stations, playlists, ...
