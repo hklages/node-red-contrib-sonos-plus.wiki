@@ -1,11 +1,15 @@
+![SONOS](https://user-images.githubusercontent.com/17273119/64473636-9dc1b600-d169-11e9-94e4-f29e8b47aef3.png)
+
 ## Recommendations
-1. Assign a static IP address (at your router) to your SONOS player and use that in configuration nodes. If you don't assign an IP address you will receive a warning every time, the IP address is being requested from SONOS player.
+1. Use "My Sonos" for stations, playlists, ...
 
-2. Use the standard "catch node" to catch all errors and warning and get informed e. g. via email
+2. Assign a static IP address (at your router) to your SONOS player and use that in configuration nodes. If you don't assign an IP address you will receive a warning every time, the IP address is being requested from SONOS player.
 
-3. In settings.js file set your log level to "warn". To get more details about inside node processing set it to "debug".
+3. Use the standard "catch node" to catch all errors and warning and get informed e. g. via email
 
-4. Read the SONOS Concepts chapter to understand the difference between the SONOS queue and streams. Study the examples.
+4. In settings.js file set your log level to "warn". To get more details about inside node processing set it to "debug".
+
+5. Read the SONOS Concepts chapter to understand the difference between the SONOS queue and stations (= radio, streams).  Study the examples.
 
 ## Additional Information
 * [Examples-simple](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Examples-simple) Demonstrates the usage of each command
