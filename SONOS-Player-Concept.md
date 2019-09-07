@@ -1,6 +1,6 @@
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) SONOS PLAYER, MODES, MUSIC SERVICES
 **SONOS player** (Play One, Play:1, Play:3, Play:5, Playbase, Playbar, ...)  may either play  
-* continuously from a **stream** usually a radio station
+* continuously from a **stream** usually a station (also named radio, radio station)
 * song by song (also named tracks) from the **SONOS queue** (an ordered list of songs). 
 * content via **line-in** at some players (Play:5, playbar, ...)
 
@@ -11,7 +11,7 @@ As sources for the first two types, there are
 
 * other sources like music on the smartphone. 
 
-### STREAMS (RADIO)
+### STREAMS (STATION, RADIO)
 A stream is typically chosen from TuneIn or Spotify, Amazon, etc but you can also provide the uri resource.  When chosen it starts to play. **TuneIn radio id** is the radio identifier. It usually looks like "s24896" - leading "s" and digits.
 
 ### THE SONOS QUEUE
