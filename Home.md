@@ -11,7 +11,7 @@
 
 4. Use the standard "catch node" to catch all errors and warning and get informed e. g. via email
 
-5. In settings.js file set your log level to "warn". To get more details about inside node processing set it to "debug".
+5. For debugging set log level to "debug" in settings.js.
 
 ## Planned but not committed roadmap
 - 2019-08 COMPLETED Update to the newest version of dependencies (node-sonos), use My_SONOS to select radio stations, use TuneIn Radio id to select radio stations, improve debugging, logging capabilities, fix join_group, leave_group and get group information
