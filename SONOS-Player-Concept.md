@@ -36,7 +36,7 @@ Hint: Don't mix up SONOS playlists with the SONOS queue.
 SONOS players may be **grouped** together (forming a **Zone**) to play the same song/stream in synch. In each group, there is exactly one **leading player**. Several commands (play, stop, activate queue, radio, .. )  will impact all group members when having been send to the leading player. Other commands are only SONOS player specific e. g. mute, volume, ...
 
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) URI'S
-Station - TuneIn
+Station - TuneIn</br>
 `x-sonosapi-stream:s42824?sid=254&flags=8224&sn=0`
 
 Station - Amazon Prime
