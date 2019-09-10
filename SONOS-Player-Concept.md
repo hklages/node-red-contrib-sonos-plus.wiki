@@ -46,10 +46,10 @@ Station - Amazon Prime<br/>
 `x-sonosapi-radio:catalog%2fstations%2***%2f%23chunk-***?sid=201&flags=8300&sn=14`
 
 Playlist - Music Library (imported)<br>
-x-file-cifs://192.168.178.20/MultiMedia/Music/My%20Music/TestPl.m3u
+`x-file-cifs://192.168.178.20/MultiMedia/Music/My%20Music/TestPl.m3u`
 
-Playlist - Sonos
-file:///jffs/settings/savedqueues.rsq#5
+Playlist - Sonos<br/>
+`file:///jffs/settings/savedqueues.rsq#5`
 
 Playlist - Amazon Prime, standard<br/>
 `x-rincon-cpcontainer:1006206ccatalog%2fplaylists%2f***%2f%23prime_playlist?sid=201&flags=8300&sn=14`
