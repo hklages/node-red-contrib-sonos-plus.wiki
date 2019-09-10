@@ -35,38 +35,3 @@ Hint: Don't mix up SONOS playlists with My Sonos.
 
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) GROUPING (ZONE) SONOS PLAYER
 SONOS players may be **grouped** together (forming a **Zone**) to play the same song/stream in synch. In each group, there is exactly one **leading player**. Several commands (play, stop, activate queue, radio, .. )  will impact all group members when having been send to the leading player. Other commands are only SONOS player specific e. g. mute, volume, ...
-
-## ![#3388FF](https://placehold.it/18/3388FF?text=+) URI'S EXAMPLES
-Parts of the uri are masked with ***. 
-
-Station - TuneIn<br/>
-`x-sonosapi-stream:s42824?sid=254&flags=8224&sn=0`
-
-Station - Amazon Prime<br/>
-`x-sonosapi-radio:catalog%2fstations%2***%2f%23chunk-***?sid=201&flags=8300&sn=14`
-
-Playlist - Music Library (imported)<br>
-`x-file-cifs://192.168.178.20/MultiMedia/Music/My%20Music/TestPl.m3u`
-
-Playlist - Sonos<br/>
-`file:///jffs/settings/savedqueues.rsq#5`
-
-Playlist - Amazon Prime, standard<br/>
-`x-rincon-cpcontainer:1006206ccatalog%2fplaylists%2f***%2f%23prime_playlist?sid=201&flags=8300&sn=14`
-
-Playlist - Amazon prime, created<br/>
-`x-rincon-cpcontainer:1006206clibrary%2fplaylists%2f***2%2f%23library_playlist?sid=201&flags=8300&sn=14`
-
-Album - Amazon Prime<br/>
-`x-rincon-cpcontainer:1004206ccatalog%2falbums%2f***%2f%23album_desc?sid=201&flags=8300&sn=14`
-
-Album - Mucic Library<br/>
-`x-rincon-playlist:RINCON_000E58FE3AEA01400#A:ALBUM/Ancient%20Heart`
-
-Song - Music Library<br/>
-`x-file-cifs://192.168.178.20/MultiMedia/Music/My%20Music/Queen/Night%20at%20Opera/Queen%20-%20'39.mp3"`
-
-Song - Amazon Prime<br/>
-`x-sonosapi-hls-static:catalog%2ftracks%2f***%2f%3fplaylistAsin%3d***%26playlistType%3dprimePlaylist?sid=201&flags=0&sn=14`
-
-
