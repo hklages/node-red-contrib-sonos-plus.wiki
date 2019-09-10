@@ -11,7 +11,7 @@ As sources for the first two types, there are
 
 * other sources like music on the smartphone. 
 
-### STREAMS (STATION, RADIO)
+### STREAMS (STATIONS, RADIOS)
 A stream is typically chosen from TuneIn or Spotify, Amazon, etc but you can also provide the uri resource.  When chosen it starts to play. **TuneIn radio id** is the radio identifier. It usually looks like "s24896" - leading "s" and digits.
 
 ### THE SONOS QUEUE
