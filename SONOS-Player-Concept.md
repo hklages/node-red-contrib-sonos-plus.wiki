@@ -32,15 +32,22 @@ Hint: Don't mix up SONOS playlists with the SONOS queue.
 * Albums: From music services or music libraries
 * Songs: From music services or music libraries
 
+SONOS playlists and "My Sonos" are different!
+
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) GROUPING (ZONE) SONOS PLAYER
 SONOS players may be **grouped** together (forming a **Zone**) to play the same song/stream in synch. In each group, there is exactly one **leading player**. Several commands (play, stop, activate queue, radio, .. )  will impact all group members when having been send to the leading player. Other commands are only SONOS player specific e. g. mute, volume, ...
 
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) URI'S EXAMPLES
+Parts of the uri are masked with ***. 
+
 Station - TuneIn<br/>
 `x-sonosapi-stream:s42824?sid=254&flags=8224&sn=0`
 
 Station - Amazon Prime<br/>
 `x-sonosapi-radio:catalog%2fstations%2***%2f%23chunk-***?sid=201&flags=8300&sn=14`
+
+Playlist - Music Library (imported)<br>
+x-file-cifs://192.168.178.20/MultiMedia/Music/My%20Music/TestPl.m3u
 
 Playlist - Amazon Prime, standard<br/>
 `x-rincon-cpcontainer:1006206ccatalog%2fplaylists%2f***%2f%23prime_playlist?sid=201&flags=8300&sn=14`
