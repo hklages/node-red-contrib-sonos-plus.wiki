@@ -13,7 +13,7 @@ The **functions** are grouped into 5 nodes.
 - _Manage Radio_ node: Performs radio performs (e. g activate a TuneIn radio, Amazon Prime radio station, ... )
 
 ## Recommendations
-1. Have a look at the [Nodes and Commands](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.-Nodes-and-Commands) and  [How To](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/B.-How-To-and-Examples) and read the [SONOS Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/C.-SONOS-Concept) to understand: 
+1. Have a look at the [Nodes and Commands](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.-Nodes-and-Commands) and  [How To](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/B.-How-To-and-Examples). Read the [SONOS Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/C.-SONOS-Concept) to understand: 
 - the difference between the SONOS queue and stations (= radio, streams).  
 - the "My Sonos" favorites (stations, playlists, albums, songs)
 
