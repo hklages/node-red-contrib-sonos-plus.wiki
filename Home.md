@@ -3,7 +3,7 @@
 ## Introduction
 **`node-red-contrib-sonos-plus`** is a set of [NodeRED](https://nodered.org/) nodes to control [SONOS](https://www.sonos.com) player in your local WLAN. 
 
-Testing is done on Raspberry Pi and then deployed to the Homematic CCU3 running [RedMatic].(https://github.com/rdmtc/RedMatic)
+Testing is done on Raspberry Pi and then deployed to the Homematic CCU3 running [RedMatic](https://github.com/rdmtc/RedMatic).
 
 The **functions** are grouped into 5 nodes.
 - _Config_ node: Select SONOS player, stores serial number or IP address
@@ -13,7 +13,7 @@ The **functions** are grouped into 5 nodes.
 - _Manage Radio_ node: Performs radio performs (e. g activate a TuneIn radio, Amazon Prime radio station, ... )
 
 ## Recommendations
-1. Have a look at the [commands](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.-Nodes-and-Commands) and  [How To](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/B.-How-To-and-Examples) and read the [SONOS Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/C.-SONOS-Concept) to understand: 
+1. Have a look at the [Nodes and Commands](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.-Nodes-and-Commands) and  [How To](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/B.-How-To-and-Examples) and read the [SONOS Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/C.-SONOS-Concept) to understand: 
 - the difference between the SONOS queue and stations (= radio, streams).  
 - the "My Sonos" favorites (stations, playlists, albums, songs)
 
