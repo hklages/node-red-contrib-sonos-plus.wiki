@@ -1,4 +1,4 @@
-![SONOS small](https://user-images.githubusercontent.com/17273119/64473688-1759a400-d16a-11e9-834f-c71a1568ba96.png)
+![SONOS Player](https://user-images.githubusercontent.com/17273119/64762112-d41e7d00-d53d-11e9-8077-24df892943f6.png)
 
 ## Recommendations
 1. Have a look at the [Examples-simple](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Examples-simple) and  [Examples-complex](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Examples-complex) and read the [SONOS Player Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/SONOS-Player-Concept) to understand 
