@@ -1,4 +1,4 @@
-![SONOS Player](https://user-images.githubusercontent.com/17273119/64762112-d41e7d00-d53d-11e9-8077-24df892943f6.png)
+![PLAYER](https://user-images.githubusercontent.com/17273119/64766601-8ce8ba00-d546-11e9-92e3-fc6f68f1717a.png)
 
 ## Recommendations
 1. Have a look at the [Examples-simple](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Examples-simple) and  [Examples-complex](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Examples-complex) and read the [SONOS Player Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/SONOS-Player-Concept) to understand: 
@@ -15,7 +15,7 @@
 
 ## Planned but not committed roadmap
 - 2019-08 COMPLETED Update to the newest version of dependencies (node-sonos), use My_SONOS to select radio stations, use TuneIn Radio id to select radio stations, improve debugging, logging capabilities, fix join_group, leave_group and get group information
-- 2019-09 COMPLETED Insert SONOS, MusicLibrary and Amazon Prime stardard playlist into SONOS queue, Activate line-in
+- 2019-09 COMPLETED Insert SONOS, Music Library, and Amazon Prime standard playlist into SONOS queue, Activate line-in
 - 2019-09/10 STARTED Notification
 - 2019-09/10 Spotify functionality
 - 2019-09/10 STARTED More queue handling, playlist handling
