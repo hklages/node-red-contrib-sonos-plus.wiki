@@ -1,5 +1,5 @@
 ### How to start the SONOS queue and play songs sequentially?
-Use <i>Manage Queue</i> node, command `activate_queue`. The SONOS queue must contain at least one song.
+Use <i>Mng Queue</i> node, command `activate_queue`. The SONOS queue must contain at least one song.
 You can switch back to streams (aka stations) by simply selecting a station (play_... commands).
 
 ### How to insert (feed) songs into the SONOS queue?
