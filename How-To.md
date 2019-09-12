@@ -7,6 +7,7 @@ There are several options:
 - insert song by song with uri (insert_uri)
 - insert a playlist from Music Library or Music services (insert_xxxx_playlist)
 - insert a SONOS playlist
+
 Executing one of these commands will 
 
 ### How to modify the SONOS queue? 
