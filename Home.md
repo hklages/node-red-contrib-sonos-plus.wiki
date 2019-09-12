@@ -1,7 +1,7 @@
 ![PLAYER](https://user-images.githubusercontent.com/17273119/64766601-8ce8ba00-d546-11e9-92e3-fc6f68f1717a.png)
 
 ## Introduction
-A set of [NodeRED](https://nodered.org/) nodes to control [SONOS](https://www.sonos.com) player in your local WLAN. 
+**`node-red-contrib-sonos-plus`** is a set of [NodeRED](https://nodered.org/) nodes to control [SONOS](https://www.sonos.com) player in your local WLAN. 
 
 Testing is done on Raspberry Pi and then deployed to the Homematic CCU3 running [RedMatic](https://github.com/rdmtc/RedMatic)
 
