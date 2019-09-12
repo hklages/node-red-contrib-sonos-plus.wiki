@@ -7,10 +7,10 @@ Testing is done on Raspberry Pi and then deployed to the Homematic CCU3 running 
 
 The **functions** are grouped into 5 nodes.
 - _Config_ node: Select SONOS player, stores serial number or IP address
-- _Control player_ node: Execute basic SONOS player commands (e.g. play, stop, pause, join/leave group ...)
-- _Get status_ node: Get information about the current state of SONOS player (e. g. playing, volume, groups, song info, media info, ...)
-- _Manage queue_ node: Performs queue performs (e. g. activate queue and start playing, get queue information, insert into the SONOS queue)
-- _Manage radio_ node: Performs radio performs (e. g activate a TuneIn radio, Amazon Prime radio station, ... )
+- _Control Player_ node: Execute basic SONOS player commands (e.g. play, stop, pause, join/leave group ...)
+- _Get Status_ node: Get information about the current state of SONOS player (e. g. playing, volume, groups, song info, media info, ...)
+- _Manage Queue_ node: Performs queue performs (e. g. activate queue and start playing, get queue information, insert into the SONOS queue)
+- _Manage Radio_ node: Performs radio performs (e. g activate a TuneIn radio, Amazon Prime radio station, ... )
 
 ## Recommendations
 1. Have a look at the [commands](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Nodes-and-Commands) and  [How To](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/How-To) and read the [SONOS Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/SONOS-Concept) to understand: 
