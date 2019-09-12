@@ -1,14 +1,15 @@
-## Content
-
 ### 1. How to start the SONOS queue and play songs sequentiell
 Use <i>Manage queue</i> node, command `activate_queue`. The SONOS queue must contain at least one song.
+You can switch back to streams (aka stations) by simply selecting a station (play_... commands).
 
-### 2. How to insert (feed) songs into the SONOS Queue)
+### 2. How to insert (feed) songs into the SONOS Queue
 There are several options: 
 - insert song by song with uri (insert_uri)
 - insert a playlist from Music Library or Music services (insert_xxxx_playlist)
 - insert a SONOS playlist
 Executing one of these commands will 
+
+
 
 ### 2. Replaces all songs in the "SONOS queue" with all songs from first "SONOS playlist" in "My Sonos"
 
