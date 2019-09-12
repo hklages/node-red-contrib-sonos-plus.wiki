@@ -1,7 +1,7 @@
 ![PLAYER](https://user-images.githubusercontent.com/17273119/64766601-8ce8ba00-d546-11e9-92e3-fc6f68f1717a.png)
 
 ## Recommendations
-1. Have a look at the [Examples](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Examples) and  [How To](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/How-To) and read the [SONOS Player Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/SONOS-Player-Concept) to understand: 
+1. Have a look at the [Examples](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Examples) and  [How To](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/How-To) and read the [SONOS Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/SONOS-Concept) to understand: 
 - the difference between the SONOS queue and stations (= radio, streams).  
 - the "My Sonos" favorites (stations, playlists, albums, songs)
 
