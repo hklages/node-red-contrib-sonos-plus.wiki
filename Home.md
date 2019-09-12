@@ -3,7 +3,7 @@
 ## Introduction
 **`node-red-contrib-sonos-plus`** is a set of [NodeRED](https://nodered.org/) nodes to control [SONOS](https://www.sonos.com) player in your local WLAN. 
 
-Testing is done on Raspberry Pi and then deployed to the Homematic CCU3 running [RedMatic](https://github.com/rdmtc/RedMatic).
+Testing is done on Raspberry Pi and then deployed to the Homematic CCU3 running [RedMatic](https://github.com/rdmtc/RedMatic/blob/master/README.en.md).
 
 The **functions** are grouped into 5 nodes.
 - _Config_ node: Select SONOS player, stores serial number or IP address
