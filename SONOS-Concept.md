@@ -23,7 +23,7 @@ There are different types of playlists:
 
 - playlists from other music services. These can not be modified in the SONOS App. Some services provide their own tools to create and modify playlists. 
 
-Hint: Don't mix up SONOS playlists with the SONOS queue. 
+Hint: Don't mix up SONOS playlists with the SONOS queue.<br/>
 Hint: Don't mix up SONOS playlists with My Sonos.  
 
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) MY SONOS
