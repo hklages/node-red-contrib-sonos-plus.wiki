@@ -16,7 +16,7 @@ Currently, you can erase the complete queue with `flush_queue` or remove a singl
 ### How to play a stream (radio station)
 There are multiple options to start playing a stream. 
 - Easiest is by selecting a TuneIn radio station with the command `play_tunein`
-- Add your station to My Sonos and use the command `play_mysonos` from <i>Mgn Radio<i/>node
+- Add your station to My Sonos and use the command `play_mysonos` from <i>Mgn Radio</i>node.
 
 ## Examples
 2. Replaces all songs in the "SONOS queue" with all songs from first "SONOS playlist" in "My Sonos"
