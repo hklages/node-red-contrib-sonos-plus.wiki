@@ -4,6 +4,7 @@
 Use <i>Manage queue</i> node, command `activate_queue`. The SONOS queue must contain at least one song.
 
 ### 2. How to insert (feed) songs into the SONOS Queue)
+
 There are several options: 
 - insert song by song with uri (insert_uri)
 - insert a playlist from Music Library or Music services (insert_xxxx_playlist)
