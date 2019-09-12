@@ -38,8 +38,9 @@ In the SONOS APP select a radio station and start it. Use `get_mediainfo` in <i>
 
 6. Inserts songs from a Music Library into the SONOS queue und starts playing from the beginning. In the first case, the playlist is identified by parts of its name, in the second case insert by full location. 
 
-7. Prepare SONOS player to be ready to play either a specific playlist or radion
-This can be used to prepare the player in the night and after wake up only "push" the player button to play the favorite morning song. 
+7. Prepare SONOS player to be ready to play either a specific playlist or radio station.
+
+This can be used to prepare the player in the night and after wake up only "push" the player button to play your favorite morning song. 
 
 ![7PreparePlayer](https://user-images.githubusercontent.com/17273119/64809618-0067e700-d59a-11e9-82cb-55a2ebcf4546.png)
 
