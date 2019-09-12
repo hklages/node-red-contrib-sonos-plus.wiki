@@ -23,6 +23,8 @@ There are multiple options to start playing a stream.
 In the SONOS APP select a radio station and start it. Use `get_mediainfo` in <i>Get Status</i> node and examine `payload.CurrentURI`. There you can find the id, starting with s.  
 
 ## Examples
+1. Activates the Sonos queue.
+
 2. Replaces all songs in the "SONOS queue" with all songs from first "SONOS playlist" in "My Sonos"
 
 3. Play the specific radio station "Radio Arabella" | "Best of Love" from "My Sonos" radio stations.  "Radio Arabella" is from TuneIn; "Best of Love" is from "Amazon Prime". 
