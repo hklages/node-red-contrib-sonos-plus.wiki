@@ -3,10 +3,12 @@
 ## Summary
 A set of [NodeRED](https://nodered.org/) nodes to control SONOS player in your local WLAN. 
 
+Testing is done on Raspberry Pi and then deployed to the Homematic CCU3 running [RedMatic](https://github.com/rdmtc/RedMatic)
+
 The functions are grouped into 5 nodes.
 - _Config_ node: Select SONOS player, stores serial number or IP address
 - _Control player_ node: Execute basic SONOS player commands (e.g. play, stop, pause, join/leave group ...)
-- _Get status_ node: Get information about current state of SONOS player (e. g. playing, volume, groups, song info, media info, ...)
+- _Get status_ node: Get information about the current state of SONOS player (e. g. playing, volume, groups, song info, media info, ...)
 - _Manage queue_ node: Performs queue performs (e. g. activate queue and start playing, get queue information, insert into queue)
 - _Manage radio_ node: Performs radio performs (e. g activate a TuneIn radio, Amazon Prime radio station, ... )
 
