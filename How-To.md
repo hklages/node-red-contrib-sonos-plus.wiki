@@ -23,17 +23,20 @@ There are multiple options to start playing a stream.
 In the SONOS APP select a radio station and start it. Use `get_mediainfo` in <i>Get Status</i> node and examine `payload.CurrentURI`. There you can find the id, starting with s.  
 
 ## Examples
-1. Activates the Sonos queue.
+1. Activate the Sonos queue.
 
-2. Replaces all songs in the "SONOS queue" with all songs from first "SONOS playlist" in "My Sonos"
+2. Replace all songs in the "SONOS queue" with all songs from first "SONOS playlist" in "My Sonos"
 
 3. Play the specific radio station "Radio Arabella" | "Best of Love" from "My Sonos" radio stations.  "Radio Arabella" is from TuneIn; "Best of Love" is from "Amazon Prime". 
 
-4. Play second station from "My Sonos" radio stations (only TuneIn, Amazon Prime)  - checks whether second stations exist
+4. Play the second station from "My Sonos" radio stations (only TuneIn, Amazon Prime)  - checks whether second stations exist.
 
 5. Activate (play) stream from "line in" on a SONOS Play:5. "line in" is only available at some players and the URI may differ. You can get the uri by activating "line in" in the SONOS APP and then use "get_mediainfo", property "media.CurrentURI" to get the right uri. 
 
-6. Inserts songs from a Music Library into the SONOS queue und starts playing from beginning. In the first case, the playlist is identified by parts of its name, in the second case insert by full location. 
+6. Inserts songs from a Music Library into the SONOS queue und starts playing from the beginning. In the first case, the playlist is identified by parts of its name, in the second case insert by full location. 
+
+7. Prepare SONOS player to be ready to play either a specific playlist or radion
+This can be used to prepare the player in the night and after wake up only "push" the player button to play the favorite morning song. 
 
 ***
 
