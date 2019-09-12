@@ -1,14 +1,22 @@
 ## Content
 
-1. Activate (start playing) "SONOS queue". The "SONOS queue" must contain at least one song. 
+### 1. How to start the SONOS queue and play songs sequentiell
+Use <i>Manage queue</i> node, command `activate_queue`. The SONOS queue must contain at least one song.
 
-2. Replaces all songs in the "SONOS queue" with all songs from first "SONOS playlist" in "My Sonos"
+### 2. How to insert (feed) songs into the SONOS Queue)
+There are several options: 
+- insert song by song with uri (insert_uri)
+- insert a playlist from Music Library or Music services (insert_xxxx_playlist)
+- insert a SONOS playlist
 
-3. Play the specific radio station "Radio Arabella" | "Best of Love" from "My Sonos" radio stations.  "Radio Arabella" is from TuneIn; "Best of Love" is from "Amazon Prime". 
 
-4. Play second station from "My Sonos" radio stations (only TuneIn, Amazon Prime)  - checks whether second stations exist
+### 2. Replaces all songs in the "SONOS queue" with all songs from first "SONOS playlist" in "My Sonos"
 
-5. Activate (play) stream from "line in" on a SONOS Play:5. "line in" is only available at some players and the URI may differ. You can get the uri by activating "line in" in the SONOS APP and then use "get_mediainfo", property "media.CurrentURI" to get the right uri. 
+### 3. Play the specific radio station "Radio Arabella" | "Best of Love" from "My Sonos" radio stations.  "Radio Arabella" is from TuneIn; "Best of Love" is from "Amazon Prime". 
+
+### 4. Play second station from "My Sonos" radio stations (only TuneIn, Amazon Prime)  - checks whether second stations exist
+
+### 5. Activate (play) stream from "line in" on a SONOS Play:5. "line in" is only available at some players and the URI may differ. You can get the uri by activating "line in" in the SONOS APP and then use "get_mediainfo", property "media.CurrentURI" to get the right uri. 
 
 6. Inserts songs from a Music Library into the SONOS queue und starts playing from beginning. In the first case, the playlist is identified by parts of its name, in the second case insert by full location. 
 
