@@ -8,11 +8,15 @@ There are several options:
 - insert a playlist from Music Library or Music services (insert_xxxx_playlist)
 - insert a SONOS playlist
 
-Executing one of these commands will 
+Executing one of these commands will add the songs to the Sonos queue.
 
 ### How to modify the SONOS queue? 
 Currently, you can erase the complete queue with `flush_queue` or remove a single song with `remove_song`.
 
+### How to play a stream (radio station)
+There are multiple options to start playing a stream. 
+- Easiest is by selecting a TuneIn radio station with the command `play_tunein`
+- Add your station to My Sonos and use the command `play_mysonos` from <i>Mgn radio<i/>node
 
 ## Examples
 2. Replaces all songs in the "SONOS queue" with all songs from first "SONOS playlist" in "My Sonos"
