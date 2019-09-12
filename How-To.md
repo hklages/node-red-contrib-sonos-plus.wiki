@@ -1,25 +1,26 @@
-### 1. How to start the SONOS queue and play songs sequentiell
+### How to start the SONOS queue and play songs sequentially?
 Use <i>Manage queue</i> node, command `activate_queue`. The SONOS queue must contain at least one song.
 You can switch back to streams (aka stations) by simply selecting a station (play_... commands).
 
-### 2. How to insert (feed) songs into the SONOS Queue
+### How to insert (feed) songs into the SONOS queue?
 There are several options: 
 - insert song by song with uri (insert_uri)
 - insert a playlist from Music Library or Music services (insert_xxxx_playlist)
 - insert a SONOS playlist
 Executing one of these commands will 
 
+### How to modify the SONOS queue? 
+Currently, you can erase the complete queue with `flush_queue` or remove a single song with `remove_song`.
 
+Examples 2. Replaces all songs in the "SONOS queue" with all songs from first "SONOS playlist" in "My Sonos"
 
-### 2. Replaces all songs in the "SONOS queue" with all songs from first "SONOS playlist" in "My Sonos"
+Examples 3. Play the specific radio station "Radio Arabella" | "Best of Love" from "My Sonos" radio stations.  "Radio Arabella" is from TuneIn; "Best of Love" is from "Amazon Prime". 
 
-### 3. Play the specific radio station "Radio Arabella" | "Best of Love" from "My Sonos" radio stations.  "Radio Arabella" is from TuneIn; "Best of Love" is from "Amazon Prime". 
+Examples 4. Play second station from "My Sonos" radio stations (only TuneIn, Amazon Prime)  - checks whether second stations exist
 
-### 4. Play second station from "My Sonos" radio stations (only TuneIn, Amazon Prime)  - checks whether second stations exist
+Example 5. Activate (play) stream from "line in" on a SONOS Play:5. "line in" is only available at some players and the URI may differ. You can get the uri by activating "line in" in the SONOS APP and then use "get_mediainfo", property "media.CurrentURI" to get the right uri. 
 
-### 5. Activate (play) stream from "line in" on a SONOS Play:5. "line in" is only available at some players and the URI may differ. You can get the uri by activating "line in" in the SONOS APP and then use "get_mediainfo", property "media.CurrentURI" to get the right uri. 
-
-6. Inserts songs from a Music Library into the SONOS queue und starts playing from beginning. In the first case, the playlist is identified by parts of its name, in the second case insert by full location. 
+Example Inserts songs from a Music Library into the SONOS queue und starts playing from beginning. In the first case, the playlist is identified by parts of its name, in the second case insert by full location. 
 
 ***
 
