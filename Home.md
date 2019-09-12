@@ -1,7 +1,7 @@
 ![PLAYER](https://user-images.githubusercontent.com/17273119/64766601-8ce8ba00-d546-11e9-92e3-fc6f68f1717a.png)
 
 ## Summary
-A set of NodeRed nodes to control SONOS player in your local WLAN.
+A set of [NodeRED](https://nodered.org/) nodes to control SONOS player in your local WLAN. 
 
 The functions are grouped into 5 nodes.
 - _Config_ node: Select SONOS player, stores serial number or IP address
@@ -9,6 +9,8 @@ The functions are grouped into 5 nodes.
 - _Get status_ node: Get information about current state of SONOS player (e. g. playing, volume, groups, song info, media info, ...)
 - _Manage queue_ node: Performs queue performs (e. g. activate queue and start playing, get queue information, insert into queue)
 - _Manage radio_ node: Performs radio performs (e. g activate a TuneIn radio, Amazon Prime radio station, ... )
+
+Testing is done on Raspberry Pi and used on Homematic CCU3 with [Redmatic](https://github.com/rdmtc/RedMatic)
 
 ## Recommendations
 1. Have a look at the [commands](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/Nodes-and-Commands) and  [How To](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/How-To) and read the [SONOS Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/SONOS-Concept) to understand: 
