@@ -1,8 +1,7 @@
 **W O R K`      `IN`       `P R O G R E S S**
 
 Use node "Get Status" and send command `get_mediainfo`. Output is in `msg.payload.CurrentURI`
-The mac address for the Play:5 is "5CAAFD002236".
-The mac address for the Beam is "949F3EC13B99".
+The mac addresses are: Play:5 "5CAAFD002236", Beam: "949F3EC13B99".
 
 Parts of the uri are masked with ***. 
 
