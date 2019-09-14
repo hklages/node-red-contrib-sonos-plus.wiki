@@ -4,12 +4,26 @@ Use node "Get Status" and send command `get_mediainfo`. Output is in `msg.payloa
 
 Parts of the uri are masked with ***. 
 
+## Queue
+`x-rincon-queue:RINCON_5CAAFD00223601400#0`
+
+## Line In Play:5
+`x-rincon-stream:RINCON_5CAAFD00223601400`
+
+## TV in Beam
+`x-sonos-htastream:RINCON_949F3EC13B9901400:spdif`
+
 ## Station
 TuneIn<br/>
 `x-sonosapi-stream:s42824?sid=254&flags=8224&sn=0`
 
 Amazon Prime<br/>
 `x-sonosapi-radio:catalog%2fstations%2***%2f%23chunk-***?sid=201&flags=8300&sn=14`
+
+
+
+***
+
 
 ## Playlist
 Music Library (imported)<br>
