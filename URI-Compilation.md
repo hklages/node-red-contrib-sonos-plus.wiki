@@ -1,5 +1,7 @@
 **W O R K`      `IN`       `P R O G R E S S**
 
+Use node "Get Status" and send command `get_mediainfo`. Output is in `msg.payload.CurrentURI`
+
 Parts of the uri are masked with ***. 
 
 ## Station
