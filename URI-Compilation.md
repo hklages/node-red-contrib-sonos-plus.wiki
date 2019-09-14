@@ -10,9 +10,11 @@ Parts of the uri are masked with ***.
 
 ## Line In Play:5
 `x-rincon-stream:RINCON_5CAAFD00223601400`
+Activation: `setAVTransportURI`
 
-## TV in Beam
+## TV in Beam/Playbar
 `x-sonos-htastream:RINCON_949F3EC13B9901400:spdif`
+Activation: `setAVTransportURI`
 
 ## Station
 TuneIn / Amazon <br/>
