@@ -15,10 +15,8 @@ Parts of the uri are masked with ***.
 `x-sonos-htastream:RINCON_949F3EC13B9901400:spdif`
 
 ## Station
-TuneIn<br/>
+TuneIn / Amazon <br/>
 `x-sonosapi-stream:s42824?sid=254&flags=8224&sn=0`
-or 
-Amazon Prime<br/>
 `x-sonosapi-radio:catalog%2fstations%2***%2f%23chunk-***?sid=201&flags=8300&sn=14`
 
 ## Grouped
