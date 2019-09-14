@@ -21,8 +21,9 @@ or
 Amazon Prime<br/>
 `x-sonosapi-radio:catalog%2fstations%2***%2f%23chunk-***?sid=201&flags=8300&sn=14`
 
-## Grouped (here Play:5 is leader, Beam is member)
-x-rincon:RINCON_5CAAFD00223601400
+## Grouped
+Play:5 is leader, Beam is a member. Following sequence is from Beam.
+`x-rincon:RINCON_5CAAFD00223601400`
 
 ***
 
