@@ -20,7 +20,7 @@ TuneIn / Amazon <br/>
 `x-sonosapi-radio:catalog%2fstations%2***%2f%23chunk-***?sid=201&flags=8300&sn=14`
 
 ## Grouped
-Play:5 is leader, Beam is a member. Following sequence is from Beam.
+Play:5 is leader, Beam is a member. Following sequence is from Beam: <br/>
 `x-rincon:RINCON_5CAAFD00223601400`
 
 ***
