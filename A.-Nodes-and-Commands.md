@@ -1,5 +1,5 @@
 ## Overview
-Currently, I have 3 players named Sonos, Wohnzimmer, Bad and in My Sonos the following playlist: 
+Currently, I have 3 players named Sonos (configNode name sonos), Wohnzimmer (wz), Bad (bad) and in My Sonos the following playlist: 
 - Music Library: MLAdele, ML10CC, MLDireStraits
 - Amazon Prime: Neu in Prime Music, Best of Prime Music
 - Sonos: SonosDido, SonosMix
