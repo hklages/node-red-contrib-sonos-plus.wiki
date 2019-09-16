@@ -1,4 +1,8 @@
 ## Overview
+Currently, I have 3 players named Sonos, Wohnzimmer, Bad and in My Sonos the following playlist: 
+- Music Library: MLAdele, ML10CC, MLDireStraits
+- Amazon Prime: Neu in Prime Music, Best of Prime Music
+- Sonos: SonosDido, SonosMix
 
 ![Example simple](https://user-images.githubusercontent.com/17273119/64762332-4000e580-d53e-11e9-8e79-c1a6350cac66.png)
 
