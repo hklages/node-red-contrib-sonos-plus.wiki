@@ -3,6 +3,9 @@ Currently, I have 3 players named Sonos (configNode name sonos), Wohnzimmer (wz)
 - Music Library: MLAdele, ML10CC, MLDireStraits
 - Amazon Prime: Neu in Prime Music, Best of Prime Music
 - Sonos: SonosDido, SonosMix
+and the following stations: 
+- NDR
+- Radio Arabella
 
 ![Example simple](https://user-images.githubusercontent.com/17273119/64762332-4000e580-d53e-11e9-8e79-c1a6350cac66.png)
 
