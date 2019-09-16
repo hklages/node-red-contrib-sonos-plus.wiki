@@ -5,8 +5,8 @@ Currently, I have 3 players named Sonos (configNode name sonos), Wohnzimmer (wz)
 - Sonos: SonosDido, SonosMix<br/>
 
 and the following stations: 
-- NDR
-- Radio Arabella
+- TuneIn: NDR, Radio Arabella
+- Amazon Prime: Best of Lovesongs, Pop-Hits, Entspannter Pop
 
 ![Example simple](https://user-images.githubusercontent.com/17273119/64762332-4000e580-d53e-11e9-8e79-c1a6350cac66.png)
 
