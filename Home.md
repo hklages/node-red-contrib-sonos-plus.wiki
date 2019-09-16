@@ -9,8 +9,8 @@ The **functions** are grouped into 5 nodes.
 - _Config_ node: Select SONOS player, stores serial number or IP address
 - _Control Player_ node: Execute basic SONOS player commands (e.g. play, stop, pause, join/leave group ...)
 - _Get Status_ node: Get information about the current state of SONOS player (e. g. playing, volume, groups, song info, media info, ...)
-- _Manage Queue_ node: Performs queue performs (e. g. activate queue and start playing, get queue information, insert into the SONOS queue)
-- _Manage Radio_ node: Performs radio performs (e. g activate a TuneIn radio, Amazon Prime radio station, ... )
+- _Manage Queue_ node: Performs queue related commands (e. g. activate queue and start playing, get queue information, insert into the SONOS queue)
+- _Manage Radio_ node: Performs radio related commands (e. g activate a TuneIn radio, Amazon Prime radio station, ... )
 
 ## Recommendations
 1. Have a look at the [Nodes and Commands](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.-Nodes-and-Commands) and  [How To](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/B.-How-To-and-Examples). Read the [SONOS Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/C.-SONOS-Concept) to understand: 
