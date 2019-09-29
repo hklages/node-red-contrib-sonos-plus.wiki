@@ -33,5 +33,8 @@ Hint: Don't mix up SONOS playlists with My Sonos.
 * Albums: From music services or music libraries
 * Songs: From music services or music libraries
 
+## ![#3388FF](https://placehold.it/18/3388FF?text=+) NOTIFICATION
+Notifications are useful in case you need to shortly interrupted the current song and play an alarm or message and afterwards continue playing the original song. This capability is not built into the SONOS systems. The work around is to capture as good as possible the current state of the SONOS player, play the notification and restore the original state. 
+
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) GROUPING (ZONE) SONOS PLAYER
 SONOS players may be **grouped** together (forming a **Zone**) to play the same song/stream in synch. In each group, there is exactly one **leading player**. Several commands (play, stop, activate queue, radio, .. )  will impact all group members when having been send to the leading player. Other commands are only SONOS player specific e. g. mute, volume, ...
