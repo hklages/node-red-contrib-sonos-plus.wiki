@@ -3,7 +3,7 @@
 ## Introduction
 **`node-red-contrib-sonos-plus`** is a set of [NodeRED](https://nodered.org/) nodes to control [SONOS](https://www.sonos.com) player in your local LAN/WLAN. 
 
-Works well with RedMatic!
+Works well with [RedMatic!](https://github.com/rdmtc/RedMatic/blob/master/README.en.md).
 
 The **functions** are grouped into 5 nodes.
 - _Config_ node: Select SONOS player, stores serial number or IP address
