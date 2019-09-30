@@ -8,7 +8,8 @@ and the following stations:
 - TuneIn: NDR, Radio Arabella
 - Amazon Prime: Best of Lovesongs, Pop-Hits, Entspannter Pop
 
-![Nodes Commands 2019-09-17](https://user-images.githubusercontent.com/17273119/65056598-72ad4280-d971-11e9-9159-0768ec3042f2.png)
+
+![Basic Commands](https://user-images.githubusercontent.com/17273119/65905777-7c976280-e3c1-11e9-86f3-0ea8be1a5a3c.png)
 
 ## Description
 
