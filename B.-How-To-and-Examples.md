@@ -5,11 +5,11 @@ There are multiple options to start playing a stream.
 - Easiest is by selecting a TuneIn radio station with the command `play_tunein` and radio id.
 - Add your station to My Sonos and use the command `play_mysonos` from <i>Mgn Radio</i> node.
 
-### How to add a stream (http format) to My Sonos? 
-Use your Android app: browse -> Radio by TuneIn -> My Radio Stations -> Menu (3 dots) -> Add New Radio Station (enter streaming url- for instance `http://www.fritz.de/live.m3u` then finaly use Menu again and Add to My Sonos.
-
 ### How to figure out the TuneIn radio id?
 In the SONOS APP select a radio station and start it. Use `get_mediainfo` in <i>Get Status</i> node and examine `payload.CurrentURI`. There you can find the id, starting with s.  
+
+### How to add a stream (http format) to My Sonos? 
+Use your Android app: browse -> Radio by TuneIn -> My Radio Stations -> Menu (3 dots) -> Add New Radio Station (enter streaming url- for instance `http://www.fritz.de/live.m3u` then finaly use Menu again and Add to My Sonos.
 
 ### How to start the SONOS queue and play songs sequentially? See B.
 Use <i>Mng Queue</i> node, command `activate_queue`. The SONOS queue must contain at least one song.
