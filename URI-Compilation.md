@@ -19,7 +19,7 @@ Activation: `setAVTransportURI`
 ## Station
 TuneIn / Amazon / html url <br/>
 `x-sonosapi-stream:s42824?sid=254&flags=8224&sn=0`<br/>
-`x-sonosapi-radio:catalog%2fstations%2***%2f%23chunk-***?sid=201&flags=8300&sn=14`
+`x-sonosapi-radio:catalog%2fstations%2***%2f%23chunk-***?sid=201&flags=8300&sn=14`<br/>
 `x-rincon-mp3radio://http://www.fritz.de/live.m3u`
 
 ## Grouped
