@@ -62,4 +62,6 @@ Line in (Play:5)<br/>
 TV in Beam
 `x-sonos-htastream:RINCON_949F3EC13B9901400:spdif`
 
-
+## Radio Stations
+`http://live.radioarabella.de/stream?ref=radioarabella.de`<br/>
+`http://www.fritz.de/live.m3u`
