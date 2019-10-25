@@ -65,3 +65,15 @@ TV in Beam
 ## Radio Stations
 `http://live.radioarabella.de/stream?ref=radioarabella.de`<br/>
 `http://www.fritz.de/live.m3u`
+`http://br-br1-obb.cast.addradio.de/br/br1/obb/mp3/128/stream.mp3`
+`http://br-br1-schwaben.cast.addradio.de/br/br1/schwaben/mp3/128/stream.mp3`
+`http://br-br1-nbopf.cast.addradio.de/br/br1/nbopf/mp3/128/stream.mp3`
+`http://br-br1-franken.cast.addradio.de/br/br1/franken/mp3/128/stream.mp3`
+`http://br-br1-mainfranken.cast.addradio.de/br/br1/mainfranken/mp3/128/stream.mp3`
+`http://br-br2-nord.cast.addradio.de/br/br2/nord/mp3/128/stream.mp3`
+`http://br-br2-sued.cast.addradio.de/br/br2/sued/mp3/128/stream.mp3`
+`http://br-br3-live.cast.addradio.de/br/br3/live/mp3/128/stream.mp3`
+`http://br-b5aktuell-live.cast.addradio.de/br/b5aktuell/live/mp3/128/stream.mp3`
+`http://br-b5plus-live.cast.addradio.de/br/b5plus/live/mp3/128/stream.mp3`
+`http://br-bayernplus-live.cast.addradio.de/br/bayernplus/live/mp3/128/stream.mp3`
+`http://br-puls-live.cast.addradio.de/br/puls/live/mp3/128/stream.mp3`
