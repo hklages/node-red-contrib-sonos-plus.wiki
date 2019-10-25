@@ -56,7 +56,7 @@ Amazon Prime<br/>
 `x-sonosapi-hls-static:catalog%2ftracks%2f***%2f%3fplaylistAsin%3d***%26playlistType%3dprimePlaylist?sid=201&flags=0&sn=14`
 
 ## Others
-Line in (Play:5)<br/>
+Line in (Play:5)
 `x-rincon-stream:RINCON_5CAAFD00223601400`
 
 TV in Beam
