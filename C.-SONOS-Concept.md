@@ -32,7 +32,7 @@ Hint: Don't mix up SONOS playlists with My Sonos.
 * Playlists: SONOS playlist, created by yourself but also predefined from music services, libraries
 * Albums: From music services or music libraries
 * Songs: From music services or music libraries
-* My Radio Stations from TuneIn - this category can not be accessed so far. It is recommended to add a TuneIn Radio Station to "Stations" (see the second item)
+* My Radio Stations from TuneIn - this category can not be accessed so far (no uri). It is recommended to add a TuneIn Radio Station to "Stations" (see the second item) instead.
 
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) NOTIFICATION
 Notifications are useful in case you need to shortly interrupt the current song and play an alarm or message and afterward continue playing the original song. This capability is not built into the SONOS systems. The workaround is to capture as good as possible the current state of the SONOS player, play the notification and restore the original state. 
