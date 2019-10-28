@@ -7,7 +7,7 @@
 As sources for the first two types, there are 
 * **Music libraries**, a collection of songs, usually hosted on a NAS server or PC in the network. Music libraries have to be set up in the SONOS APP with "manage music libraries".   
 
-* **Music services** like TuneIn, Amazon, Spotify, Deezer, etc. Music services have to be added in the SONOS APP except for the build-in service TuneIn.
+* **Music services** like TuneIn, Amazon, Spotify, Deezer, etc. Music services have to be added to the SONOS APP except for the build-in service TuneIn.
 
 * other sources like music on the smartphone. 
 
@@ -32,9 +32,10 @@ Hint: Don't mix up SONOS playlists with My Sonos.
 * Playlists: SONOS playlist, created by yourself but also predefined from music services, libraries
 * Albums: From music services or music libraries
 * Songs: From music services or music libraries
+* My Radio Stations from TuneIn - this category can not be accessed so far. It is recommended to add a TuneIn Radio Station to "Stations" (see the second item)
 
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) NOTIFICATION
-Notifications are useful in case you need to shortly interrupt the current song and play an alarm or message and afterwards continue playing the original song. This capability is not built into the SONOS systems. The work around is to capture as good as possible the current state of the SONOS player, play the notification and restore the original state. 
+Notifications are useful in case you need to shortly interrupt the current song and play an alarm or message and afterward continue playing the original song. This capability is not built into the SONOS systems. The workaround is to capture as good as possible the current state of the SONOS player, play the notification and restore the original state. 
 
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) GROUPING (ZONE) SONOS PLAYER
 SONOS players may be **grouped** together (forming a **Zone**) to play the same song/stream in synch. In each group, there is exactly one **leading player**. Several commands (play, stop, activate queue, radio, .. )  will impact all group members when having been send to the leading player. Other commands are only SONOS player specific e. g. mute, volume, ...
