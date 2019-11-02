@@ -1,4 +1,4 @@
-![PLAYER](https://user-images.githubusercontent.com/17273119/64766601-8ce8ba00-d546-11e9-92e3-fc6f68f1717a.png)
+![sonos](https://user-images.githubusercontent.com/17273119/68068183-0cc71f80-fd53-11e9-8c51-bfa1681c3646.png)
 
 ## Introduction
 **`node-red-contrib-sonos-plus`** is a set of [NodeRED](https://nodered.org/) nodes to control [SONOS](https://www.sonos.com) player in your local LAN/WLAN. 
