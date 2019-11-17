@@ -62,7 +62,7 @@ Line in (Play:5)
 TV in Beam
 `x-sonos-htastream:RINCON_949F3EC13B9901400:spdif`
 
-## Radio Stations ( use Manage Radio - play_httpradio
+## Radio Stations ( use Manage Radio - play_httpradio since 1.0.0)
 * `http://live.radioarabella.de/stream?ref=radioarabella.de`<br/>
 * `http://www.fritz.de/live.m3u`
 * `http://br-br1-obb.cast.addradio.de/br/br1/obb/mp3/128/stream.mp3`
