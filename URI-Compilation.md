@@ -5,7 +5,7 @@ The mac addresses are: Play:5 "5CAAFD002236", Beam: "949F3EC13B99".
 
 Parts of the uri are masked with ***. 
 
-## Queue
+## Queue (use Manage Queue - activate_queue)
 `x-rincon-queue:RINCON_5CAAFD00223601400#0`
 
 ## Line In Play:5
