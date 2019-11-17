@@ -56,13 +56,13 @@ Amazon Prime<br/>
 `x-sonosapi-hls-static:catalog%2ftracks%2f***%2f%3fplaylistAsin%3d***%26playlistType%3dprimePlaylist?sid=201&flags=0&sn=14`
 
 ## Others
-Line in (Play:5)
+Line in Play:5 (use activate_avtransport)
 `x-rincon-stream:RINCON_5CAAFD00223601400`
 
-TV in Beam
+TV in Beam (use activate_avtransport)
 `x-sonos-htastream:RINCON_949F3EC13B9901400:spdif`
 
-## Radio Stations ( use Manage Radio - play_httpradio since 1.0.0)
+## Radio Stations (use Manage Radio - play_httpradio since 1.0.0)
 * `http://live.radioarabella.de/stream?ref=radioarabella.de`<br/>
 * `http://www.fritz.de/live.m3u`
 * `http://br-br1-obb.cast.addradio.de/br/br1/obb/mp3/128/stream.mp3`
