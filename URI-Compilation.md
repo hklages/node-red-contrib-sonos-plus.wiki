@@ -5,16 +5,16 @@ The mac addresses are: Play:5 "5CAAFD002236", Beam: "949F3EC13B99".
 
 Parts of the uri are masked with ***. 
 
-## Queue (use Manage Queue - activate_queue)
-`x-rincon-queue:RINCON_5CAAFD00223601400#0`
+## Queue
+nrcsp: `Manage Queue - activate_queue `<br/>
+node-sonos: `selectQueue` (-> setAVTransportURI with `x-rincon-queue:RINCON_5CAAFD00223601400#0`)
 
-## Line In Play:5
-`x-rincon-stream:RINCON_5CAAFD00223601400`
-Activation: `setAVTransportURI`
+## Line In / TV 
+nrcsp: `Control Player - activate_avtransport`<br/>
+node-sonos: `setAVTransportURI`
 
-## TV in Beam/Playbar
-`x-sonos-htastream:RINCON_949F3EC13B9901400:spdif`
-Activation: `setAVTransportURI`
+Line In: `x-rincon-stream:RINCON_5CAAFD00223601400` <br/>
+TV in Beam/Playbar: `x-sonos-htastream:RINCON_949F3EC13B9901400:spdif`
 
 ## Station
 TuneIn / Amazon / html url <br/>
@@ -54,13 +54,6 @@ Music Library<br/>
 
 Amazon Prime<br/>
 `x-sonosapi-hls-static:catalog%2ftracks%2f***%2f%3fplaylistAsin%3d***%26playlistType%3dprimePlaylist?sid=201&flags=0&sn=14`
-
-## Others
-Line in Play:5 (use activate_avtransport)
-`x-rincon-stream:RINCON_5CAAFD00223601400`
-
-TV in Beam (use activate_avtransport)
-`x-sonos-htastream:RINCON_949F3EC13B9901400:spdif`
 
 ## Radio Stations
 nrcsp: `Manage Radio-play_httpradio`<br/>
