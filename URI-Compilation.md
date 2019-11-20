@@ -42,14 +42,17 @@ node-sonos: `setAVTransportURI`
 * `http://br-b5plus-live.cast.addradio.de/br/b5plus/live/mp3/128/stream.mp3`
 * `http://br-bayernplus-live.cast.addradio.de/br/bayernplus/live/mp3/128/stream.mp3`
 * `http://br-puls-live.cast.addradio.de/br/puls/live/mp3/128/stream.mp3`
-## Grouped
-Play:5 is leader, Beam is a member. Following sequence is from Beam: <br/>
-`x-rincon:RINCON_5CAAFD00223601400`
 
-***
+## Playlist: Amazon Prime
+nrcsp: Manage queue `insert_amazonprime_playlist`, `insert_prime_playlisturi`
+node-sonos: `queue` with modified metadata
 
-## Playlist
-Music Library (imported)<br>
+`x-rincon-cpcontainer:1006206ccatalog%2fplaylists%2fB07W1Z3YMN%2f%23prime_playlist?sid=201&flags=8300&sn=14`
+
+## Playlist: Music Library
+nrcsp: Manage queue `insert_musiclibrary_playlist`
+node-sonos: `queue`
+
 `x-file-cifs://192.168.178.20/MultiMedia/Music/My%20Music/TestPl.m3u`
 
 Sonos<br/>
@@ -72,5 +75,11 @@ Music Library<br/>
 Music Library<br/>
 `x-file-cifs://192.168.178.20/MultiMedia/Music/My%20Music/Queen/Night%20at%20Opera/Queen%20-%20'39.mp3"`
 
-Amazon Prime<br/>
-`x-sonosapi-hls-static:catalog%2ftracks%2f***%2f%3fplaylistAsin%3d***%26playlistType%3dprimePlaylist?sid=201&flags=0&sn=14`
+
+
+## Grouped
+Play:5 is leader, Beam is a member. Following sequence is from Beam: <br/>
+`x-rincon:RINCON_5CAAFD00223601400`
+
+***
+
