@@ -12,11 +12,6 @@ node-sonos: `setAVTransportURI`
 Line In: `x-rincon-stream:RINCON_5CAAFD00223601400` <br/>
 TV in Beam/Playbar: `x-sonos-htastream:RINCON_949F3EC13B9901400:spdif`
 
-
-## Activate Queue and play first song (must not be empty)
-nrcsp: Manage Queue `activate_queue`<br/>
-node-sonos: `selectQueue` (-> setAVTransportURI with `x-rincon-queue:RINCON_5CAAFD00223601400#0`)
-
 ## Play Station - full uri
 TuneIn / Amazon / html url <br/>
 `x-sonosapi-stream:s42824?sid=254&flags=8224&sn=0`<br/>
@@ -43,39 +38,38 @@ node-sonos: `setAVTransportURI`
 * `http://br-bayernplus-live.cast.addradio.de/br/bayernplus/live/mp3/128/stream.mp3`
 * `http://br-puls-live.cast.addradio.de/br/puls/live/mp3/128/stream.mp3`
 
-## Playlist: Amazon Prime
+## Insert Playlist: Amazon Prime
 nrcsp: Manage queue `insert_amazonprime_playlist`, `insert_prime_playlisturi`
 node-sonos: `queue` with modified metadata
 
 `x-rincon-cpcontainer:1006206ccatalog%2fplaylists%2fB07W1Z3YMN%2f%23prime_playlist?sid=201&flags=8300&sn=14`
 
-## Playlist: Music Library
+## Insert Playlist: Music Library
 nrcsp: Manage queue `insert_musiclibrary_playlist`
 node-sonos: `queue`
 
 `x-file-cifs://192.168.178.20/MultiMedia/Music/My%20Music/TestPl.m3u`
 
-Sonos<br/>
+## Insert Playlist: Sonos Playlist
+nrcsp: Manage queue ``
+node-sonos: `queue`
+
 `file:///jffs/settings/savedqueues.rsq#5`
 
-Amazon Prime, standard<br/>
-`x-rincon-cpcontainer:1006206ccatalog%2fplaylists%2f***%2f%23prime_playlist?sid=201&flags=8300&sn=14`
-
-Amazon prime, created<br/>
-`x-rincon-cpcontainer:1006206clibrary%2fplaylists%2f***2%2f%23library_playlist?sid=201&flags=8300&sn=14`
-
-## Album
+## Insert Album
 Amazon Prime<br/>
 `x-rincon-cpcontainer:1004206ccatalog%2falbums%2f***%2f%23album_desc?sid=201&flags=8300&sn=14`
 
 Music Library<br/>
 `x-rincon-playlist:RINCON_000E58FE3AEA01400#A:ALBUM/Ancient%20Heart`
 
-## Song
+## Insert Song
 Music Library<br/>
 `x-file-cifs://192.168.178.20/MultiMedia/Music/My%20Music/Queen/Night%20at%20Opera/Queen%20-%20'39.mp3"`
 
-
+## Activate Queue and play first song (must not be empty)
+nrcsp: Manage Queue `activate_queue`<br/>
+node-sonos: `selectQueue` (-> setAVTransportURI with `x-rincon-queue:RINCON_5CAAFD00223601400#0`)
 
 ## Grouped
 Play:5 is leader, Beam is a member. Following sequence is from Beam: <br/>
