@@ -5,11 +5,11 @@ The mac addresses are: Play:5 "5CAAFD002236", Beam: "949F3EC13B99".
 
 Parts of the uri are masked with ***. 
 
-## Queue
+## Activate Queue and plays first song (must not be empty)
 nrcsp: Manage Queue `activate_queue`<br/>
 node-sonos: `selectQueue` (-> setAVTransportURI with `x-rincon-queue:RINCON_5CAAFD00223601400#0`)
 
-## Line In / TV 
+## Activate Line In / TV and play
 nrcsp: Control Player `activate_avtransport`<br/>
 node-sonos: `setAVTransportURI`
 
