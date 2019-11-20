@@ -13,7 +13,7 @@ Line In: `x-rincon-stream:RINCON_5CAAFD00223601400` <br/>
 TV in Beam/Playbar: `x-sonos-htastream:RINCON_949F3EC13B9901400:spdif`
 
 
-## Activate Queue and plays first song (must not be empty)
+## Activate Queue and play first song (must not be empty)
 nrcsp: Manage Queue `activate_queue`<br/>
 node-sonos: `selectQueue` (-> setAVTransportURI with `x-rincon-queue:RINCON_5CAAFD00223601400#0`)
 
