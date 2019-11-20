@@ -6,11 +6,11 @@ The mac addresses are: Play:5 "5CAAFD002236", Beam: "949F3EC13B99".
 Parts of the uri are masked with ***. 
 
 ## Queue
-nrcsp: `Manage Queue - activate_queue `<br/>
+nrcsp: Manage Queue `activate_queue`<br/>
 node-sonos: `selectQueue` (-> setAVTransportURI with `x-rincon-queue:RINCON_5CAAFD00223601400#0`)
 
 ## Line In / TV 
-nrcsp: `Control Player - activate_avtransport`<br/>
+nrcsp: Control Player `activate_avtransport`<br/>
 node-sonos: `setAVTransportURI`
 
 Line In: `x-rincon-stream:RINCON_5CAAFD00223601400` <br/>
@@ -24,7 +24,7 @@ TuneIn / Amazon / html url <br/>
 
 
 ## Station http
-nrcsp: `Manage Radio-play_httpradio`<br/>
+nrcsp: Manage Radio `play_httpradio`<br/>
 node-sonos: `setAVTransportURI`
 
 * `http://live.radioarabella.de/stream?ref=radioarabella.de`<br/>
