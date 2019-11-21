@@ -42,22 +42,20 @@ node-sonos: `setAVTransportURI`
 - Internet `x-rincon-mp3radio://http://www.fritz.de/live.m3u`
 - Internet `x-rincon-mp3radio://http://live.radioarabella.de/stream?ref=radioarabella.de`
 
-
-
 ## Insert Playlist: Amazon Prime
-nrcsp: Manage queue `insert_amazonprime_playlist`, `insert_prime_playlisturi`
+nrcsp: Manage queue `insert_amazonprime_playlist`, `insert_prime_playlisturi`<br/>
 node-sonos: `queue` with modified metadata
 
 `x-rincon-cpcontainer:1006206ccatalog%2fplaylists%2fB07W1Z3YMN%2f%23prime_playlist?sid=201&flags=8300&sn=14`
 
 ## Insert Playlist: Music Library
-nrcsp: Manage queue `insert_musiclibrary_playlist`
+nrcsp: Manage queue `insert_musiclibrary_playlist`<br/>
 node-sonos: `queue`
 
 `x-file-cifs://192.168.178.20/MultiMedia/Music/My%20Music/TestPl.m3u`
 
 ## Insert Playlist: Sonos Playlist
-nrcsp: Manage queue ``
+nrcsp: Manage queue ``<br/>
 node-sonos: `queue`
 
 `file:///jffs/settings/savedqueues.rsq#5`
