@@ -45,7 +45,7 @@ node-sonos: `setAVTransportURI`
 
 ***
 
-## 3. Insert Playlist into SONOS Queue
+## 3. Insert a full Playlist into SONOS Queue
 
 ### Spotify
 nrcsp: Manage queue `insert_spotify`, `insert_spotify_uri`<br/>
