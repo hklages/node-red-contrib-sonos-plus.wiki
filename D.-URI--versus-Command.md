@@ -18,7 +18,6 @@ TV in Beam/Playbar: `x-sonos-htastream:RINCON_949F3EC13B9901400:spdif`
 nrcsp: Manage Radio `play_httpradio`<br/>
 node-sonos: `setAVTransportURI`
 
-
 * `http://live.radioarabella.de/stream?ref=radioarabella.de`<br/>
 * `http://www.fritz.de/live.m3u`
 * `http://br-br1-obb.cast.addradio.de/br/br1/obb/mp3/128/stream.mp3`
@@ -44,25 +43,26 @@ node-sonos: `setAVTransportURI`
 - Internet `x-rincon-mp3radio://http://www.fritz.de/live.m3u`
 - Internet `x-rincon-mp3radio://http://live.radioarabella.de/stream?ref=radioarabella.de`
 
-## Insert Playlist: Amazon Prime
+## 3. Insert Playlist into SONOS Queue
+### Amazon Prime
 nrcsp: Manage queue `insert_amazonprime_playlist`, `insert_prime_playlisturi`<br/>
 node-sonos: `queue` with modified metadata
 
 `x-rincon-cpcontainer:1006206ccatalog%2fplaylists%2fB07W1Z3YMN%2f%23prime_playlist?sid=201&flags=8300&sn=14`
 
-## Insert Playlist: Music Library
+### Music Library
 nrcsp: Manage queue `insert_musiclibrary_playlist`<br/>
 node-sonos: `queue`
 
 `x-file-cifs://nas2019/MultiMedia/Music/My%20Music/Playlists/ML10CC.wpl`
 
-## Insert Playlist: Sonos Playlist
+### Sonos Playlist
 nrcsp: Manage queue `insert_sonos_playlist`<br/>
 node-sonos: `queue`
 
 `file:///jffs/settings/savedqueues.rsq#8`
 
-## Insert Album
+## Insert Album into SONOS queue
 Amazon Prime<br/>
 `x-rincon-cpcontainer:1004206ccatalog%2falbums%2f***%2f%23album_desc?sid=201&flags=8300&sn=14`
 
