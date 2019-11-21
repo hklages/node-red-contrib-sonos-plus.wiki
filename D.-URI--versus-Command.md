@@ -52,13 +52,13 @@ node-sonos: `queue` with modified metadata
 nrcsp: Manage queue `insert_musiclibrary_playlist`<br/>
 node-sonos: `queue`
 
-`x-file-cifs://192.168.178.20/MultiMedia/Music/My%20Music/TestPl.m3u`
+`x-file-cifs://nas2019/MultiMedia/Music/My%20Music/Playlists/ML10CC.wpl`
 
 ## Insert Playlist: Sonos Playlist
-nrcsp: Manage queue ``<br/>
+nrcsp: Manage queue `insert_sonos_playlist`<br/>
 node-sonos: `queue`
 
-`file:///jffs/settings/savedqueues.rsq#5`
+`file:///jffs/settings/savedqueues.rsq#8`
 
 ## Insert Album
 Amazon Prime<br/>
