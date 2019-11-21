@@ -72,15 +72,20 @@ node-sonos: `queue`
 `file:///jffs/settings/savedqueues.rsq#8`
 
 ## 4. Insert Album or Song into SONOS queue
+nrcsp: Manage queue `insert_uri`, `insert_spotify_uri`<br/>
+node-sonos: `queue`
 
-## Amazon Prime
+### Spotify
+- `spotify:track:5AdoS3gS47x40nBNlNmPQ8`
+- `spotify:album:1TSZDcvlPtAnekTaItI3qO`
+- `spotify:artistTopTracks:1dfeR4HaWDbWqFHLkxsg1d`
+
+### Amazon Prime
 `x-rincon-cpcontainer:1004206ccatalog%2falbums%2f***%2f%23album_desc?sid=201&flags=8300&sn=14`
 
-## Music Library
-`x-rincon-playlist:RINCON_000E58FE3AEA01400#A:ALBUM/Ancient%20Heart`
-
-## Music Library
-`x-file-cifs://192.168.178.20/MultiMedia/Music/My%20Music/Queen/Night%20at%20Opera/Queen%20-%20'39.mp3"`
+### Music Library
+- `x-rincon-playlist:RINCON_000E58FE3AEA01400#A:ALBUM/Ancient%20Heart`
+- `x-file-cifs://192.168.178.20/MultiMedia/Music/My%20Music/Queen/Night%20at%20Opera/Queen%20-%20'39.mp3"`
 
 ## 5. Activate Queue and play first song (must not be empty)
 nrcsp: Manage Queue `activate_queue`<br/>
