@@ -1,7 +1,9 @@
 **W O R K`      `IN`       `P R O G R E S S**
 
 Use node "Get Status" and send command `get_mediainfo`. Output is in `msg.payload.CurrentURI`
-The mac addresses are: Play:5 "5CAAFD002236", Beam: "949F3EC13B99".
+My SONOS playeer mac addresses are: 
+- Play5 "5CAAFD002236" (is group leader)
+- Beam: "949F3EC13B99".
 
 Parts of the uri are masked with ***. 
 
@@ -103,7 +105,4 @@ node-sonos: `selectQueue` (-> setAVTransportURI with `x-rincon-queue:RINCON_5CAA
 ## 6. Grouped
 nrcsp: Control Player `join_group`, `leave_group`<br/>
 node-sonos: `joinGroup`, `leaveGroup`
-
-Play:5 is leader, Beam is a member. Following sequence is from Beam: <br/>
-`x-rincon:RINCON_5CAAFD00223601400`
 
