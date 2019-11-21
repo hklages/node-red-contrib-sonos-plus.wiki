@@ -71,9 +71,7 @@ node-sonos: `queue`
 
 `file:///jffs/settings/savedqueues.rsq#8`
 
-## 4. Insert Album or Song into SONOS queue
-nrcsp: Manage queue `insert_uri`, `insert_spotify_uri`<br/>
-node-sonos: `queue`
+## 4. Insert Song/Album into SONOS queue
 
 ### Spotify
 nrcsp: Manage queue `insert_spotify_uri`<br/>
