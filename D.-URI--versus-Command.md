@@ -5,14 +5,16 @@ The mac addresses are: Play:5 "5CAAFD002236", Beam: "949F3EC13B99".
 
 Parts of the uri are masked with ***. 
 
-## Activate Line In / TV and play
+## 1. Activate Line In / TV and play
 nrcsp: Control Player `activate_avtransport`<br/>
 node-sonos: `setAVTransportURI`
 
 Line In: `x-rincon-stream:RINCON_5CAAFD00223601400` <br/>
 TV in Beam/Playbar: `x-sonos-htastream:RINCON_949F3EC13B9901400:spdif`
 
-## Play Station - http
+## 2. Play Station
+
+### http
 nrcsp: Manage Radio `play_httpradio`<br/>
 node-sonos: `setAVTransportURI`
 
@@ -33,7 +35,7 @@ node-sonos: `setAVTransportURI`
 * `http://br-puls-live.cast.addradio.de/br/puls/live/mp3/128/stream.mp3`
 
 
-## Play Station - full uri
+### Full uri
 nrcsp: Control Player `activate_avtransport`<br/>
 node-sonos: `setAVTransportURI`
 
