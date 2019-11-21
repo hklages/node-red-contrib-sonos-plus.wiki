@@ -12,7 +12,7 @@ TV in Beam (also working for Playbar): `x-sonos-htastream:RINCON_949F3EC13B99014
 
 > Hint: the digit sequence is build of mac address and port 01400 
 
-## 2. Play Station
+## 2. Play a Radio Station
 
 ### Simple http
 nrcsp: Manage Radio `play_httpradio`<br/>
@@ -45,7 +45,7 @@ node-sonos: `setAVTransportURI`
 
 ***
 
-## 3. Insert a full Playlist into SONOS Queue
+## 3. Insert a Playlist into SONOS Queue
 
 ### Spotify
 nrcsp: Manage queue `insert_spotify`, `insert_spotify_uri`<br/>
