@@ -43,8 +43,9 @@ node-sonos: `setAVTransportURI`
 - Internet `x-rincon-mp3radio://http://www.fritz.de/live.m3u`
 - Internet `x-rincon-mp3radio://http://live.radioarabella.de/stream?ref=radioarabella.de`
 
-## 3. Insert Playlist into SONOS Queue
+***
 
+## 3. Insert Playlist into SONOS Queue
 
 ### Spotify
 nrcsp: Manage queue `insert_spotify`, `insert_spotify_uri`<br/>
@@ -70,24 +71,24 @@ node-sonos: `queue`
 
 `file:///jffs/settings/savedqueues.rsq#8`
 
-## Insert Album into SONOS queue
-Amazon Prime<br/>
+## 4. Insert Album or Song into SONOS queue
+
+## Amazon Prime
 `x-rincon-cpcontainer:1004206ccatalog%2falbums%2f***%2f%23album_desc?sid=201&flags=8300&sn=14`
 
-Music Library<br/>
+## Music Library
 `x-rincon-playlist:RINCON_000E58FE3AEA01400#A:ALBUM/Ancient%20Heart`
 
-## Insert Song
-Music Library<br/>
+## Music Library
 `x-file-cifs://192.168.178.20/MultiMedia/Music/My%20Music/Queen/Night%20at%20Opera/Queen%20-%20'39.mp3"`
 
-## Activate Queue and play first song (must not be empty)
+## 5. Activate Queue and play first song (must not be empty)
 nrcsp: Manage Queue `activate_queue`<br/>
 node-sonos: `selectQueue` (-> setAVTransportURI with `x-rincon-queue:RINCON_5CAAFD00223601400#0`)
 
-## Grouped
+***
+
+## 6. Grouped
 Play:5 is leader, Beam is a member. Following sequence is from Beam: <br/>
 `x-rincon:RINCON_5CAAFD00223601400`
-
-***
 
