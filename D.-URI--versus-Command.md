@@ -1,11 +1,7 @@
-**W O R K`      `IN`       `P R O G R E S S**
-
-Use node "Get Status" and send command `get_mediainfo`. Output is in `msg.payload.CurrentURI`
-My SONOS playeer mac addresses are: 
+## Configuration
+My SONOS player mac addresses are: 
 - Play5 "5CAAFD002236" (is group leader)
 - Beam: "949F3EC13B99".
-
-Parts of the uri are masked with ***. 
 
 ## 1. Activate Line In / TV and play
 nrcsp: Control Player `activate_avtransport`<br/>
