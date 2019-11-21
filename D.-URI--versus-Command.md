@@ -88,9 +88,10 @@ nrcsp: not implemented
 - album `x-rincon-cpcontainer:1004206ccatalog%2falbums%2f***%2f%23album_desc?sid=201&flags=8300&sn=14`
 
 ### Music Library
-nrcsp: not implemented
+nrcsp: Manage Queue `insert_uri`
 
-- `x-file-cifs://192.168.178.20/MultiMedia/Music/My%20Music/Queen/Night%20at%20Opera/Queen%20-%20'39.mp3"`
+- song `x-file-cifs://nas2019/MultiMedia/Music/My%20Music/Queen/Night%20at%20Opera/Queen%20-%20'39.mp3`
+- album 
 
 
 ## 5. Activate Queue and play first song (must not be empty)
