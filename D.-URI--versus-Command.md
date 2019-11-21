@@ -81,7 +81,8 @@ node-sonos: `queue`
 - `spotify:artistTopTracks:1dfeR4HaWDbWqFHLkxsg1d`
 
 ### Amazon Prime
-`x-rincon-cpcontainer:1004206ccatalog%2falbums%2f***%2f%23album_desc?sid=201&flags=8300&sn=14`
+- album `x-rincon-cpcontainer:1004206ccatalog%2falbums%2f***%2f%23album_desc?sid=201&flags=8300&sn=14`
+- song: `x-sonosapi-hls-static:catalog%2ftracks%2fB07GDMFXGB%2f%3fplaylistAsin%3dB07W1Z3YMN%26playlistType%3dprimePlaylist?sid=201&flags=0&sn=14`
 
 ### Music Library
 - `x-rincon-playlist:RINCON_000E58FE3AEA01400#A:ALBUM/Ancient%20Heart`
