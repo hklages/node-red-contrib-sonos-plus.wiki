@@ -91,7 +91,6 @@ nrcsp: not implemented
 nrcsp: not implemented
 
 - `x-file-cifs://192.168.178.20/MultiMedia/Music/My%20Music/Queen/Night%20at%20Opera/Queen%20-%20'39.mp3"`
-- `x-rincon-playlist:RINCON_000E58FE3AEA01400#A:ALBUM/Ancient%20Heart`
 
 
 ## 5. Activate Queue and play first song (must not be empty)
