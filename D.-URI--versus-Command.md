@@ -76,9 +76,9 @@ nrcsp: Manage queue `insert_uri`, `insert_spotify_uri`<br/>
 node-sonos: `queue`
 
 ### Spotify
-- `spotify:track:5AdoS3gS47x40nBNlNmPQ8`
-- `spotify:album:1TSZDcvlPtAnekTaItI3qO`
-- `spotify:artistTopTracks:1dfeR4HaWDbWqFHLkxsg1d`
+- song `spotify:track:5AdoS3gS47x40nBNlNmPQ8`
+- album `spotify:album:1TSZDcvlPtAnekTaItI3qO`
+- special `spotify:artistTopTracks:1dfeR4HaWDbWqFHLkxsg1d`
 
 ### Amazon Prime
 - album `x-rincon-cpcontainer:1004206ccatalog%2falbums%2f***%2f%23album_desc?sid=201&flags=8300&sn=14`
