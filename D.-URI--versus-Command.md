@@ -76,15 +76,21 @@ nrcsp: Manage queue `insert_uri`, `insert_spotify_uri`<br/>
 node-sonos: `queue`
 
 ### Spotify
+nrcsp: Manage queue `insert_spotify_uri`<br/>
+node-sonos: `queue`
+
 - song `spotify:track:5AdoS3gS47x40nBNlNmPQ8`
 - album `spotify:album:1TSZDcvlPtAnekTaItI3qO`
 - special `spotify:artistTopTracks:1dfeR4HaWDbWqFHLkxsg1d`
 
 ### Amazon Prime
+nrcsp: not implemented
+
 - album `x-rincon-cpcontainer:1004206ccatalog%2falbums%2f***%2f%23album_desc?sid=201&flags=8300&sn=14`
 - song: `x-sonosapi-hls-static:catalog%2ftracks%2fB07GDMFXGB%2f%3fplaylistAsin%3dB07W1Z3YMN%26playlistType%3dprimePlaylist?sid=201&flags=0&sn=14`
 
 ### Music Library
+nrcsp: not implemented
 - `x-rincon-playlist:RINCON_000E58FE3AEA01400#A:ALBUM/Ancient%20Heart`
 - `x-file-cifs://192.168.178.20/MultiMedia/Music/My%20Music/Queen/Night%20at%20Opera/Queen%20-%20'39.mp3"`
 
