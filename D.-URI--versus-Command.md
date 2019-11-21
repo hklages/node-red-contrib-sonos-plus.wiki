@@ -12,13 +12,6 @@ node-sonos: `setAVTransportURI`
 Line In: `x-rincon-stream:RINCON_5CAAFD00223601400` <br/>
 TV in Beam/Playbar: `x-sonos-htastream:RINCON_949F3EC13B9901400:spdif`
 
-## Play Station - full uri
-TuneIn / Amazon / html url <br/>
-`x-sonosapi-stream:s42824?sid=254&flags=8224&sn=0`<br/>
-`x-sonosapi-radio:catalog%2fstations%2***%2f%23chunk-***?sid=201&flags=8300&sn=14`<br/>
-`x-rincon-mp3radio://http://www.fritz.de/live.m3u`
-
-
 ## Play Station - http
 nrcsp: Manage Radio `play_httpradio`<br/>
 node-sonos: `setAVTransportURI`
@@ -37,6 +30,18 @@ node-sonos: `setAVTransportURI`
 * `http://br-b5plus-live.cast.addradio.de/br/b5plus/live/mp3/128/stream.mp3`
 * `http://br-bayernplus-live.cast.addradio.de/br/bayernplus/live/mp3/128/stream.mp3`
 * `http://br-puls-live.cast.addradio.de/br/puls/live/mp3/128/stream.mp3`
+
+
+## Play Station - full uri
+nrcsp: Control Player `activate_avtransport`<br/>
+node-sonos: `setAVTransportURI`
+
+- TuneIn `x-sonosapi-stream:s42824?sid=254&flags=8224&sn=0`<br/>
+- Amazon `x-sonosapi-radio:catalog%2fstations%2***%2f%23chunk-***?sid=201&flags=8300&sn=14`<br/>
+- Internet `x-rincon-mp3radio://http://www.fritz.de/live.m3u`
+- Internet `x-rincon-mp3radio://http://live.radioarabella.de/stream?ref=radioarabella.de`
+
+
 
 ## Insert Playlist: Amazon Prime
 nrcsp: Manage queue `insert_amazonprime_playlist`, `insert_prime_playlisturi`
