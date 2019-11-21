@@ -14,7 +14,7 @@ TV in Beam/Playbar: `x-sonos-htastream:RINCON_949F3EC13B9901400:spdif`
 
 ## 2. Play Station
 
-### http
+### Simple http
 nrcsp: Manage Radio `play_httpradio`<br/>
 node-sonos: `setAVTransportURI`
 
@@ -44,6 +44,14 @@ node-sonos: `setAVTransportURI`
 - Internet `x-rincon-mp3radio://http://live.radioarabella.de/stream?ref=radioarabella.de`
 
 ## 3. Insert Playlist into SONOS Queue
+
+
+### Spotify
+nrcsp: Manage queue `insert_spotify`, `insert_spotify_uri`<br/>
+node-sonos: `queue`
+
+`x-rincon-cpcontainer:1006206cspotify%3aplaylist%3a37i9dQZEVXbMDoHDwVN2tF?sid=9&flags=8300&sn=16`
+
 ### Amazon Prime
 nrcsp: Manage queue `insert_amazonprime_playlist`, `insert_prime_playlisturi`<br/>
 node-sonos: `queue` with modified metadata
