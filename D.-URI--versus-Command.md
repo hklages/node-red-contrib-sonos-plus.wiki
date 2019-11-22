@@ -48,25 +48,25 @@ node-sonos: `setAVTransportURI`
 ## 3. Insert a Playlist into SONOS Queue
 
 ### Spotify
-nrcsp: Manage queue `insert_spotify`, `insert_spotify_uri`<br/>
+nrcsp: Manage Queue `insert_spotify`, `insert_spotify_uri`<br/>
 node-sonos: `queue`
 
 `x-rincon-cpcontainer:1006206cspotify%3aplaylist%3a37i9dQZEVXbMDoHDwVN2tF?sid=9&flags=8300&sn=16`
 
 ### Amazon Prime
-nrcsp: Manage queue `insert_amazonprime_playlist`, `insert_prime_playlisturi`<br/>
+nrcsp: Manage Queue `insert_amazonprime_playlist`, `insert_prime_playlisturi`<br/>
 node-sonos: `queue` with modified metadata
 
 `x-rincon-cpcontainer:1006206ccatalog%2fplaylists%2fB07W1Z3YMN%2f%23prime_playlist?sid=201&flags=8300&sn=14`
 
 ### Music Library
-nrcsp: Manage queue `insert_musiclibrary_playlist`<br/>
+nrcsp: Manage Queue `insert_musiclibrary_playlist`<br/>
 node-sonos: `queue`
 
 `x-file-cifs://nas2019/Multimedia/Music/MyMusic/Playlists/ML10CC.wpl`
 
 ### Sonos Playlist
-nrcsp: Manage queue `insert_sonos_playlist`<br/>
+nrcsp: Manage Queue `insert_sonos_playlist`<br/>
 node-sonos: `queue`
 
 `file:///jffs/settings/savedqueues.rsq#8`
@@ -74,7 +74,7 @@ node-sonos: `queue`
 ## 4. Insert Song/Album into SONOS queue
 
 ### Spotify
-nrcsp: Manage queue `insert_spotify_uri`<br/>
+nrcsp: Manage Queue `insert_spotify_uri`<br/>
 node-sonos: `queue`
 
 - song `spotify:track:5AdoS3gS47x40nBNlNmPQ8`
