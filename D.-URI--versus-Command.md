@@ -63,7 +63,7 @@ node-sonos: `queue` with modified metadata
 nrcsp: Manage queue `insert_musiclibrary_playlist`<br/>
 node-sonos: `queue`
 
-`x-file-cifs://nas2019/MultiMedia/Music/My%20Music/Playlists/ML10CC.wpl`
+`x-file-cifs://nas2019/Multimedia/Music/MyMusic/Playlists/ML10CC.wpl`
 
 ### Sonos Playlist
 nrcsp: Manage queue `insert_sonos_playlist`<br/>
@@ -88,11 +88,11 @@ nrcsp: not implemented
 - album `x-rincon-cpcontainer:1004206ccatalog%2falbums%2f***%2f%23album_desc?sid=201&flags=8300&sn=14`
 
 ### Music Library
-nrcsp: Manage Queue `insert_uri`
+nrcsp: Manage Queue `insert_uri`<br/>
+node-sonos: `queue`
 
-- song `x-file-cifs://nas2019/MultiMedia/Music/My%20Music/Queen/Night%20at%20Opera/Queen%20-%20'39.mp3`
-- album 
-
+- song `x-file-cifs://nas2019/Multimedia/Music/MyMusic/Rihanna/Diamonds/Rihanna%20-%20Diamonds.mp3`
+- album `x-rincon-playlist:RINCON_000E58FE3AEA01400#A:ALBUM/Diamond%20Life`
 
 ## 5. Activate Queue and play first song (must not be empty)
 nrcsp: Manage Queue `activate_queue`<br/>
