@@ -45,7 +45,7 @@ node-sonos: `setAVTransportURI`
 
 ***
 
-## 3. SONOS QUEUE: Insert, play a playlist, album, song and play
+## 3. SONOS QUEUE: Insert a playlist, album, song and activate/play
 
 ### Insert Playlist
 
