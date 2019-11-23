@@ -106,9 +106,3 @@ node-sonos: `queue`
 ### Activate Queue and play first song (must not be empty)
 n-r-c-s-p: Manage Queue `activate_queue`<br/>
 node-sonos: `selectQueue` (-> setAVTransportURI with `x-rincon-queue:RINCON_5CAAFD00223601400#0`)
-
-***
-
-## 6. Grouped
-n-r-c-s-p: Control Player `join_group`, `leave_group`<br/>
-node-sonos: `joinGroup`, `leaveGroup`
