@@ -4,7 +4,7 @@ My SONOS player mac addresses are:
 - Beam: "949F3EC13B99".
 
 ## 1. Activate Line In / TV and play
-nrcsp: Control Player `activate_avtransport`<br/>
+n-r-c-s-p: Control Player `activate_avtransport`<br/>
 node-sonos: `setAVTransportURI`
 
 Line In Play5: `x-rincon-stream:RINCON_5CAAFD00223601400` <br/>
@@ -15,7 +15,7 @@ TV in Beam (also working for Playbar): `x-sonos-htastream:RINCON_949F3EC13B99014
 ## 2. Play a Radio Station
 
 ### Simple http
-nrcsp: Manage Radio `play_httpradio`<br/>
+n-r-c-s-p: Manage Radio `play_httpradio`<br/>
 node-sonos: `setAVTransportURI`
 
 * `http://live.radioarabella.de/stream?ref=radioarabella.de`<br/>
@@ -35,7 +35,7 @@ node-sonos: `setAVTransportURI`
 
 
 ### Full uri
-nrcsp: Control Player `activate_avtransport`<br/>
+n-r-c-s-p: Control Player `activate_avtransport`<br/>
 node-sonos: `setAVTransportURI`
 
 - TuneIn `x-sonosapi-stream:s42824?sid=254&flags=8224&sn=0`<br/>
@@ -48,25 +48,25 @@ node-sonos: `setAVTransportURI`
 ## 3. Insert a Playlist into SONOS Queue
 
 ### Spotify
-nrcsp: Manage Queue `insert_spotify`, `insert_spotify_uri`<br/>
+n-r-c-s-p: Manage Queue `insert_spotify`, `insert_spotify_uri`<br/>
 node-sonos: `queue`
 
 `x-rincon-cpcontainer:1006206cspotify%3aplaylist%3a37i9dQZEVXbMDoHDwVN2tF?sid=9&flags=8300&sn=16`
 
 ### Amazon Prime
-nrcsp: Manage Queue `insert_amazonprime_playlist`, `insert_prime_playlisturi`<br/>
+n-r-c-s-p: Manage Queue `insert_amazonprime_playlist`, `insert_prime_playlisturi`<br/>
 node-sonos: `queue` with modified metadata
 
 `x-rincon-cpcontainer:1006206ccatalog%2fplaylists%2fB07W1Z3YMN%2f%23prime_playlist?sid=201&flags=8300&sn=14`
 
 ### Music Library
-nrcsp: Manage Queue `insert_musiclibrary_playlist`<br/>
+n-r-c-s-p: Manage Queue `insert_musiclibrary_playlist`<br/>
 node-sonos: `queue`
 
 `x-file-cifs://nas2019/Multimedia/Music/MyMusic/Playlists/ML10CC.wpl`
 
 ### Sonos Playlist
-nrcsp: Manage Queue `insert_sonos_playlist`<br/>
+n-r-c-s-p: Manage Queue `insert_sonos_playlist`<br/>
 node-sonos: `queue`
 
 `file:///jffs/settings/savedqueues.rsq#8`
@@ -74,13 +74,13 @@ node-sonos: `queue`
 ## 4. Insert Song/Album into SONOS queue
 
 ### http
-nrcsp: Manage Queue `insert_uri`<br/>
+n-r-c-s-p: Manage Queue `insert_uri`<br/>
 node-sonos: `queue`
 
 - song `https://archive.org/download/testmp3testfile/mpthreetest.mp3`
 
 ### Spotify
-nrcsp: Manage Queue `insert_spotify_uri`<br/>
+n-r-c-s-p: Manage Queue `insert_spotify_uri`<br/>
 node-sonos: `queue`
 
 - song `spotify:track:5AdoS3gS47x40nBNlNmPQ8`
@@ -88,26 +88,25 @@ node-sonos: `queue`
 - special `spotify:artistTopTracks:1dfeR4HaWDbWqFHLkxsg1d`
 
 ### Amazon Prime
-nrcsp: Manage Queue `insert_uri`<br/>
+n-r-c-s-p: Manage Queue `insert_uri`<br/>
 node-sonos: `queue`
 
 - song `x-sonosapi-hls-static:catalog%2ftracks%2fB07GDMFXGB%2f%3fplaylistAsin%3dB07W1Z3YMN%26playlistType%3dprimePlaylist?sid=201&flags=0&sn=14`
 - album (not implemented) `x-rincon-cpcontainer:1004206ccatalog%2falbums%2fB07NW3FSWR%2f%23album_desc?sid=201&flags=8300&sn=14`
 
 ### Music Library
-nrcsp: Manage Queue `insert_uri`<br/>
+n-r-c-s-p: Manage Queue `insert_uri`<br/>
 node-sonos: `queue`
 
 - song `x-file-cifs://nas2019/Multimedia/Music/MyMusic/Rihanna/Diamonds/Rihanna%20-%20Diamonds.mp3`
 - album `x-rincon-playlist:RINCON_000E58FE3AEA01400#A:ALBUM/Diamond%20Life`
 
 ## 5. Activate Queue and play first song (must not be empty)
-nrcsp: Manage Queue `activate_queue`<br/>
+n-r-c-s-p: Manage Queue `activate_queue`<br/>
 node-sonos: `selectQueue` (-> setAVTransportURI with `x-rincon-queue:RINCON_5CAAFD00223601400#0`)
 
 ***
 
 ## 6. Grouped
-nrcsp: Control Player `join_group`, `leave_group`<br/>
+n-r-c-s-p: Control Player `join_group`, `leave_group`<br/>
 node-sonos: `joinGroup`, `leaveGroup`
-
