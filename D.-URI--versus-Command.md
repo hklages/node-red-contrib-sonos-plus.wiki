@@ -82,7 +82,7 @@ node-sonos: `queue`
 - special `spotify:artistTopTracks:1dfeR4HaWDbWqFHLkxsg1d`
 
 ### Amazon Prime
-nrcsp: Manage Queue `insert_uri`
+nrcsp: Manage Queue `insert_uri`<br/>
 node-sonos: `queue`
 
 - song `x-sonosapi-hls-static:catalog%2ftracks%2fB07GDMFXGB%2f%3fplaylistAsin%3dB07W1Z3YMN%26playlistType%3dprimePlaylist?sid=201&flags=0&sn=14`
