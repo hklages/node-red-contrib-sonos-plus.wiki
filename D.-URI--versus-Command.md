@@ -73,6 +73,12 @@ node-sonos: `queue`
 
 ## 4. Insert Song/Album into SONOS queue
 
+### http
+nrcsp: Manage Queue `insert_uri`<br/>
+node-sonos: `queue`
+
+- song `https://archive.org/download/testmp3testfile/mpthreetest.mp3`
+
 ### Spotify
 nrcsp: Manage Queue `insert_spotify_uri`<br/>
 node-sonos: `queue`
