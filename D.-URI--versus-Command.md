@@ -125,3 +125,6 @@ n-r-c-s-p: Manage Queue `activate_queue`<br/>
 node-sonos: `selectQueue` (-> setAVTransportURI with `x-rincon-queue:RINCON_5CAAFD00223601400#0`)
 
 > Hint: the digit sequence is built from mac address and port 01400
+
+# 5. Further information
+node-sonos `setAVTransportURI` uses `avTransportService().SetAVTransportURI`
