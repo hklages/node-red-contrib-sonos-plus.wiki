@@ -52,6 +52,8 @@ node-sonos: `setAVTransportURI`
 - Internet `x-rincon-mp3radio://http://www.fritz.de/live.m3u`
 - Internet `x-rincon-mp3radio://http://live.radioarabella.de/stream?ref=radioarabella.de`
 
+The first and last both activate Radio Arabella.
+
 ***
 
 ## 3. SONOS QUEUE: Insert a playlist, album, song and activate/play
