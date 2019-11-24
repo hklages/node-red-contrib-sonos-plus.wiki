@@ -36,12 +36,18 @@ node-sonos: `setAVTransportURI`
 
 ### Full uri
 n-r-c-s-p: Control Player `activate_avtransport`<br/>
-node-sonos: `setAVTransportURI`
+node-sonos: `setAVTransportURI` or `playTuneInRadio` 
 
 - TuneIn `x-sonosapi-stream:s42824?sid=254&flags=8224&sn=0`<br/>
 - Amazon `x-sonosapi-radio:catalog%2fstations%2***%2f%23chunk-***?sid=201&flags=8300&sn=14`<br/>
 - Internet `x-rincon-mp3radio://http://www.fritz.de/live.m3u`
 - Internet `x-rincon-mp3radio://http://live.radioarabella.de/stream?ref=radioarabella.de`
+
+### TuneIn id
+n-r-c-s-p: Manage Radio `play_tunein`<br/>
+node-sonos: `playTuneinRadio` 
+
+TuneIn Radio id is a string with leading digits e. g. s24896 
 
 ***
 
