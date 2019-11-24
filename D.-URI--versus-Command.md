@@ -129,4 +129,4 @@ node-sonos: `selectQueue` (-> setAVTransportURI with `x-rincon-queue:RINCON_5CAA
 # 5. Further information
 node-sonos: 
 - `setAVTransportURI` uses `avTransportService().SetAVTransportURI` with generated metadata
-- 'queue' uses uses `avTransportService().AddURIToQueue` with generated metadata
+- `queue` uses uses `avTransportService().AddURIToQueue` with generated metadata
