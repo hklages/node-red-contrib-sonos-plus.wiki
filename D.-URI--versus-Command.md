@@ -19,8 +19,8 @@ n-r-c-s-p: Manage Radio `play_tunein`<br/>
 node-sonos: `playTuneinRadio` - generating metadata and using `setAVTransportURI`
 
 TuneIn Radio id is a string with leading digits e. g. s24896.<br/>
-How to get id: Play station and use Get Status `get_mediainfo`, property CurrentURI.
-How to get id: Add station to My Sonos and use Manage Radio `get_mysonos`, property radioId.
+How to get id: Either play station and use Get Status `get_mediainfo`, property CurrentURI or 
+add station to My Sonos and use Manage Radio `get_mysonos`, property radioId.
  
 
 ### Simple http
