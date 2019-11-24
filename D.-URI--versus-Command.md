@@ -42,7 +42,7 @@ node-sonos: `setAVTransportURI`
 
 ### Full uri
 n-r-c-s-p: Control Player `activate_avtransport`<br/>
-node-sonos: `setAVTransportURI` or `playTuneInRadio` 
+node-sonos: `setAVTransportURI`
 
 - TuneIn `x-sonosapi-stream:s42824?sid=254&flags=8224&sn=0`<br/>
 - Amazon `x-sonosapi-radio:catalog%2fstations%2***%2f%23chunk-***?sid=201&flags=8300&sn=14`<br/>
