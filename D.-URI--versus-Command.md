@@ -7,8 +7,9 @@ My SONOS player mac addresses are:
 n-r-c-s-p: Control Player `activate_avtransport`<br/>
 node-sonos: `setAVTransportURI`
 
-Line In Play5: `x-rincon-stream:RINCON_5CAAFD00223601400` <br/>
-TV in Beam (also working for Playbar): `x-sonos-htastream:RINCON_949F3EC13B9901400:spdif`
+Inputs:<br/>
+- Line In Play5: `x-rincon-stream:RINCON_5CAAFD00223601400` <br/>
+- TV in Beam (also working for Playbar): `x-sonos-htastream:RINCON_949F3EC13B9901400:spdif`
 
 > Hint: the digit sequence is built from mac address and port 01400 
 
