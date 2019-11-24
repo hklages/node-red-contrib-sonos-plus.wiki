@@ -67,16 +67,17 @@ Using "My Sonos" and Manage Queue `insert_*_playlist` or `insert_spotify` are th
 n-r-c-s-p: Manage Queue `insert_spotify`, `insert_spotify_uri`<br/>
 node-sonos: `queue`
 
-`insert_spotify` extracts from My Sonos the full uri: 
+`insert_spotify` extracts from My Sonos the full uri:<br/>
 `x-rincon-cpcontainer:1006206cspotify%3aplaylist%3a37i9dQZEVXbMDoHDwVN2tF?sid=9&flags=8300&sn=16` <br/>
-and converts it to: 
-`spotify:user:spotify:playlist:37i9dQZEVXbMDoHDwVN2tF`
+and converts it to: `spotify:user:spotify:playlist:37i9dQZEVXbMDoHDwVN2tF`
 
 #### Amazon Prime
 n-r-c-s-p: Manage Queue `insert_amazonprime_playlist`, `insert_prime_playlisturi`<br/>
 node-sonos: `queue` with modified metadata
 
-`x-rincon-cpcontainer:1006206ccatalog%2fplaylists%2fB07W1Z3YMN%2f%23prime_playlist?sid=201&flags=8300&sn=14`
+`insert_amazonprime_playlist` extracts from My Sonos the full uri:<br/>
+`x-rincon-cpcontainer:1006206ccatalog%2fplaylists%2fB07W1Z3YMN%2f%23prime_playlist?sid=201&flags=8300&sn=14`<br/>
+and converts it. 
 
 #### Music Library
 n-r-c-s-p: Manage Queue `insert_musiclibrary_playlist`<br/>
