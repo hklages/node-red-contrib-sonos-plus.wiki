@@ -59,9 +59,9 @@ Caution: Part of the amazon string is masked with ***.
 ***
 
 ## 3. SONOS QUEUE: Insert a playlist, album, song and activate/play
-Using "My Sonos" and Manage Queue `insert_*_playlist` or `insert_spotify` are the recommended ways to insert songs into the SONOS queue. You dont have to care about commands and uri.
 
 ### Insert Playlist
+Using "My Sonos" and Manage Queue `insert_*_playlist` or `insert_spotify` are the recommended ways to insert songs into the SONOS queue. You dont have to care about commands and uri.
 
 #### Spotify
 n-r-c-s-p: Manage Queue `insert_spotify`, `insert_spotify_uri`<br/>
