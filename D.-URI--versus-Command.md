@@ -65,7 +65,7 @@ Using "My Sonos" and Manage Queue `insert_*_playlist` or `insert_spotify` are th
 
 #### Spotify
 n-r-c-s-p: Manage Queue `insert_spotify`, `insert_spotify_uri`<br/>
-node-sonos: `queue` uses `avTransportService().AddURIToQueue` with generated metadata
+node-sonos: `queue`
 
 `spotify:user:spotify:playlist:37i9dQZEVXbMDoHDwVN2tF`
 
@@ -127,4 +127,6 @@ node-sonos: `selectQueue` (-> setAVTransportURI with `x-rincon-queue:RINCON_5CAA
 > Hint: the digit sequence is built from mac address and port 01400
 
 # 5. Further information
-node-sonos `setAVTransportURI` uses `avTransportService().SetAVTransportURI`
+node-sonos: 
+- `setAVTransportURI` uses `avTransportService().SetAVTransportURI` with generated metadata
+- 'queue' uses uses `avTransportService().AddURIToQueue` with generated metadata
