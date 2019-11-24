@@ -13,6 +13,7 @@ TV in Beam (also working for Playbar): `x-sonos-htastream:RINCON_949F3EC13B99014
 > Hint: the digit sequence is built from mac address and port 01400 
 
 ## 2. STREAMS: Play a Radio Station
+Using Manage Radio > play_mysonos is the recommended way to play a radio station. You dont have to care about commands and uri. 
 
 ### TuneIn id
 n-r-c-s-p: Manage Radio `play_tunein`<br/>
