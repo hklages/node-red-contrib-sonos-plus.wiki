@@ -14,6 +14,12 @@ TV in Beam (also working for Playbar): `x-sonos-htastream:RINCON_949F3EC13B99014
 
 ## 2. STREAMS: Play a Radio Station
 
+### TuneIn id
+n-r-c-s-p: Manage Radio `play_tunein`<br/>
+node-sonos: `playTuneinRadio` 
+
+TuneIn Radio id is a string with leading digits e. g. s24896 
+
 ### Simple http
 n-r-c-s-p: Manage Radio `play_httpradio`<br/>
 node-sonos: `setAVTransportURI`
@@ -42,12 +48,6 @@ node-sonos: `setAVTransportURI` or `playTuneInRadio`
 - Amazon `x-sonosapi-radio:catalog%2fstations%2***%2f%23chunk-***?sid=201&flags=8300&sn=14`<br/>
 - Internet `x-rincon-mp3radio://http://www.fritz.de/live.m3u`
 - Internet `x-rincon-mp3radio://http://live.radioarabella.de/stream?ref=radioarabella.de`
-
-### TuneIn id
-n-r-c-s-p: Manage Radio `play_tunein`<br/>
-node-sonos: `playTuneinRadio` 
-
-TuneIn Radio id is a string with leading digits e. g. s24896 
 
 ***
 
