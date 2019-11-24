@@ -77,7 +77,7 @@ node-sonos: `queue` with modified metadata
 
 `insert_amazonprime_playlist` extracts from My Sonos the full uri:<br/>
 `x-rincon-cpcontainer:1006206ccatalog%2fplaylists%2fB07W1Z3YMN%2f%23prime_playlist?sid=201&flags=8300&sn=14`<br/>
-and converts it. 
+and generates new metadata.
 
 #### Music Library
 n-r-c-s-p: Manage Queue `insert_musiclibrary_playlist`<br/>
