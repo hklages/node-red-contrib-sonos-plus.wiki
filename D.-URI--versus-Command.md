@@ -58,7 +58,7 @@ Both, the first and last activates Radio Arabella.
 ***
 
 ## 3. SONOS QUEUE: Insert a playlist, album, song and activate/play
-
+Using Manage Queue `insert_*_playlist` or `insert_spotify` are the recommended ways to insert songs into the SONOS queue. You dont have to care about commands and uri.
 ### Insert Playlist
 
 #### Spotify
