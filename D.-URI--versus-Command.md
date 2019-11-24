@@ -109,6 +109,8 @@ node-sonos: `queue`
 - song `x-file-cifs://nas2019/Multimedia/Music/MyMusic/Rihanna/Diamonds/Rihanna%20-%20Diamonds.mp3`
 - album `x-rincon-playlist:RINCON_000E58FE3AEA01400#A:ALBUM/Diamond%20Life`
 
-### Activate Queue and play first song (must not be empty)
+### Activate Queue(must not be empty) and play first song 
 n-r-c-s-p: Manage Queue `activate_queue`<br/>
 node-sonos: `selectQueue` (-> setAVTransportURI with `x-rincon-queue:RINCON_5CAAFD00223601400#0`)
+
+> Hint: the digit sequence is built from mac address and port 01400
