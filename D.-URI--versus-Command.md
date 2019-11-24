@@ -53,7 +53,8 @@ node-sonos: `setAVTransportURI`
 - Internet `x-rincon-mp3radio://http://www.fritz.de/live.m3u`
 - Internet `x-rincon-mp3radio://http://live.radioarabella.de/stream?ref=radioarabella.de`
 
-Both, the first and last activates Radio Arabella.
+Both, the first and last activates Radio Arabella.<br/>
+Caution: Part of the amazon string is masked with ***.
 
 ***
 
