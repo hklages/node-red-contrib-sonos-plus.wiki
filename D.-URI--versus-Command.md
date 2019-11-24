@@ -16,7 +16,7 @@ TV in Beam (also working for Playbar): `x-sonos-htastream:RINCON_949F3EC13B99014
 
 ### TuneIn id
 n-r-c-s-p: Manage Radio `play_tunein`<br/>
-node-sonos: `playTuneinRadio` 
+node-sonos: `playTuneinRadio` - generating metadata and using `setAVTransportURI`
 
 TuneIn Radio id is a string with leading digits e. g. s24896 
 
