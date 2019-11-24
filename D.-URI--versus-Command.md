@@ -67,6 +67,9 @@ Using "My Sonos" and Manage Queue `insert_*_playlist` or `insert_spotify` are th
 n-r-c-s-p: Manage Queue `insert_spotify`, `insert_spotify_uri`<br/>
 node-sonos: `queue` uses `avTransportService().AddURIToQueue` with generated metadata
 
+`spotify:user:spotify:playlist:37i9dQZEVXbMDoHDwVN2tF`
+
+Above will be translated to:<br/>
 `x-rincon-cpcontainer:1006206cspotify%3aplaylist%3a37i9dQZEVXbMDoHDwVN2tF?sid=9&flags=8300&sn=16`
 
 #### Amazon Prime
