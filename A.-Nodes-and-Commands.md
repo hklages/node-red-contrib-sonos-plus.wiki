@@ -1,12 +1,22 @@
 ## Overview
-Currently, I have 3 players named Sonos (configNode name sonos), Wohnzimmer (wz), Bad (bad) and in My Sonos the following playlist: 
-- Music Library: MLAdele, ML10CC, MLDireStraits
+To better understand the flows, here are some information about the environment:<br/>
+
+Players: Sonos (configNode name sonos), Wohnzimmer (wz), Bad (bad), variable (no configuration)
+
+My Sonos Playlists: 
+- Spotify: Main Stage, Top 40 der Welt, Your Daily Mix 1
 - Amazon Prime: Neu in Prime Music, Best of Prime Music
+- Music Library: MLAdele, ML10CC
 - Sonos: SonosDido, SonosMix<br/>
 
-and the following stations: 
-- TuneIn: NDR, Radio Arabella
+My Sonos Stations: 
+- TuneIn: NDR, Radio Arabella, ...
 - Amazon Prime: Best of Lovesongs, Pop-Hits, Entspannter Pop
+- MP3: Fritz vom rbb
+
+My Sonos Songs/Albums
+- Spotify album: x (Deluxe Edition)
+- Spotify song: Senorita
 
 ## Description
 
