@@ -13,7 +13,8 @@ node-sonos: `setAVTransportURI`
 > Hint: the digit sequence is built from mac address and port 01400 
 
 ## 2. STREAMS: Play a Radio Station
-Using "My Sonos" and Manage Radio `play_mysonos` is the recommended way to play a radio station. You dont have to care about commands and uri. `play_mysonos` uses node-sonos `setAVTransportURI`.<br/>
+Using "My Sonos" and Manage Radio `play_mysonos` is the recommended way to play a radio station. You dont have to care about commands and uri.<br/>
+`play_mysonos` uses node-sonos `setAVTransportURI`.<br/>
 n-r-c-s-p implementation: TuneIn, AmazonPrime. Open: Apple, Deezer, ...
 
 ### TuneIn id
