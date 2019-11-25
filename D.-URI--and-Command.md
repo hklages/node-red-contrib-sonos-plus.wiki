@@ -13,7 +13,8 @@ node-sonos: `setAVTransportURI`
 > Hint: the digit sequence is built from mac address and port 01400 
 
 ## 2. STREAMS: Play a Radio Station
-Using "My Sonos" and Manage Radio `play_mysonos` is the recommended way to play a radio station. You dont have to care about commands and uri. `play_mysonos` uses node-sonos `setAVTransportURI`.
+Using "My Sonos" and Manage Radio `play_mysonos` is the recommended way to play a radio station. You dont have to care about commands and uri. `play_mysonos` uses node-sonos `setAVTransportURI`.<br/>
+n-r-c-s-p implementation: TuneIn, AmazonPrime. Open: Apple, Deezer, ...
 
 ### TuneIn id
 n-r-c-s-p: Manage Radio `play_tunein`<br/>
@@ -61,7 +62,9 @@ Caution: Part of the amazon string is masked with ***.
 ## 3. SONOS QUEUE: Insert a playlist, album, song and activate/play
 
 ### Insert Playlist
-Using "My Sonos" and Manage Queue `insert_*_playlist` or `insert_spotify` are the recommended ways to insert songs into the SONOS queue. You dont have to care about commands and uri.
+Using "My Sonos" and Manage Queue `insert_*_playlist` or `insert_spotify` are the recommended ways to insert songs into the SONOS queue. You don't have to care about commands and uri.<br/>
+n-r-c-s-p: implemented for AmazonPrime, Spotifiy. Open: Apple, Deezer, ... <br/>
+Music Libarary and Sonos playlist can be inserted without adding them to My Sonos.
 
 #### Spotify
 n-r-c-s-p: Manage Queue `insert_spotify`, `insert_spotify_uri`<br/>
