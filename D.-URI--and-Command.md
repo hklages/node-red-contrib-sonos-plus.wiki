@@ -14,7 +14,7 @@ node-sonos: `setAVTransportURI`
 
 ## 2. STREAMS: Play a Radio Station
 Using "My Sonos" and Manage Radio `play_mysonos` is the recommended way to play a radio station. You dont have to care about commands and uri.<br/><br/>
-n-r-c-s-p implementation: TuneIn, AmazonPrime. Open: Apple, Deezer, ...
+n-r-c-s-p implementation: TuneIn, AmazonPrime. Open: Apple, Deezer, ...<br/>
 `play_mysonos` uses node-sonos `setAVTransportURI`.<br/>
 
 ### TuneIn id
