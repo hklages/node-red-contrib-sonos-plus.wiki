@@ -1,20 +1,20 @@
-## How To 
+# How To 
 
-### How to play a stream (radio station)? See A.
+## How to play a stream (radio station)? See A.
 There are multiple options to start playing a stream. 
 - Easiest is by selecting a TuneIn radio station with the command `play_tunein` and radio id.
 - Add your station to My Sonos and use the command `play_mysonos` from <i>Mgn Radio</i> node.
 
 Radio id: In the SONOS APP select a radio station and start it. Use `get_mediainfo` in <i>Get Status</i> node and examine `payload.CurrentURI`. There you can find the id, starting with s.  
 
-### How to add a stream (radio station) in http format to My Sonos? 
+## How to add a stream (radio station) in http format to My Sonos? 
 Use your Android app: browse -> Radio by TuneIn -> My Radio Stations -> Menu (3 dots) -> Add New Radio Station (enter streaming url- for instance `http://www.fritz.de/live.m3u` then finaly use Menu again and Add to My Sonos.
 
-### How to start the SONOS queue and play songs sequentially? See B.
+## How to start the SONOS queue and play songs sequentially? See B.
 Use <i>Mng Queue</i> node, command `activate_queue`. The SONOS queue must contain at least one song.
 You can switch back to streams (aka stations) by simply selecting a station (play_... commands).
 
-### How to insert (feed) songs into the SONOS queue? See C. D. 
+## How to insert (feed) songs into the SONOS queue? See C. D. 
 There are several options: 
 - insert song by song with uri (insert_uri)
 - insert a playlist from Music Library or Music services (insert_xxxx_playlist)
@@ -22,13 +22,13 @@ There are several options:
 
 Executing one of these commands will add the songs to the Sonos queue.
 
-### How to modify the SONOS queue? 
+## How to modify the SONOS queue? 
 Currently, you can erase the complete queue with `flush_queue` or remove a single song with `remove_song`.
 
-### How to use playlists from Deezer, Spotifiy, ....
+## How to use playlists from Deezer, Spotifiy, ....
 Currently, you can not insert them directory into the queue. A work around is to use the SONOS APP, insert the songs into the queue and save the queue as SONOS playlist. 
 
-## Examples
+# Examples
 
 ![Examples 2019-09-17](https://user-images.githubusercontent.com/17273119/65056063-899f6500-d970-11e9-930a-e95ebf98e89d.png)
 
