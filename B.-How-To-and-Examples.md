@@ -1,6 +1,6 @@
 # How To 
 
-## How to play a stream (radio station)? See Example A.
+## ... play a stream (radio station)? See Example A.
 There are multiple options to start playing a stream: 
 - In SONOS App add your TuneIn station to My Sonos and use the command `play_mysonos` with the station title as topic.
 - Use the command `play_tunein` and the radio id as topic.
@@ -8,14 +8,14 @@ There are multiple options to start playing a stream:
 
 Radio id: In the SONOS APP select a radio station and start it. Use `get_mediainfo` in <i>Get Status</i> node and examine `payload.CurrentURI`. There you can find the id, starting with s.  
 
-## How to add a stream (radio station) in http format to My Sonos? 
+## ... add a stream (radio station) in http format to My Sonos? 
 Use SONOS App: browse -> Radio by TuneIn -> My Radio Stations -> Menu (3 dots) -> Add New Radio Station (enter streaming url- for instance `http://www.fritz.de/live.m3u` then finaly use Menu again and Add to My Sonos.
 
-## How to start the SONOS queue and play songs sequentially? See Example B.
+## ... start the SONOS queue and play songs sequentially? See Example B.
 Use <i>Mng Queue</i> node, command `activate_queue`. The SONOS queue must contain at least one song.
 You can switch back to streams (aka stations) by simply selecting a station (play_... commands).
 
-## How to insert songs into the SONOS queue? See Example C. D. 
+## ... insert songs into the SONOS queue? See Example C. D. 
 There are several options: 
 - insert song by song with uri (insert_uri)
 - insert a playlist from Music Library or Music services (insert_xxxx_playlist)
@@ -23,10 +23,10 @@ There are several options:
 
 Executing one of these commands will add the songs to the Sonos queue.
 
-## How to modify the SONOS queue? 
+## ... modify the SONOS queue? 
 Currently, you can erase the complete queue with `flush_queue` or remove a single song with `remove_song`.
 
-## How to use playlists from Spotify
+## ... insert a complete Spotify playlist into the SONOS queue
 You can now insert Spotify playlists into the SONOS queue: 
 - direct with `insert_spotify_uri` and as topic the name of the playlist (see basic commands)
 - via My Sonos and `insert_spotify`
