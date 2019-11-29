@@ -26,8 +26,12 @@ Executing one of these commands will add the songs to the Sonos queue.
 ## How to modify the SONOS queue? 
 Currently, you can erase the complete queue with `flush_queue` or remove a single song with `remove_song`.
 
-## How to use playlists from Deezer, Spotifiy, ....
-Currently, you can not insert them directory into the queue. A work around is to use the SONOS APP, insert the songs into the queue and save the queue as SONOS playlist. 
+## How to use playlists from Spotify
+You can now insert Spotify playlists into the SONOS queue: 
+- direct with `insert_spotify_uri` and as topic the name of the playlist (see basic commands)
+- via My Sonos and `insert_spotify`
+
+You can even insert Albums, songs from Spotify.
 
 # Examples
 
