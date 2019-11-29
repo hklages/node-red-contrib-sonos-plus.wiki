@@ -2,8 +2,8 @@
 
 ## How to play a stream (radio station)? See Example A.
 There are multiple options to start playing a stream: 
-- Easiest is to use the command `play_tunein` and as topic the radio id.
 - Add your station to My Sonos and use the command `play_mysonos` from <i>Mgn Radio</i> node.
+- Use the command `play_tunein` and as topic the radio id.
 - Use `play_http` and use the internet address of that stream
 
 Radio id: In the SONOS APP select a radio station and start it. Use `get_mediainfo` in <i>Get Status</i> node and examine `payload.CurrentURI`. There you can find the id, starting with s.  
