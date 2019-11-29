@@ -15,7 +15,7 @@ Use SONOS App: browse -> Radio by TuneIn -> My Radio Stations -> Menu (3 dots) -
 Use <i>Mng Queue</i> node, command `activate_queue`. The SONOS queue must contain at least one song.
 You can switch back to streams (aka stations) by simply selecting a station (play_... commands).
 
-## How to insert (feed) songs into the SONOS queue? See Example C. D. 
+## How to insert songs into the SONOS queue? See Example C. D. 
 There are several options: 
 - insert song by song with uri (insert_uri)
 - insert a playlist from Music Library or Music services (insert_xxxx_playlist)
