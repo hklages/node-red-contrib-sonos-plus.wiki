@@ -21,7 +21,7 @@ There are several options:
 - insert a playlist from Music Library or Music services (insert_xxxx_playlist)
 - insert a SONOS playlist
 
-Executing one of these commands will add the songs to the Sonos queue.
+Executing one of these commands will add the songs to the SONOS queue.
 
 ## ... modify the SONOS queue? 
 Currently, you can erase the complete queue with `flush_queue` or remove a single song with `remove_song`.
@@ -41,9 +41,9 @@ A. Play the specific radio station "Radio Arabella" | "Best of Love" from "My So
 
 B. Play the second station from "My Sonos" radio stations (only TuneIn, Amazon Prime)  - checks whether second stations exist.
 
-C. Activate the Sonos queue.
+C. Activate the SONOS queue.
 
-D. Replace all songs in the "SONOS queue" with all songs from first "SONOS playlist" in "My Sonos"
+D. Replace all songs in the SONOS queue with all songs from first "SONOS playlist" in "My Sonos"
 
 E. Activate (play) stream from "line in" on a SONOS Play:5. "line in" is only available at some players and the URI may differ. You can get the uri by activating "line in" in the SONOS APP and then use "get_mediainfo", property "media.CurrentURI" to get the right uri. 
 
