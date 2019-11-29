@@ -12,7 +12,7 @@ Radio id: In the SONOS APP select a radio station and start it. Use `get_mediain
 Use SONOS App: browse -> Radio by TuneIn -> My Radio Stations -> Menu (3 dots) -> Add New Radio Station (enter streaming url- for instance `http://www.fritz.de/live.m3u` then finaly use Menu again and Add to My Sonos.
 
 ## ... start the SONOS queue and play songs sequentially? See Example B.
-Use <i>Mng Queue</i> node, command `activate_queue`. The SONOS queue must contain at least one song.
+Use <i>Manage Queue</i> node, command `activate_queue`. The SONOS queue must contain at least one song.
 You can switch back to streams (aka stations) by simply selecting a station (play_... commands).
 
 ## ... insert songs into the SONOS queue? See Example C. D. 
