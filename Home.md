@@ -29,7 +29,7 @@ The **functions** are grouped into 5 nodes.
 - 2019-08 COMPLETED Update to the newest version of dependencies (node-sonos), use My_SONOS to select radio stations, use TuneIn Radio id to select radio stations, improve debugging, logging capabilities, fix join_group, leave_group and get group information
 - 2019-09 COMPLETED Insert SONOS, Music Library, and Amazon Prime standard playlist into SONOS queue, activate line-in, play notification. 
 - 2019-09 COMPLETED More queue handling, playlist handling
-- 2019-11 STARTED Spotify functionality
+- 2019-12 COMPLETED Spotify functionality
 - 2020: Merge/cooperate with other SONOS nodeRED packages for e.g. text to speech
 
 ## Testing
