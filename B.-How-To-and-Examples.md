@@ -24,7 +24,7 @@ There are several options:
 Executing one of these commands will add the songs to the SONOS queue.
 
 ### ... modify the SONOS queue? 
-Currently, you can erase the complete queue with `flush_queue` or remove a single song with `remove_song`.
+Currently, you can erase the complete queue with `flush_queue` or remove a single/ multiple song with `remove_song`.
 
 ### ... insert a complete Spotify playlist into the SONOS queue
 You can now insert Spotify playlists into the SONOS queue: 
