@@ -1,6 +1,6 @@
 # How To 
 
-### ... play a stream (radio station)? See Example A.
+#### ... play a stream (radio station)? See Example A.
 There are multiple options to start playing a stream: 
 - In SONOS App add your TuneIn station to My Sonos and use the command `play_mysonos` with the station title as topic.
 - Use the command `play_tunein` and the radio id as topic.
