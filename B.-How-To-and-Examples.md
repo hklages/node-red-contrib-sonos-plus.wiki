@@ -1,6 +1,6 @@
 # How To 
 
-## ... play a stream (radio station)? See Example A.
+### ... play a stream (radio station)? See Example A.
 There are multiple options to start playing a stream: 
 - In SONOS App add your TuneIn station to My Sonos and use the command `play_mysonos` with the station title as topic.
 - Use the command `play_tunein` and the radio id as topic.
@@ -8,10 +8,10 @@ There are multiple options to start playing a stream:
 
 Radio id: In the SONOS APP select a radio station and start it. Use `get_mediainfo` in <i>Get Status</i> node and examine `payload.CurrentURI`. There you can find the id, starting with s.  
 
-## ... add a stream (radio station) in http format to My Sonos? 
+### ... add a stream (radio station) in http format to My Sonos? 
 Use SONOS App: browse -> Radio by TuneIn -> My Radio Stations -> Menu (3 dots) -> Add New Radio Station (enter streaming url- for instance `http://www.fritz.de/live.m3u` then finaly use Menu again and Add to My Sonos.
 
-## ... start the SONOS queue and play songs sequentially? See Example B.
+### ... start the SONOS queue and play songs sequentially? See Example B.
 Use <i>Manage Queue</i> node, command `activate_queue`. The SONOS queue must contain at least one song.
 You can switch back to streams (aka stations) by simply selecting a station (play_... commands).
 
