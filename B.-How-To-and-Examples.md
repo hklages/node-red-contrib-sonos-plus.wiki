@@ -37,27 +37,35 @@ You can even insert Albums, songs from Spotify.
 
 ![complex](https://user-images.githubusercontent.com/17273119/71615911-e9ceb580-2bb3-11ea-9f4c-c6ac6524fbba.png)
 
-A. Play the specific radio station "Radio Arabella" | "Best of Love" from "My Sonos" radio stations.  "Radio Arabella" is from TuneIn; "Best of Love" is from "Amazon Prime". 
+::: A ::: Play the specific radio station "Radio Arabella" | "Best of Love" from "My Sonos" radio stations.  "Radio Arabella" is from TuneIn; "Best of Love" is from "Amazon Prime". 
 
-B. Play the second station from "My Sonos" radio stations (only TuneIn, Amazon Prime)  - checks whether second stations exist.
+::: B ::: Play the second station from "My Sonos" radio stations (only TuneIn, Amazon Prime)  - checks whether second stations exist.
 
-C. Activate the SONOS queue.
+::: C ::: Activate the SONOS queue.
 
-D. Replace all songs in the SONOS queue with all songs from first "SONOS playlist" in "My Sonos"
+::: D ::: Replace all songs in the SONOS queue with all songs from first "SONOS playlist" in "My Sonos"
 
-E. Activate (play) stream from "line in" on a SONOS Play:5. "line in" is only available at some players and the URI may differ. You can get the uri by activating "line in" in the SONOS APP and then use "get_mediainfo", property "media.CurrentURI" to get the right uri. 
+::: E ::: Activate (play) stream from "line in" on a SONOS Play:5. "line in" is only available at some players and the URI may differ. You can get the uri by activating "line in" in the SONOS APP and then use "get_mediainfo", property "media.CurrentURI" to get the right uri. 
 
-F. Inserts songs from a Music Library into the SONOS queue und starts playing from the beginning. In the first case, the playlist is identified by parts of its name, in the second case insert by full location. 
+::: F ::: Inserts songs from a Music Library into the SONOS queue und starts playing from the beginning. In the first case, the playlist is identified by parts of its name, in the second case insert by full location. 
 
-G. Prepare SONOS player to be ready to play either a specific playlist or radio station.
+::: G ::: Prepare SONOS player to be ready to play either a specific playlist or radio station.
 
 This can be used to prepare the player in the night and after wake up only "push" the player button to play your favorite morning song. 
 
-H. Show IF: if not playing and not queue not active then activate queue
+::: H ::: Show IF: if not playing and not queue not active then activate queue
 
-J. 
+::: J ::: 
 
-K. 
+::: K ::: To play a notification using a specific mp3 file on your local system you have to "serve" that file. 
+Assuming that your NodeRED is installed on a Raspberry Pi with 192.168.178.55: 
+1. Copy your file to a specific directory for instance `/home/pi/Downloads`
+2. Enable "serving files" in your `settings.js`: uncomment `httpAdminRoot: '/admin',` and uncomment/modify `httpStatic: '/home/pi/downloads/',`
+3. Create a flow to serve your file (see example above)
+4. Play notification using that file (http://192.168.178.55:1880/bell1.mp3)
+
+
+
 ***
 
 ### Flow Export all
