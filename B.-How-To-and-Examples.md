@@ -60,7 +60,7 @@ This can be used to prepare the player in the night and after wake up only "push
 
 ::: H ::: Show IF: if not playing and not queue not active then activate queue
 
-::: J ::: 
+::: J ::: Group two players and play a specific song on both which are "in sync"
 
 ::: K ::: To play a notification using a specific mp3 file on your local system you have to "serve" that file. 
 Assuming that your NodeRED is installed on a Raspberry Pi with 192.168.178.55: 
