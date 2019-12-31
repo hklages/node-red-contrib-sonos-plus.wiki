@@ -34,7 +34,7 @@ You can now insert Spotify playlists into the SONOS queue:
 You can even insert Albums, songs from Spotify.
 
 
-### ... how to play a notification and use a local file? See example K.
+### ... play a notification and use a local file? See example K.
 You have to "serve" the file and make it available for a http command. 
 
 
