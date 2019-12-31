@@ -64,7 +64,7 @@ Assuming that your NodeRED is installed on a Raspberry Pi with 192.168.178.55:
 3. Create a flow to serve your file (see example above)
 4. Play notification using that file (http://192.168.178.55:1880/bell1.mp3)
 
-
+Remark: At the Raspberry Pi you can use `nano` to edit the settings file, which is located in directory `/usr/lib/node_modules/node-red`: `sudo nano settings.js`.
 
 ***
 
