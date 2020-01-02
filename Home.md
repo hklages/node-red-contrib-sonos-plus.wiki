@@ -30,7 +30,7 @@ The **functions** are grouped into 5 nodes.
 - 2019-09 COMPLETED Insert SONOS, Music Library, and Amazon Prime standard playlist into SONOS queue, activate line-in, play notification. 
 - 2019-09 COMPLETED More queue handling, playlist handling
 - 2019-12 COMPLETED Spotify functionality
-- 2020: Merge/cooperate with other SONOS nodeRED packages for e.g. text to speech
+- 2020-01: STARTED Merge/cooperate with other SONOS nodeRED packages for e.g. text to speech
 
 ## Testing
 Testing is done on Raspberry Pi4 and then deployed to the Homematic CCU3 running [RedMatic](https://github.com/rdmtc/RedMatic/blob/master/README.en.md).
