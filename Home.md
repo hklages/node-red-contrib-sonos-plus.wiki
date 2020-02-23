@@ -9,7 +9,7 @@ The **functions** are grouped into 6 nodes.
 - _Config_ node: Select SONOS player, stores serial number or IP address
 - _Control Player_ node: Execute basic SONOS player commands (e.g. play, stop, pause, join/leave group, play notification, ...) and in addition set the led light, activate the line in.
 - _Get Status_ node: Get information about the current state of SONOS player (e. g. playing, volume, groups, song info, media info, ...)
-- -My Sonos_ node: Use My Sonos to queue playlists, albums, tracks or stream radio stations form Spotify, Amazon, Google, Napster, .... 
+- _My Sonos_ node: Use My Sonos to queue playlists, albums, tracks or stream radio stations form Spotify, Amazon, Google, Napster, .... 
 - _Manage Queue_ node: Performs SONOS queue related commands (e. g. activate SONOS queue and start playing, get SONOS queue information, insert into the SONOS queue, set play mode, ... )
 - _Manage Radio_ node: Performs radio related commands (e. g activate a TuneIn radio, ... )
 
