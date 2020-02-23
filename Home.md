@@ -27,8 +27,14 @@ The **functions** are grouped into 6 nodes.
 5. For debugging set log level to "debug" in settings.js.
 
 ## Planned but not committed roadmap
-- 2020-03 PLANNED Special commands like CROSSFADE, NIGHT, ...  
+- 2020-xx Events (change track, ...)
+- 2020-xx Group/play notification improvements
+- 2020-03 Text to Speech
 - 2020-01 STARTED Merge/cooperate with other SONOS nodeRED packages for e.g. text to speech
+
+## Implementation History
+- 2020-02 COMPLETED More service e. g. Napster, new node My Sonos
+- 2020-02 COMPLETED Special commands like CROSSFADE, NIGHT, ...  
 - 2019-12 COMPLETED Spotify functionality
 - 2019-09 COMPLETED More queue handling, playlist handling
 - 2019-09 COMPLETED Insert SONOS, Music Library, and Amazon Prime standard playlist into SONOS queue, activate line-in, play notification. 
