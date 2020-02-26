@@ -1,4 +1,15 @@
-## Overview
+# Overview
+
+There are 5 node: 
+- Control Player, providing the basic commands like play, stop, mute, ... 
+- Get Stats, providing information about the status in general
+- My Sonos, handling all "My Sonos" (see the tab in SONOS App) commands
+- Manage Queue, providing SONOS queue related commands
+- Manage Radio, providing commands to play streams, radio stations. 
+
+You can find details in the subpage of this Wiki page. 
+
+## My Environment - setup
 To better understand the flows, here are some information about the environment:<br/>
 
 Players: Sonos (configNode name sonos), Wohnzimmer (wz), Bad (bad), variable (no configuration)
