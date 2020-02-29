@@ -1,1 +1,1 @@
-node-red-contribut-sonos-plus      2019
+node-red-contribut-sonos-plus      2020
