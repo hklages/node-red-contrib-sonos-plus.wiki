@@ -65,11 +65,8 @@ This can be used to prepare the player in the night and after wake up only "push
 ::: K ::: To play a notification using a specific mp3 file on your local system you have to "serve" that file. 
 Assuming that your NodeRED is installed on a Raspberry Pi with 192.168.178.55: 
 1. Copy your file to a specific directory for instance `/home/pi/Downloads`
-2. Enable "serving files" in your `settings.js`: uncomment `httpAdminRoot: '/admin',` and uncomment/modify `httpStatic: '/home/pi/downloads/',`
-3. Create a flow to serve your file (see example above)
-4. Play notification using that file (http://192.168.178.55:1880/bell1.mp3)
-
-Remark: At the Raspberry Pi you can use `nano` to edit the settings file, which is located in directory `/usr/lib/node_modules/node-red`: `sudo nano settings.js`.
+2. Create a flow to serve your file (see example above)
+3. Play notification using that file (http://192.168.178.55:1880/bell1.mp3)
 
 ***
 
