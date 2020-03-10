@@ -37,6 +37,8 @@ My intention is to improve the sonos-plus package and provide a new node to hand
 
 6. Update the set up change nodes with your date (ip address, directories) and start the flow
 
+7. Define your own text and use as topic always notification_<shortcut>.mp3 - otherwise you have to change the flows. 
+
 
 **CAUTION**
 In case you use nodeRED projects and publish them to the internet you should enable encryption in project settings.
