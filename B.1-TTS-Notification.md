@@ -8,7 +8,7 @@ To play TTS notification on SONOS there exist already an excellent solution: [So
 3. queues all requests to avoid mixing up notifications
 5. plays the notification on a SONOS player
 
-**It is a complete package and I recommend to use this package!**
+**SonosPollytts is a complete package and I recommend to use this package!**
 
 There are only a few restrictions: 
 - 2 packages to set up - SonosPollytts and sonos-plus (assuming you also want to use SONOS for playlist, stations, ...)
