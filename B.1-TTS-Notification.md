@@ -1,9 +1,9 @@
 # Overview
 
-To play TTS notification on SONOS there exist already an excellent solution: [SonosPollytts](https://flows.nodered.org/node/node-red-contrib-sonospollytts). This packages provides all components: 
+To play TTS notification on SONOS there exist already an excellent solution: [SonosPollytts](https://flows.nodered.org/node/node-red-contrib-sonospollytts). This package provides all components: 
 
 1. converts text to speech and creates a mp3 file
-2. uses a cache to reduce the amount of amazon cloud request
+2. uses a cache to reduce the amount of aws request
 4. serves the local mp3 file to enable the SONOS player to access it
 3. queues all requests to avoid mixing up notifications
 5. plays the notification on a SONOS player
@@ -11,35 +11,36 @@ To play TTS notification on SONOS there exist already an excellent solution: [So
 **It is a complete package and I recommend to use this package!**
 
 There are only a few restrictions: 
-- 2 packages to set up - SonosPollytts and sonos-plus. Both use the same API node-sonos.
+- 2 packages to set up - SonosPollytts and sonos-plus (assuming you also want to use SONOS for playlist, stations, ...)
 - any SONOS command send from another package (eg sonos-plus) to the same player may cause issues / will interfere
-- player grouping is not recognized, available.
+- grouping of SONOS player is not recognized, available.
 
-For those who want to create your own solution I wired together the following flows. These flows provide a similar functionality of SonosPollytts but uses sonos-plus for playing the notifications. 
+For those who want to create their own solution I wired together the following flows. These flows provide a similar functionality of SonosPollytts but uses sonos-plus for playing the notifications. 
 
-My intention is to improve the sonos-plus package and provide a new node to handle groups much better and that will also have a play notification command. It will then replace the "sonos-player" node in the diagram. That new node could also be act as an interface for other packages like SonosPollytts.
+My intention is to improve the sonos-plus package and provide a new node to handle groups much better and that will also have a play notification command. It will then replace the current node "Control player" in the diagram. That new node could also act as an interface for other packages like SonosPollytts. Timeframe: March April.
 
 # Create your own solution
 
-## Prerequsites
+## Prerequisites
 
 1. Get your Amazon AWS credentials (polly read access is needed)
 
 2. Install the following nodeRED packages
    - node-red-contrib-polly-tts 
    - node-red-contrib-fs-ops
-   - node-red-contrib-sonos-plus
+   - (node-red-contrib-sonos-plus)
 
 3. Import the attached flow
 
 4. Enter credentials for polly tts
 
-5. Update the Control Sonos player note with your player
+5. Update the Control Sonos player note with your player data
 
 6. Update the set up change nodes with your date (ip address, directories) and start the flow
 
+
 **CAUTION**
-In case you use nodeRED projects and publish them to the internet you should enable encryptions in project settings.
+In case you use nodeRED projects and publish them to the internet you should enable encryption in project settings.
 Otherwise your amazon key may be exposed to the internet. 
 
 ![tts](https://user-images.githubusercontent.com/17273119/76341768-ca63af80-62fd-11ea-8358-72c517a2dd94.png)
