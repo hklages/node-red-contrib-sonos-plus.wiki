@@ -1,6 +1,6 @@
 # Overview
 
-In my opinion one of the best solution for playing a customized text on your SONOS player is [SonosPollytts](https://flows.nodered.org/node/node-red-contrib-sonospollytts). This packages provides all components: 
+For playing TTS notification on SONOS there exist already an excellent solution: [SonosPollytts](https://flows.nodered.org/node/node-red-contrib-sonospollytts). This packages provides all components: 
 
 1. converts text to speech and creates a mp3 file
 2. uses a cache to reduce the amount of amazon cloud request
