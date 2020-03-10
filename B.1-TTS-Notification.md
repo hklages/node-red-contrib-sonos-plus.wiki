@@ -15,9 +15,9 @@ There are only a few restrictions:
 - any SONOS command send from another package (eg sonos-plus) to the same player may cause issues / will interfere
 - player grouping is not recognized, available.
 
-For those who want to create your own solution I put together the following flows. These flows provide a similar functionality of SonosPollytts but uses sonos-plus for playing the notifications. 
+For those who want to create your own solution I wired together the following flows. These flows provide a similar functionality of SonosPollytts but uses sonos-plus for playing the notifications. 
 
-
+My intention is to improve the sonos-plus package and provide a new node to handle groups much better and that will also have a play notification command. It will then replace the "sonos-player" node in the diagram. 
 
 # Create your own solution
 
