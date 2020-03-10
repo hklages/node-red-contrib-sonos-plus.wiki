@@ -6,14 +6,15 @@ To play TTS notification on SONOS there exist already an excellent solution: [So
 2. uses a cache to reduce the amount of aws request
 4. serves the local mp3 file to enable the SONOS player to access it
 3. queues all requests to avoid mixing up notifications
-5. plays the notification on a SONOS player
+5. plays the notification on a SONOS player 
 
 **SonosPollytts is a complete package and I recommend to use this package!**
 
 There are only a few restrictions: 
 - 2 packages to set up - SonosPollytts and sonos-plus (assuming you also want to use SONOS for playlist, stations, ...)
 - any SONOS command send from another package (eg sonos-plus) to the same player may cause issues / will interfere
-- SonosPollytts does not recognize/support SONOS groups.
+- SonosPollytts does not recognize/support SONOS groups
+(Correct me if I am wrong on any of these topics)
 
 For those who want to create their own solution I wired together the following flows. These flows provide a similar functionality of SonosPollytts but uses sonos-plus for playing the notifications. 
 
