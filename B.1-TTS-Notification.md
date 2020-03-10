@@ -8,7 +8,9 @@ For playing TTS notification on SONOS there exist already an excellent solution:
 3. queues all request to avoid mixing up notifications
 5. plays the notification 
 
-So it is a complete package. 
+So it is a complete package and for many user it is a great solution. 
+
+**So I recommend to use this package!**
 
 There are only a few restrictions: 
 - any SONOS command send from another package to the same player may cause issues / will interfere
