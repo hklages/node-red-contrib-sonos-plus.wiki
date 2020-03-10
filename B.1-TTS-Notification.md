@@ -1,20 +1,23 @@
 # Overview
 
-For playing TTS notification on SONOS there exist already an excellent solution: [SonosPollytts](https://flows.nodered.org/node/node-red-contrib-sonospollytts). This packages provides all components: 
+To play TTS notification on SONOS there exist already an excellent solution: [SonosPollytts](https://flows.nodered.org/node/node-red-contrib-sonospollytts). This packages provides all components: 
 
 1. converts text to speech and creates a mp3 file
 2. uses a cache to reduce the amount of amazon cloud request
 4. serves the local mp3 file to enable the SONOS player to access it
 3. queues all request to avoid mixing up notifications
-5. plays the notification 
+5. plays the notification on a SONOS player
 
-So it is a complete package and for many user it is a great solution. 
-
-**So I recommend to use this package!**
+**It is a complete package and I recommend to use this package!**
 
 There are only a few restrictions: 
-- any SONOS command send from another package to the same player may cause issues / will interfere
-- player grouping is not recognized, supported
+- 2 packages to set up - SonosPollytts and sonos-plus. Both use the same API node-sonos.
+- any SONOS command send from another package (eg sonos-plus) to the same player may cause issues / will interfere
+- player grouping is not recognized, available.
+
+For those who want to create your own solution I put together the following flows. These flows provide a similar functionality of SonosPollytts but uses sonos-plus for playing the notifications. 
+
+
 
 # Create your own solution
 
