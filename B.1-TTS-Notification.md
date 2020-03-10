@@ -22,7 +22,7 @@ So it is a complete package.
    - node-red-contrib-fs-ops
    - node-red-contrib-sonos-plus
 
-3. Import the attach flow
+3. Import the attached flow
 
 4. Enter credentials for polly tts
 
