@@ -13,7 +13,7 @@ To play TTS notification on SONOS there exist already an excellent solution: [So
 There are only a few restrictions: 
 - 2 packages to set up - SonosPollytts and sonos-plus (assuming you also want to use SONOS for playlist, stations, ...)
 - any SONOS command send from another package (eg sonos-plus) to the same player may cause issues / will interfere
-- grouping of SONOS player is not recognized, available.
+- SonosPollytts does not recognize/support SONOS groups.
 
 For those who want to create their own solution I wired together the following flows. These flows provide a similar functionality of SonosPollytts but uses sonos-plus for playing the notifications. 
 
