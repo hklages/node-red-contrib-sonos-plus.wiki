@@ -22,7 +22,16 @@ So it is a complete package.
    - node-red-contrib-fs-ops
    - node-red-contrib-sonos-plus
 
-3. Import this flow.
+3. Import the attach flow
+
+4. Enter credentials for polly tts
+
+5. Update the Control Sonos player note with your player
+
+6. Update the set up change nodes with your date (ip address, directories) and start the flow
+
+
+ 
 
 
 
