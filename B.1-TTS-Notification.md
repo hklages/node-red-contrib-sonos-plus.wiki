@@ -10,6 +10,10 @@ In my opinion one of the best solution for playing a customized text on your SON
 
 So it is a complete package. 
 
+There are only a few restrictions: 
+- any SONOS command send from another package to the same player may cause issues / will interfere
+- player grouping is not recognized, supported
+
 # Create your own solution
 
 ## Prerequsites
