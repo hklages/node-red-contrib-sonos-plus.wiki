@@ -17,7 +17,7 @@ There are only a few restrictions:
 
 For those who want to create your own solution I wired together the following flows. These flows provide a similar functionality of SonosPollytts but uses sonos-plus for playing the notifications. 
 
-My intention is to improve the sonos-plus package and provide a new node to handle groups much better and that will also have a play notification command. It will then replace the "sonos-player" node in the diagram. 
+My intention is to improve the sonos-plus package and provide a new node to handle groups much better and that will also have a play notification command. It will then replace the "sonos-player" node in the diagram. That new node could also be act as an interface for other packages like SonosPollytts.
 
 # Create your own solution
 
