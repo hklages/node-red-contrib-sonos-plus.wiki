@@ -22,8 +22,6 @@ My intention is to improve the sonos-plus package and provide a new node to hand
 
 # Create your own solution
 
-## Prerequisites
-
 1. Get your Amazon AWS credentials (polly read access is needed)
 
 2. Install the following nodeRED packages
