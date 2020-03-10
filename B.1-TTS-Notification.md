@@ -30,7 +30,10 @@ So it is a complete package.
 
 6. Update the set up change nodes with your date (ip address, directories) and start the flow
 
-
+**CAUTION**
+**Caution**
+In case you use nodeRED projects and publish them to the internet you should enable encryptions in project settings.
+Otherwise your amazon key may be exposed to the internet. 
  
 
 
