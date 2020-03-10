@@ -5,7 +5,7 @@ To play TTS notification on SONOS there exist already an excellent solution: [So
 1. converts text to speech and creates a mp3 file
 2. uses a cache to reduce the amount of amazon cloud request
 4. serves the local mp3 file to enable the SONOS player to access it
-3. queues all request to avoid mixing up notifications
+3. queues all requests to avoid mixing up notifications
 5. plays the notification on a SONOS player
 
 **It is a complete package and I recommend to use this package!**
