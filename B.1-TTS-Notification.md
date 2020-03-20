@@ -36,6 +36,7 @@ My intention is to improve the sonos-plus package and provide a new node to hand
 5. Update the Control Sonos player note with your player data
 
 6. Update the set up change nodes with your date (ip address, directories) and start the flow
+Keep in mind that you need to safe the globals (setting.js) or have to set up after all flow restart.
 
 7. Define your own text and use as topic always `notification_<shortcut>.mp3` - otherwise you have to change the flows. 
 
