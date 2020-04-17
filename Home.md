@@ -7,7 +7,7 @@ Works well with [RedMatic!](https://github.com/rdmtc/RedMatic/blob/master/README
 
 The **functions** are grouped into 7 nodes.
 - _Config_ node: Select SONOS player, stores serial number or IP address
-- **Universal** node: Executes SONOS player commands in group mode by default and uses also SONOS player names. This node will step by step replace _Manage Radio_, _Manage_Queue_, _Get Status_ node and take over many functions from _Control Player_ node. In stage 1 (3.0.0) the basics are available. 
+- **Universal** node: Executes SONOS player commands in group mode by default and can use SONOS player names. This node will step by step replace _Manage Radio_, _Manage_Queue_, _Get Status_ node and take over many functions from _Control Player_ node. In stage 1 (3.0.0) the basics are available. 
 - _Control Player_ node: Execute basic SONOS player commands (e.g. play, stop, pause, join/leave group, play notification, ...) and in addition set the led light, activate the line in.
 - _Get Status_ node: Get information about the current state of SONOS player (e. g. playing, volume, groups, song info, media info, ...)
 - _My Sonos_ node: Use My Sonos to queue playlists, albums, tracks or stream radio stations from Spotify, Amazon, Google, Napster, Mucic Library.... 
