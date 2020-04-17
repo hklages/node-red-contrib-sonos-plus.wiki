@@ -1,8 +1,9 @@
 # Overview
 
-There are 5 node: 
+There are 6 nodes apart from the configuration node:  
+- Universal, providing group commands, can use SONOS player names. This node will replace the "Manage Queue", "Manage Radio", "Get Status" node and take over many commands form "Control Player". 
 - Control Player, providing the basic commands like play, stop, mute, ... 
-- Get Stats, providing information about the status in general
+- Get Status, providing information about the status in general
 - My Sonos, handling all "My Sonos" (see the tab in SONOS App) commands
 - Manage Queue, providing SONOS queue related commands
 - Manage Radio, providing commands to play streams, radio stations. 
@@ -10,9 +11,10 @@ There are 5 node:
 You can find details in the subpage of this Wiki page. 
 
 ## My Environment - setup
-To better understand the flows, here are some information about the environment:<br/>
+To better understand the flows, here is some information about the environment:<br/>
 
-Players: Sonos (configNode name sonos), Wohnzimmer (wz), Bad (bad), variable (no configuration)
+Players: Küche (configNode name coordinator), Wohnzimmer (living), Bad (bath), variable (no configuration)
+Usually Küche, Wohnzimmer, Bad are grouped with coordinator Küche.
 
 My Sonos Playlists: 
 - Spotify: Daily Mix 2,GloomySunday
