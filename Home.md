@@ -33,7 +33,7 @@ The **functions** are grouped into 7 nodes.
 - 2020-01 STARTED Merge/cooperate with other SONOS Node-RED packages for e.g. text to speech
 
 ## Implementation History
-- 2020-03 COMPLETED Text to Speech as a flow in combination with release 3.0.0
+- 2020-04 COMPLETED Text to Speech as a flow in combination with release 3.0.0
 - 2020-02 COMPLETED More service e. g. Napster, new node My Sonos
 - 2020-02 COMPLETED Special commands like CROSSFADE, NIGHT, ...  
 - 2019-12 COMPLETED Spotify functionality
