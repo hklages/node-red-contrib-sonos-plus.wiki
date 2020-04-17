@@ -1,7 +1,7 @@
 ![sonos](https://user-images.githubusercontent.com/17273119/68068183-0cc71f80-fd53-11e9-8c51-bfa1681c3646.png)
 
 ## Introduction
-**`node-red-contrib-sonos-plus`** is a set of [NodeRED](https://nodered.org/) nodes to control [SONOS](https://www.sonos.com) player in your local network. 
+**`node-red-contrib-sonos-plus`** is a set of [Node-RED](https://nodered.org/) nodes to control [SONOS](https://www.sonos.com) player in your local network. 
 
 Works well with [RedMatic!](https://github.com/rdmtc/RedMatic/blob/master/README.en.md)
 
