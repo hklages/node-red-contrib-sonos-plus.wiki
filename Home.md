@@ -5,11 +5,12 @@
 
 Works well with [RedMatic!](https://github.com/rdmtc/RedMatic/blob/master/README.en.md)
 
-The **functions** are grouped into 6 nodes.
+The **functions** are grouped into 7 nodes.
 - _Config_ node: Select SONOS player, stores serial number or IP address
+- _Universal_ node: Executes SONOS player commands in group mode by default and uses also SONOS player names. This node will step by step replace _Manage Radio_ and _Manage_Queue_ node. 
 - _Control Player_ node: Execute basic SONOS player commands (e.g. play, stop, pause, join/leave group, play notification, ...) and in addition set the led light, activate the line in.
 - _Get Status_ node: Get information about the current state of SONOS player (e. g. playing, volume, groups, song info, media info, ...)
-- _My Sonos_ node: Use My Sonos to queue playlists, albums, tracks or stream radio stations form Spotify, Amazon, Google, Napster, .... 
+- _My Sonos_ node: Use My Sonos to queue playlists, albums, tracks or stream radio stations from Spotify, Amazon, Google, Napster, Mucic Library.... 
 - _Manage Queue_ node: Performs SONOS queue related commands (e. g. activate SONOS queue and start playing, get SONOS queue information, insert into the SONOS queue, set play mode, ... )
 - _Manage Radio_ node: Performs radio related commands (e. g activate a TuneIn radio, ... )
 
@@ -18,7 +19,7 @@ The **functions** are grouped into 6 nodes.
 - the difference between the SONOS queue and stations (= radio, streams).  
 - the "My Sonos" favorites (stations, playlists, albums, songs)
 
-2. Use "My Sonos" for stations, playlists, ...
+2. Use "My Sonos" for stations, playlists, albums, songs ...
 
 3. Assign a static IP address (at your router) to your SONOS player and use that in configuration nodes. If you don't assign an IP address you will receive a warning every time, the IP address is being requested from SONOS player.
 
@@ -27,12 +28,12 @@ The **functions** are grouped into 6 nodes.
 5. For debugging set log level to "debug" in settings.js.
 
 ## Planned but not committed roadmap
-- 2020-xx Events (change track, ...)
-- 2020-xx Group/play notification improvements
-- 2020-03 Text to Speech
+- 2020-xx DELAYED Events (change track, ...)
+- 2020-04 STARTED Group/play notification improvements (3.0.0
 - 2020-01 STARTED Merge/cooperate with other SONOS nodeRED packages for e.g. text to speech
 
 ## Implementation History
+- 2020-03 COMPLETED Text to Speech as a flow in combination with release 3.0.0
 - 2020-02 COMPLETED More service e. g. Napster, new node My Sonos
 - 2020-02 COMPLETED Special commands like CROSSFADE, NIGHT, ...  
 - 2019-12 COMPLETED Spotify functionality
