@@ -29,8 +29,8 @@ The **functions** are grouped into 7 nodes.
 
 ## Planned but not committed roadmap
 - 2020-xx DELAYED Events (change track, ...)
-- 2020-04 STARTED Group/play notification improvements (3.0.0
-- 2020-01 STARTED Merge/cooperate with other SONOS nodeRED packages for e.g. text to speech
+- 2020-04 STARTED Group/play notification improvements (3.0.0)
+- 2020-01 STARTED Merge/cooperate with other SONOS node-RED packages for e.g. text to speech
 
 ## Implementation History
 - 2020-03 COMPLETED Text to Speech as a flow in combination with release 3.0.0
@@ -42,4 +42,4 @@ The **functions** are grouped into 7 nodes.
 - 2019-08 COMPLETED Update to the newest version of dependencies (node-sonos), use My_SONOS to select radio stations, use TuneIn Radio id to select radio stations, improve debugging, logging capabilities, fix join_group, leave_group and get group information
 
 ## Testing
-Testing is done on Raspberry Pi4 and then deployed to the Homematic CCU3 running [RedMatic](https://github.com/rdmtc/RedMatic/blob/master/README.en.md).
+Testing is done on Windows10 and then deployed to the Homematic CCU3 running [RedMatic](https://github.com/rdmtc/RedMatic/blob/master/README.en.md).
