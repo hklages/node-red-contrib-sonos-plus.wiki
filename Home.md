@@ -30,7 +30,7 @@ The **functions** are grouped into 7 nodes.
 ## Planned but not committed roadmap
 - 2020-xx DELAYED Events (change track, ...)
 - 2020-04 STARTED Group/play notification improvements (3.0.0)
-- 2020-01 STARTED Merge/cooperate with other SONOS node-RED packages for e.g. text to speech
+- 2020-01 STARTED Merge/cooperate with other SONOS Node-RED packages for e.g. text to speech
 
 ## Implementation History
 - 2020-03 COMPLETED Text to Speech as a flow in combination with release 3.0.0
