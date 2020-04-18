@@ -19,9 +19,9 @@ My intention is to improve the this package and provide a new node to handle gro
 1. Get your Amazon AWS credentials (polly read access is needed)
 
 2. Install the following nodeRED packages
-   - node-red-contrib-polly-tts 
-   - node-red-contrib-fs-ops
-   - node-red-contrib-sonos-plus
+   - node-red-contrib-polly-tts (text to speech with amazon polly)
+   - node-red-contrib-fs-ops (file system operation)
+   - node-red-contrib-sonos-plus (SONOS player control)
 
 3. Import the attached flow
 
