@@ -29,7 +29,7 @@ Hint: Don't mix up SONOS playlists with the SONOS queue.<br/>
 Hint: Don't mix up SONOS playlists with My Sonos.  
 
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) MY SONOS
-My Sonos is great for those playlists you love listening to all the time. Adding your favorites to My Sonos makes them much more accessible, requiring just a quick tap in the bottom left of the app. Once added, there is no need to search for them or open your chosen music streaming service to find them. It works for playlists, songs, radio stations, bands, and artists.
+My Sonos is great for those things you love listening to all the time. Adding your favorites to My Sonos makes them much more accessible, requiring just a quick tap in the bottom left of the app. Once added, there is no need to search for them or open your chosen music streaming service to find them. It works for playlists, songs, radio stations, bands, and artists.
 
 * Stations: Usually from TuneIn but also from Music Services
 * Playlists: SONOS playlist, created by yourself but also predefined from music services, libraries
