@@ -21,7 +21,7 @@ The SONOS queue can be filled by queuing (adding/inserting) tracks from a playli
 There are different types of playlists: 
 * **SONOS playlists** can easily be created, modified, stored, renamed, deleted, songs reordered or replaced with the SONOS APP (e. g. save current queue). SONOS playlists are stored within the SONOS system. Their file name is something like `file:///jffs/settings/savedqueues.rsq#28`
 
-* playlists from other music services. These can not be modified in the SONOS App. Some services provide their own tools to create and modify playlists. 
+* Playlists from other music services. These can not be modified in the SONOS App. Some services provide their own tools to create and modify playlists. 
 
 * Playlists from a music library.
 
@@ -32,7 +32,7 @@ Hint: Don't mix up SONOS playlists with My Sonos.
 **My Sonos** contains shortcuts to different sources and groups them
 * Stations: Usually from TuneIn but also from Music Services
 * Playlists: SONOS playlist, created by yourself but also predefined from music services, libraries
-* Albums: From music services or music libraries
+* Album: From music services or music libraries
 * Songs: From music services or music libraries
 * My Radio Stations from TuneIn - this category can not be accessed so far (no uri). It is recommended to add a TuneIn Radio Station to "Stations" (see the second item) instead.
 
