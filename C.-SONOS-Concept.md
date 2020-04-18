@@ -12,10 +12,10 @@ Sources for the first two types are:
 * other sources like music on the smartphone. 
 
 ### STREAMS (STATIONS, RADIOS)
-A stream is typically chosen from TuneIn or Spotify, Amazon, etc but you can also provide the http address.  When chosen it starts to play.<br/>**TuneIn radio id** is the radio identifier. It usually looks like "s24896" - leading "s" and digits.
+A stream is typically chosen from TuneIn or Amazon, etc but you can also provide the http address.  When chosen it starts to play.<br/>**TuneIn radio id** is the radio identifier. It usually looks like "s24896" - leading "s" and digits.
 
 ### THE SONOS QUEUE
-The SONOS queue can be filled by inserting songs from a playlist, album or even by inserting songs step by step. Only a non-empty SONOS queue can be activated (that starts playing). There are several operating modes, for instance, normal and shuffle. Shuffle will reorder the songs in the queue in random order. There are commands to flush the queue, reorder the sequence, delete ranges, play a song at a specific position, save as playlist, ...
+The SONOS queue can be filled by queuing (adding/inserting) tracks from a playlist, album or even by inserting tracks step by step. Only a non-empty SONOS queue can be activated (that starts playing). There are several operating modes, for instance, normal and shuffle. Shuffle will reorder the songs in the queue in random order. There are commands to flush the queue, reorder the sequence, delete ranges, play a track at a specific position, save as playlist, ...
 
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) Playlists 
 There are different types of playlists: 
