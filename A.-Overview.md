@@ -13,7 +13,7 @@ You can find details in the subpage of this Wiki page.
 ## Player and My Sonos
 To better understand the flows, here is some information about my current installation:<br/>
 
-Players: Küche (configNode name coordinator), Wohnzimmer (living), Bad (bath), variable (variable)
+Players: Küche (configNode name coordinator, Play:5), Wohnzimmer (living, Beam), Bad (bath, Play:3), variable (variable, Play:1)
 Usually, Küche, Wohnzimmer, Bad are grouped and coordinator is Küche.
 
 My Sonos Playlists: 
