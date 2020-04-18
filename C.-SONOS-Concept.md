@@ -1,15 +1,15 @@
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) SONOS PLAYER, MODES, MUSIC SERVICES
 **SONOS player** (Play One, Play:1, Play:3, Play:5, Playbase, Playbar, Beam, ...)  may either play  
-* continuously from a **stream** usually a station (also named radio, radio station)
-* tracks by track (also named songs) from the **SONOS queue** (an ordered list of songs). 
-* content via **line-in** at some players (Play:5, playbar, ...)
+* Continuously from a **stream** usually a station (also named radio, radio station)
+* Track by track (also named songs) from the **SONOS queue** (an ordered list of songs). 
+* Content via **line-in** at some players (Play:5, playbar, ...)
 
 Sources for the first two types are: 
 * **Music libraries**, a collection of songs, usually hosted on a NAS server or PC in the network. Music libraries have to be set up in the SONOS APP with "manage music libraries".   
 
 * **Music services** like TuneIn, Amazon, Spotify, Deezer, etc. Music services have to be added to the SONOS APP except for the build-in service TuneIn.
 
-* other sources like music on the smartphone. 
+* Other sources like music on the smartphone. 
 
 ### STREAMS (STATIONS, RADIOS)
 A stream is typically chosen from TuneIn or Amazon, etc but you can also provide the http address.  When chosen it starts to play.<br/>**TuneIn radio id** is the radio identifier. It usually looks like "s24896" - leading "s" and digits.
@@ -19,9 +19,11 @@ The SONOS queue can be filled by queuing (adding/inserting) tracks from a playli
 
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) Playlists 
 There are different types of playlists: 
-- **SONOS playlists** can easily be created, modified, stored, renamed, deleted, songs reordered or replaced with the SONOS APP (e. g. save current queue). SONOS playlists are stored within the SONOS system. Their file name is something like `file:///jffs/settings/savedqueues.rsq#28`
+* **SONOS playlists** can easily be created, modified, stored, renamed, deleted, songs reordered or replaced with the SONOS APP (e. g. save current queue). SONOS playlists are stored within the SONOS system. Their file name is something like `file:///jffs/settings/savedqueues.rsq#28`
 
-- playlists from other music services. These can not be modified in the SONOS App. Some services provide their own tools to create and modify playlists. 
+* playlists from other music services. These can not be modified in the SONOS App. Some services provide their own tools to create and modify playlists. 
+
+* Playlists from a music library.
 
 Hint: Don't mix up SONOS playlists with the SONOS queue.<br/>
 Hint: Don't mix up SONOS playlists with My Sonos.  
