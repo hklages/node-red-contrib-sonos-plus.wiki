@@ -17,7 +17,7 @@ Players: Küche (configNode name coordinator), Wohnzimmer (living), Bad (bath), 
 Usually, Küche, Wohnzimmer, Bad are grouped and coordinator is Küche.
 
 My Sonos Playlists: 
-- Spotify: Daily Mix 2,GloomySunday
+- Spotify: Daily Mix 2, GloomySunday
 - Amazon: Best of Prime Music, Neu in Prime Music
 - Napster: 20 Jahre Napster
 - Music Library: MLAdele, ML10CC
@@ -31,7 +31,7 @@ My Sonos Stations:
 My Sonos Album
 - Spotify: Daily Mix, Adele
 - Amazon: Thriller, HERZ KRAFT WERKE
-- MusicLibrary: Diamond Life
+- Music library: Diamond Life
 
 My Sonos Tracks
 - Spotify: Angi
