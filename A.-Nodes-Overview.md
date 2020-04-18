@@ -10,7 +10,7 @@ There are 6 nodes apart from the configuration node:
 
 You can find details in the subpage of this Wiki page. 
 
-## Installation
+## Player and My Sonos
 To better understand the flows, here is some information about my current installation:<br/>
 
 Players: Küche (configNode name coordinator), Wohnzimmer (living), Bad (bath), variable (variable)
@@ -38,4 +38,4 @@ My Sonos Tracks
 - Napster: Dust in the Wind
 - Amazon: Blowin' in the Wind
 
-
+The music library is hosted on a NAS system. 
