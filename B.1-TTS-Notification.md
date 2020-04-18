@@ -29,15 +29,15 @@ My intention is to improve the this package and provide a new node to handle gro
 
 5. Update the Control Sonos player note with your player data
 
-6. Update the set up change nodes with your date (ip address, directories) and start the flow
-Keep in mind that you need to safe the globals (setting.js) or have to set up after all flow restart.
+6. Update the setup change nodes (your ip address, directories) and start the flow
+Keep in mind that you need to save the globals (setting.js) or have to set up after any flow restart.
 
-7. Define your own text and use as topic always `notification_<shortcut>.mp3` - otherwise you have to change the flows. 
+7. Define your own text and use as topic always `notification_<shortcut>.mp3` - otherwise, you have to change the flows. 
 
 
 **CAUTION**
-In case you use nodeRED projects and publish them to the internet you should enable encryption in project settings.
-Otherwise your amazon key may be exposed to the internet. 
+In case you use Node-RED projects and publish them to the internet you should enable encryption in project settings.
+Otherwise, your amazon key may be exposed to the internet. 
 
 ## The Flow
 
