@@ -39,5 +39,12 @@ Hint: Don't mix up SONOS playlists with My Sonos.
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) NOTIFICATION
 Notifications are useful in case you need to shortly interrupt the current song and play an alarm or message and afterward continue playing the original song. This capability is not built into the SONOS systems. The workaround is to capture as good as possible the current state of the SONOS player, play the notification and restore the original state. 
 
-## ![#3388FF](https://placehold.it/18/3388FF?text=+) GROUPING (ZONE) SONOS PLAYER
-SONOS players may be **grouped** together (forming a **Zone**) to play the same song/stream in synch. In each group, there is exactly one **leading player**. Several commands (play, stop, activate queue, radio, .. )  will impact all group members when having been send to the leading player. Other commands are only SONOS player specific e. g. mute, volume, ...
+## ![#3388FF](https://placehold.it/18/3388FF?text=+) GROUP 
+**Zone = room = player** with optional stereo pair or bounded (sub, surrounds) - the bounded players are invisible!. So per room there is only one player!
+
+**Bonded component:** Sonos components can be bonded to act as if they are a single player. A bonded set of components, such as a SUB and a PLAYBAR, act as a single player with one volume level and display one player name on the controller menu. Bonded components also play music in synchrony, but separate out certain frequencies or channels.
+
+**Stereo pair:** You can combine two of the same Sonos speaker together in the same room, in order to create left and right speakers of a stereo pair. Whether that's two Sonos One, Sonos One SL, Play:1, Sonos Move, Play:3 or Play:5. You can also create a stereo pair out of a Sonos One and Sonos One SL.
+
+**Group**: a set of zones, has aways exactly one group coordinator, multi room aspect, play synchronous, all players may have different volume, mute state but all have the same playing state and content playing!
+
