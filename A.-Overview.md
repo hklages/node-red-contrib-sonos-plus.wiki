@@ -1,7 +1,7 @@
 # Overview
 
 There are 6 nodes apart from the configuration node:  
-- Universal, providing group commands, can use SONOS player names. This node will replace the "Manage Queue", "Manage Radio", "Get Status" node and take over many commands form "Control Player". 
+- **Universal**, providing group commands, can use SONOS player names. This node will replace the "Manage Queue", "Manage Radio", "Get Status" node and take over many commands form "Control Player". 
 - Control Player, providing the basic commands like play, stop, mute, ... 
 - Get Status, providing information about the status in general
 - My Sonos, handling all "My Sonos" (see the tab in SONOS App) commands
