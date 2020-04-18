@@ -12,7 +12,7 @@ To play TTS notification on SONOS player there exist already an excellent soluti
 
 For those who want to create their own solution, I wired together the following flows. These flows provide similar functionality of SonosPollytts but use node-red-contribut-sonos-plus for playing the notifications. 
 
-My intention is to improve the this package and provide a new node to handle groups much better and that will also have a play notification command. It will then replace the current node "Control player" in the diagram. That new node could also act as an interface for other packages like SonosPollytts. Timeframe: March April.
+I just added a Universal node to make play notification in a group much easier.  This new node could also act as an interface for other packages like SonosPollytts (play.export).
 
 # Create your own solution
 
