@@ -16,6 +16,8 @@ To better understand the flows, here is some information about my current instal
 Players: Küche (configNode name coordinator, Play:5), Wohnzimmer (living, Beam), Bad (bath, Play:3), variable (variable, Play:1)
 Usually, Küche, Wohnzimmer, Bad are grouped and coordinator is Küche.
 
+The music library is hosted on a NAS system. 
+
 My Sonos Playlists: 
 - Spotify: Daily Mix 2, GloomySunday
 - Amazon: Best of Prime Music, Neu in Prime Music
@@ -37,5 +39,3 @@ My Sonos Tracks
 - Spotify: Angi
 - Napster: Dust in the Wind
 - Amazon: Blowin' in the Wind
-
-The music library is hosted on a NAS system. 
