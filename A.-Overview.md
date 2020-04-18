@@ -8,7 +8,10 @@ There are 6 nodes apart from the configuration node:
 - Manage Queue, providing SONOS queue related commands
 - Manage Radio, providing commands to play streams, radio stations. 
 
-You can find details in the subpage of this Wiki page. 
+My suggestion is to "store" your music (playlists, album, tracks, ...)  in My Sonos and control the player with Universal Node in combination with My Sonos node. That works for many Musik services. s
+Currently, not all functionality is available but it will be in 2020-05/2020-06.
+
+You can find details in the subpages of this Wiki page. 
 
 ## Player and My Sonos
 To better understand the flows, here is some information about my current installation:<br/>
