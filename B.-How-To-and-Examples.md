@@ -10,13 +10,13 @@ The queue is being flushed, a new playlist is added. The SONOS queue is not bein
 ### Example 4
 Activate Line in on specific players. 
 
-Example 5
-Flushes the queue, selects a Music Library playlist by search string, queues these songs and activates the SONOS queue.
+### Example 5
+Flushes the queue, selects a Music Library playlist by a search string, queues these songs and activates the SONOS queue.
 
-Example 6
-Set quietly a station to be played in the morning via players' button. 
+### Example 6
+Set quietly a station to be played in the morning via players' buttons. 
 
-Example 7
+### Example 7
 Starts playing a radio station on the coordinator and adds another player to that group.
 
 
