@@ -1,10 +1,10 @@
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) SONOS PLAYER, MODES, MUSIC SERVICES
 **SONOS player** (Play One, Play:1, Play:3, Play:5, Playbase, Playbar, Beam, ...)  may either play  
-* content via **line-in** at some players (Play:5, playbar, ...)
 * continuously from a **stream** usually a station (also named radio, radio station)
 * song by song (also named tracks) from the **SONOS queue** (an ordered list of songs). 
+* content via **line-in** at some players (Play:5, playbar, ...)
 
-Sources for the last two types are: 
+Sources for the first two types are: 
 * **Music libraries**, a collection of songs, usually hosted on a NAS server or PC in the network. Music libraries have to be set up in the SONOS APP with "manage music libraries".   
 
 * **Music services** like TuneIn, Amazon, Spotify, Deezer, etc. Music services have to be added to the SONOS APP except for the build-in service TuneIn.
