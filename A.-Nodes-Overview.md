@@ -10,11 +10,11 @@ There are 6 nodes apart from the configuration node:
 
 You can find details in the subpage of this Wiki page. 
 
-## My Environment - setup
-To better understand the flows, here is some information about the environment:<br/>
+## Installation
+To better understand the flows, here is some information about my current installation:<br/>
 
-Players: Küche (configNode name coordinator), Wohnzimmer (living), Bad (bath), variable (no configuration)
-Usually Küche, Wohnzimmer, Bad are grouped with coordinator Küche.
+Players: Küche (configNode name coordinator), Wohnzimmer (living), Bad (bath), variable (variable)
+Usually, Küche, Wohnzimmer, Bad are grouped and coordinator is Küche.
 
 My Sonos Playlists: 
 - Spotify: Daily Mix 2,GloomySunday
@@ -28,11 +28,10 @@ My Sonos Stations:
 - Amazon: Best of Lovesongs, Pop-Hits, Entspannter Pop, Gute-Laune-Pop
 - Radioplayer: 1A Fitness Hits
 
-My Sonos Albums
+My Sonos Album
 - Spotify: Daily Mix, Adele
 - Amazon: Thriller, HERZ KRAFT WERKE
-- Napster: Best of Sade
-- MusicLibrary: Diamond Lifef
+- MusicLibrary: Diamond Life
 
 My Sonos Tracks
 - Spotify: Angi
