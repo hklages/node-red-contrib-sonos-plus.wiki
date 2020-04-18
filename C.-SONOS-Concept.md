@@ -47,5 +47,3 @@ One and only one player - the so-called coordinator - is responsible for the con
 
 **Stereo pair:** You can combine two of the same Sonos speaker together in the same room, in order to create left and right speakers of a stereo pair. Whether that's two Sonos One, Sonos One SL, Play:1, Sonos Move, Play:3 or Play:5. You can also create a stereo pair out of a Sonos One and Sonos One SL.
 
-**Group**: a set of zones, has aways exactly one group coordinator, multi room aspect, play synchronous, all players may have different volume, mute state but all have the same playing state and content playing!
-
