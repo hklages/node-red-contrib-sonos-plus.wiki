@@ -2,17 +2,22 @@
 Play a radio station output the title, artist. The station is selected from My Sonos via a search string in msg.topic.
 
 ### Example 2
-Play a playlist. The playlist is selected from My Sonos via a search string in msg.topic. In this case, the queue is not flushed and the playlist is added. 
+Play a playlist. The playlist is selected from My Sonos via a search string in msg.topic. In this case, the SONOS queue is not flushed and the playlist is added. 
 
 ### Example 3
-The queue is being flushed, a new playlist is added. The queue is not beeing activated. 
+The queue is being flushed, a new playlist is added. The SONOS queue is not being activated. 
 
 ### Example 4
 Activate Line in on specific players. 
 
 Example 5
-Flushes the queue, selects a Music Library playlist by search string, 
+Flushes the queue, selects a Music Library playlist by search string, queues these songs and activates the SONOS queue.
 
+Example 6
+Set quietly a station to be played in the morning via players' button. 
+
+Example 7
+Starts playing a radio station on the coordinator and adds another player to that group.
 
 
 ![ExampleComples](https://user-images.githubusercontent.com/17273119/79640838-25f24a00-8194-11ea-8ed6-62bdfcb61a30.png)
