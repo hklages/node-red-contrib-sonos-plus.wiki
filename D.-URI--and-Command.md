@@ -10,7 +10,7 @@ Players may be identified by name (aka room, zone), ip address (may change), mac
 
 The so-called baseUrl is built from ip-address and port: http://192.168.178.37:1400
 
-# SONOS CurrentURI: SONOS Queue, lines, streams, and joined
+# CurrentURI: SONOS Queue, lines, streams, and joined
 | Type         | CurrentUri                      |
 | :----------  | :------------------------------ |
 | SONOS queue  | x-rincon-queue:${uuid}#0        |
