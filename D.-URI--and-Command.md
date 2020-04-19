@@ -1,14 +1,15 @@
 ## Players
 Players may be identified by: 
-- Serial Number 00-0E-58-FE-3A-EA:5 | 94-9F-3E-C1-3B-99:8| 5C-AA-FD-00-22-36:1
+- Serial Number 
 - ip address (may change) 192.168.178.35 | 192.168.178.36 | 192.168.178.37 
 - name  Bad | Wohnzimmer | Küche 
 - mac address 00:0E:58:FE:3A:EA | 94:9F:3E:C1:3B:99 | 5C:AA:FD:00:22:36
 
-| Column 1       | Column 2     | Column 3     | Column 3     |
-| :------------- | :----------: | :-----------: | -----------: |
-|  Cell Contents | More Stuff   | And Again    | And Again    |
-| You Can Also   | Put Pipes In | Like this    | Like this    |
+| Name           | Bad                 | Wohnzimmer          | Küche               |
+| :------------- | :-----------------: | :-----------------: | ------------------: |
+| ip address     | 192.168.178.35      | 192.168.178.36      | 192.168.178.37      |
+| serial number  | 00-0E-58-FE-3A-EA:5 | 94-9F-3E-C1-3B-99:8 | 5C-AA-FD-00-22-36:1 |
+| mac address    | 00:0E:58:FE:3A:EA   | 94:9F:3E:C1:3B:99   | 5C:AA:FD:00:22:36   |
 
 In that order, the SONOS player types are Play:3 | Beam | Play:5. Usually, "Küche" is the coordinator of a group with joiner "Bad" and "Wohnzimmer". 
 
