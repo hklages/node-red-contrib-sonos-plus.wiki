@@ -20,7 +20,7 @@ The so-called baseUrl is built from ip-address and port: http://192.168.178.37:1
 | stream       | x-sonosapi-stream: *            |
 | stream       | x-rincon-mp3radio: *            |
 | stream (app) | x-sonos-vli: *                  |
-| joiner       | x-rincon:${uuid of coordinator} |
+| joined       | x-rincon:${uuid of coordinator} |
 
 
 ## 1. LINES: Activate Line In / TV and play
