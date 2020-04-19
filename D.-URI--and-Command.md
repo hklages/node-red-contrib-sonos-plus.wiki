@@ -4,7 +4,7 @@ Players may be identified by name (aka room, zone), ip address (may change), mac
 |                | Bad (Play:3)             | Wohnzimmer  (Beam)       | Küche (Play:5)            |
 | :------------- | :----------------------  | :----------------------  | :----------------------- |
 | ip address     | 192.168.178.35           | 192.168.178.36           | 192.168.178.37           |
-| serial number  | 00-0E-58-FE-3A-EA:5      | 94-9F-3E-C1-3B-99:8 | 5C-AA-FD-00-22-36:1      |
+| serial number  | 00-0E-58-FE-3A-EA:5      | 94-9F-3E-C1-3B-99:8      | 5C-AA-FD-00-22-36:1      |
 | mac address    | 00:0E:58:FE:3A:EA        | 94:9F:3E:C1:3B:99        | 5C:AA:FD:00:22:36        |
 | uuid           | RINCON_000E58FE3AEA01400 | RINCON_949F3EC13B9901400 | RINCON_5CAAFD00223601400 |
 
