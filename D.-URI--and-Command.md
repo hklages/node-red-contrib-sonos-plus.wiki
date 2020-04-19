@@ -5,10 +5,10 @@ Players may be identified by:
 - name  Bad | Wohnzimmer | Küche 
 - mac address 00:0E:58:FE:3A:EA | 94:9F:3E:C1:3B:99 | 5C:AA:FD:00:22:36
 
-| Column 1       | Column 2     | Column 3     |
-| :------------- | :----------: | -----------: |
-|  Cell Contents | More Stuff   | And Again    |
-| You Can Also   | Put Pipes In | Like this \| |
+| Column 1       | Column 2     | Column 3     | Column 3     |
+| :------------- | :----------: | 👍 -----------: | -----------: |
+|  Cell Contents | More Stuff   | And Again    | And Again    |
+| You Can Also   | Put Pipes In | Like this    | Like this    |
 
 In that order, the SONOS player types are Play:3 | Beam | Play:5. Usually, "Küche" is the coordinator of a group with joiner "Bad" and "Wohnzimmer". 
 
