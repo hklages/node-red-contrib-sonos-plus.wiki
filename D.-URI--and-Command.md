@@ -1,4 +1,4 @@
-## Player
+# Player
 Players may be identified by name (aka room, zone), ip address (may change), mac address, serial number (build from mac address), uuid (build from (mac address and port with leading 0) or name.  
 
 |                | Bad (Play:3)             | Wohnzimmer  (Beam)       | Küche (Play:5)            |
@@ -10,7 +10,7 @@ Players may be identified by name (aka room, zone), ip address (may change), mac
 
 The so-called baseUrl is built from ip-address and port: http://192.168.178.37:1400
 
-## SONOS Queue, lines, and streams
+# SONOS Queue, lines, and streams
 | Type         | CurrentUri                      |
 | :----------  | :------------------------------ |
 | SONOS queue  | x-rincon-queue:${uuid}#0        |
@@ -21,6 +21,7 @@ The so-called baseUrl is built from ip-address and port: http://192.168.178.37:1
 | stream       | x-rincon-mp3radio: *            |
 | stream (app) | x-sonos-vli: *                  |
 | joiner       | x-rincon:${uuid of coordinator} |
+
 
 ## 1. LINES: Activate Line In / TV and play
 n-r-c-s-p: Control Player `activate_avtransport`<br/>
