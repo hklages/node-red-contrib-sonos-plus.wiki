@@ -11,6 +11,15 @@ Players may be identified by name (aka room, zone), ip address (may change), mac
 The so-called baseUrl is built from ip-address and port: http://192.168.178.37:1400
 
 ## SONOS Queue, lines, and streams
+| Type         | CurrentUri                                       |
+| :----------  | :----------------------------------------------- |
+| SONOS queue  | x-rincon-queue:RINCON_5CAAFD00223601400#0        |
+| TV           | x-sonos-htastream:RINCON_949F3EC13B9901400:spdif |
+| Line in      | x-rincon-stream:RINCON_5CAAFD00223601400         |
+| stream       | x-sonosapi-radio: *                              |
+| stream       | x-sonosapi-stream: *                             |
+| stream       | x-rincon-mp3radio: *                             |
+| stream (app) | x-sonos-vli: *                                   |
 
 ## 1. LINES: Activate Line In / TV and play
 n-r-c-s-p: Control Player `activate_avtransport`<br/>
