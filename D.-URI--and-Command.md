@@ -1,5 +1,5 @@
 ## Players
-Players may be identified by ip address (may change), mac address, serial nummber (build from mac address),  uuid (build from (mac address and port with leading 0) or name.  
+Players may be identified by ip address (may change), mac address, serial number (build from mac address),  uuid (build from (mac address and port with leading 0) or name.  
 
 | Name           | Bad (Play:3)             | Wohnzimmer  (Beam)       | Küche (Play:5            |
 | :------------- | :----------------------  | :----------------------  | :----------------------- |
