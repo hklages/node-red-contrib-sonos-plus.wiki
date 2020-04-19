@@ -10,6 +10,8 @@ Players may be identified by name (aka room, zone), ip address (may change), mac
 
 The so-called baseUrl is built from ip-address and port: http://192.168.178.37:1400
 
+## SONOS Queue, lines, and streams
+
 ## 1. LINES: Activate Line In / TV and play
 n-r-c-s-p: Control Player `activate_avtransport`<br/>
 node-sonos: `setAVTransportURI`
