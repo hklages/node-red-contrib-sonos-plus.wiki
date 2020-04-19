@@ -13,7 +13,7 @@ The so-called baseUrl is built from ip-address and port: http://192.168.178.37:1
 ## SONOS Queue, lines, and streams
 | Type         | CurrentUri                     |
 | :----------  | :------------------------------|
-| SONOS queue  | x-rincon-queue:<uuid>#0        |
+| SONOS queue  | x-rincon-queue:${uuid}#0        |
 | TV           | x-sonos-htastream:<uuid>:spdif |
 | Line in      | x-rincon-stream:<uuid>         |
 | stream       | x-sonosapi-radio: *            |
