@@ -6,7 +6,7 @@ Players may be identified by:
 - mac address 00:0E:58:FE:3A:EA | 94:9F:3E:C1:3B:99 | 5C:AA:FD:00:22:36
 
 | Column 1       | Column 2     | Column 3     | Column 3     |
-| :------------- | :----------: | 👍 -----------: | -----------: |
+| :------------- | :----------: | :-----------: | -----------: |
 |  Cell Contents | More Stuff   | And Again    | And Again    |
 | You Can Also   | Put Pipes In | Like this    | Like this    |
 
