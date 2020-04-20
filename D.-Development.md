@@ -28,18 +28,16 @@ TV and line are only available on specific player.
 n-r-c-s-p: Control Player `activate_avtransport`<br/>
 node-sonos: `setAVTransportURI`
 
-- Line In Play5: `x-rincon-stream:RINCON_5CAAFD00223601400` <br/>
-- TV in Beam (also working for Playbar): `x-sonos-htastream:RINCON_949F3EC13B9901400:spdif`
-
-> Hint: the digit sequence is built from mac address and port 01400 
+- Line In Play5: `x-rincon-stream:${uuid}` <br/>
+- TV in Beam (also working for Playbar): `x-sonos-htastream:${uuid}:spdif`
 
 ## 2. STREAMS: Play a Radio Station
-Using "My Sonos" and Manage Radio `play_mysonos` is the recommended way to play a radio station. You dont have to care about commands and uri.<br/><br/>
-n-r-c-s-p: My Sonos implemented for: TuneIn, AmazonPrime, http - open: Apple, Deezer, ...<br/>
+Using "My Sonos" / "Universal"
+n-r-c-s-p: My Sonos/Univeral implemented for: TuneIn, AmazonPrime, http - open: Apple, Deezer, ...<br/>
 `play_mysonos` uses node-sonos `setAVTransportURI`.<br/>
 
 ### TuneIn id
-n-r-c-s-p: Manage Radio `play_tunein`<br/>
+n-r-c-s-p: Universal `play.tunein`<br/>
 node-sonos: `playTuneinRadio` - generating metadata and using `setAVTransportURI`
 
 TuneIn Radio id is a string with leading digits e. g. s24896.<br/>
