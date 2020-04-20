@@ -4,7 +4,7 @@ Official [user guide](https://www.sonos.com/support/en/sonos-user-guide/index.ht
 **SONOS player** (Play One, Play:1, Play:3, Play:5, Playbase, Playbar, Beam, ...)  may either play  
 * Continuously from a **stream** usually a station (also named radio, radio station)
 * Track by track (also named songs) from the **SONOS queue** (an ordered list of songs). 
-* Content via **line-in** at some players (Play:5, playbar, ...)
+* Content via **line-in / TV line in** at some players (Play:5, playbar, ...)
 
 Sources for the first two types are: 
 * **Music libraries**, a collection of songs, usually hosted on a NAS server or PC in the network. Music libraries have to be set up in the SONOS APP with "manage music libraries".   
