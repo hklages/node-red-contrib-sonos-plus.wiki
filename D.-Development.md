@@ -11,6 +11,7 @@ Player may be identified by name (aka room, zone), ip address (may change), mac 
 The so-called baseUrl is built from ip-address and port: http://192.168.178.37:1400
 
 # CurrentURI: Queue, streams, lines, and joined
+CurrntURI is usually set via SetAVTransportURI. 
 | Type         | CurrentUri                      |
 | :----------  | :------------------------------ |
 | SONOS queue  | x-rincon-queue:${uuid}#0        |
