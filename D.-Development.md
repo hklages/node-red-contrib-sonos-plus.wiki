@@ -22,6 +22,7 @@ The so-called baseUrl is built from ip-address and port: http://192.168.178.37:1
 | stream (app) | x-sonos-vli: *                  |
 | joined       | x-rincon:${uuid of coordinator} |
 
+TV and line are only available on specific player.
 
 ## 1. LINES: Activate Line In / TV and play
 n-r-c-s-p: Control Player `activate_avtransport`<br/>
