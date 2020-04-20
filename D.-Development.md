@@ -33,9 +33,8 @@ node-sonos: `setAVTransportURI`
 - TV in Beam (also working for Playbar): `x-sonos-htastream:${uuid}:spdif`
 
 ## 2. STREAMS: Play a Radio Station
-Using "My Sonos" / "Universal"
-n-r-c-s-p: My Sonos/Univeral implemented for: TuneIn, AmazonPrime, http - open: Apple, Deezer, ...<br/>
-`play_mysonos` uses node-sonos `setAVTransportURI`.<br/>
+n-r-c-s-p: Using "My Sonos" / "Universal". Works for TuneIn, AmazonPrime, Apple, Deezer, Napster, ... <br/>
+`play.export` uses node-sonos `setAVTransportURI`.<br/>
 
 ### TuneIn id
 n-r-c-s-p: Universal `play.tunein`<br/>
@@ -45,7 +44,6 @@ TuneIn Radio id is a string with leading digits e. g. s24896.<br/>
 How to get id: Either play station and use Get Status `get_mediainfo`, property CurrentURI or 
 add station to My Sonos and use Manage Radio `get_mysonos`, property radioId.
  
-
 ### Simple http
 n-r-c-s-p: Manage Radio `play_httpradio`<br/>
 node-sonos: `setAVTransportURI`
@@ -64,7 +62,6 @@ node-sonos: `setAVTransportURI`
 * `http://br-b5plus-live.cast.addradio.de/br/b5plus/live/mp3/128/stream.mp3`
 * `http://br-bayernplus-live.cast.addradio.de/br/bayernplus/live/mp3/128/stream.mp3`
 * `http://br-puls-live.cast.addradio.de/br/puls/live/mp3/128/stream.mp3`
-
 
 ### Full uri
 n-r-c-s-p: Control Player `activate_avtransport`<br/>
