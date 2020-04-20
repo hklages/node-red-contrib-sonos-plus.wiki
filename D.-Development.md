@@ -83,12 +83,11 @@ Caution: Part of the amazon string is masked with ***.
 ## 3. SONOS QUEUE: Insert a playlist, album, song and activate/play
 
 ### Insert Playlist
-Using "My Sonos" and Manage Queue `insert_*_playlist` are the recommended ways to insert songs into the SONOS queue. 
+Using "My Sonos" - export.item and "Univeral" nodes play.export are the recommended ways to insert songs into the SONOS queue. 
+
 Music Library and Sonos playlist can be inserted without adding them to My Sonos.<br/>
 
-n-r-c-s-p: My Sonos implemented for AmazonPrime, Spotifiy - open Apple, Deezer, ... <br/><br/>
-
-#### Spotify
+#### Spotify - (depreciated - use My Sonos)
 n-r-c-s-p: Manage Queue `insert_spotify`, `insert_spotify_uri`<br/>
 node-sonos: `queue`
 
@@ -96,7 +95,7 @@ node-sonos: `queue`
 `x-rincon-cpcontainer:1006206cspotify%3aplaylist%3a37i9dQZEVXbMDoHDwVN2tF?sid=9&flags=8300&sn=16` <br/>
 and converts it to: `spotify:user:spotify:playlist:37i9dQZEVXbMDoHDwVN2tF`
 
-#### Amazon Prime
+#### Amazon Prime (depreciated - use My Sonos)
 n-r-c-s-p: Manage Queue `insert_amazonprime_playlist`, `insert_prime_playlisturi`<br/>
 node-sonos: `queue` with modified metadata
 
@@ -104,7 +103,7 @@ node-sonos: `queue` with modified metadata
 `x-rincon-cpcontainer:1006206ccatalog%2fplaylists%2fB07W1Z3YMN%2f%23prime_playlist?sid=201&flags=8300&sn=14`<br/>
 and generates new metadata.
 
-#### Music Library
+#### Music Library (recommended to use My Sonos)
 n-r-c-s-p: Manage Queue `insert_musiclibrary_playlist`<br/>
 node-sonos: `queue`
 
@@ -124,7 +123,7 @@ node-sonos: `queue`
 
 - song `https://archive.org/download/testmp3testfile/mpthreetest.mp3`
 
-#### Spotify
+#### Spotify (depreciated - use My Sonos)
 n-r-c-s-p: Manage Queue `insert_spotify_uri`<br/>
 node-sonos: `queue`
 
@@ -132,7 +131,7 @@ node-sonos: `queue`
 - album `spotify:album:1TSZDcvlPtAnekTaItI3qO`
 - special `spotify:artistTopTracks:1dfeR4HaWDbWqFHLkxsg1d`
 
-#### Amazon Prime
+#### Amazon Prime (depreciated - use My Sonos)
 n-r-c-s-p: Manage Queue `insert_uri`<br/>
 node-sonos: `queue`
 
