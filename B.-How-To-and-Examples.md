@@ -19,7 +19,7 @@ Set quietly a station to be played in the morning via players' buttons.
 ### Example 7
 Starts playing a radio station on the coordinator and adds another player to that group.
 
-### Example 7
+### Example 8
 Saves the current queue, creates a snapshot and stops playing. You can now play podcast, notification. 
 The second flow restores the previous state (content, queue, playing, ...).
 
