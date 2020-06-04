@@ -40,14 +40,14 @@ Usually, Küche, Wohnzimmer, Bad are grouped with coordinator is Küche. Variabl
 
 The **music library** is hosted on a NAS system. 
 
-**My Sonos** Playlists: 
+**My Sonos Playlists:**
 - Spotify: Daily Mix 2, GloomySunday
 - Amazon: Best of Prime Music, Neu in Prime Music
 - Napster: 20 Jahre Napster
 - Music Library: MLAdele, ML10CC
 - Sonos: SonosDido, SonosMix<br/>
 
-**My Sonos** Stations: 
+**My Sonos Stations:**
 - TuneIn: Radio Arabella, B5, Bayern 3, hr 3, NDR 2, NonStopOldies, SWR3
 - Amazon: Best of Lovesongs, Pop-Hits, Entspannter Pop, Gute-Laune-Pop
 - Radioplayer: 1A Fitness Hits
@@ -62,6 +62,5 @@ The **music library** is hosted on a NAS system.
 - Napster: Dust in the Wind
 - Amazon: Blowin' in the Wind
 
-Sonos Playlists
-- backup
+
 
