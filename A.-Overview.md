@@ -30,6 +30,7 @@ To better understand the flows, here is some information about my current instal
 
 Players: 
 | SONOS player name | config node name | type |
+| :---------------- | :--------------: | ---: |
 | Küche | coordinator | Play:5 |
 | Wohnzimmer | living | Beam |
 | Bad | bath | Play:3 |
