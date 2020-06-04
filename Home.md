@@ -29,8 +29,19 @@ All group commands (prefix group.) act on the coordinator of the according group
 > - `msg.topic` holds the command
 > - `msg.payload` holds the "state/message" like on/off, uri, ...
 
-## My Sonos
-I recommend to use the SONOS app and "store" your music (playlists, album, tracks, ...) in **My Sonos**. That enables you to easily use acitvate and use them. It works for many Musik services (Spotify, Napster, TuneIn, Apple, ...)
+# Recommendations
+1. Have a look at the [Nodes and Commands](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.-Overview) and  [How To](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/B.-How-To-and-Examples). Read the [SONOS Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/C.-SONOS-Concept) to understand: 
+- the difference between the SONOS queue and stations (= radio, streams).  
+- the "My Sonos" favorites (stations, playlists, albums, songs)
+
+2. Use the SONOS app and "store" your music (playlists, album, tracks, ...) in **My Sonos**. That enables you to easily use acitvate and use them. It works for many Musik services (Spotify, Napster, TuneIn, Apple, ...)
+
+3. Assign a static IP address (at your router) to your SONOS player and use that in configuration nodes. 
+
+4. Use the standard "catch node" to catch all errors and warning and get informed e. g. via email
+
+5. For debugging set log level to "debug" in settings.js.
+
 
 ## Understanding the examples
 To better understand the flows, here is some information about my current installation:<br/>
@@ -69,18 +80,6 @@ The **music library** is hosted on a NAS system.
 - Napster: Dust in the Wind
 - Amazon: Blowin' in the Wind
 
-# Recommendations
-1. Have a look at the [Nodes and Commands](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.-Overview) and  [How To](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/B.-How-To-and-Examples). Read the [SONOS Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/C.-SONOS-Concept) to understand: 
-- the difference between the SONOS queue and stations (= radio, streams).  
-- the "My Sonos" favorites (stations, playlists, albums, songs)
-
-2. Use "My Sonos" for stations, playlists, albums, songs ...
-
-3. Assign a static IP address (at your router) to your SONOS player and use that in configuration nodes. If you don't assign an IP address you will receive a warning every time, the IP address is being requested from SONOS player.
-
-4. Use the standard "catch node" to catch all errors and warning and get informed e. g. via email
-
-5. For debugging set log level to "debug" in settings.js.
 
 # Planning 
 - 2020-xx DELAYED Events (change track, ...)
