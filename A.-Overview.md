@@ -10,7 +10,7 @@ The old nodes "Control Player", "Get Status", "Manage Queue", "Manage Radio" are
 ## Config Node
 You can search in your local network for available SONOS players.
  
-Entering a valid, static ip address avoids player discovery during flow restart. That means less resources and higher stability.
+Entering a valid, **static** ip address avoids player discovery during flow restart. That means less resources and higher stability.
 
 ## Universal and My Sonos Node
 
