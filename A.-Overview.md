@@ -8,8 +8,9 @@ Now there are only three nodes:
 The old nodes "Control Player", "Get Status", "Manage Queue", "Manage Radio" are depreciated and will be removed soon.
 
 ## Config Node
-The config nodes provides the ip address and serial number. 
-Entering a valid, static ip address avoids player discovery: Less resources and higher stability.
+You can search in your local network for available SONOS players.
+ 
+Entering a valid, static ip address avoids player discovery during flow restart. That means less resources and higher stability.
 
 ## Universal and My Sonos Node
 
