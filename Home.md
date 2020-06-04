@@ -7,7 +7,7 @@ Works well with [RedMatic!](https://github.com/rdmtc/RedMatic/blob/master/README
 
 The picture is a prototype based on `node-red-dashboard` and `node-red-contrib-sonos-plus`.
 
-# 1. Nodes, commands, properties and My Sonos
+# 1. Nodes, Commands, Properties
 
 Now there are only three nodes:  
 - **Config** node, providing the serial number and static ip address of a SONOS player
@@ -36,9 +36,9 @@ All group commands (prefix group.) act on the coordinator of the according group
 - the difference between the SONOS queue and stations (= radio, streams).  
 - the "My Sonos" favorites (stations, playlists, albums, songs)
 
-2. Use the SONOS app and "store" your music (playlists, album, tracks, ...) in **My Sonos**. That enables you to easily use acitvate and use them. It works for many Musik services (Spotify, Napster, TuneIn, Apple, ...)
+2. Assign a static IP address (at your router) to your SONOS player and use that in configuration nodes. 
 
-3. Assign a static IP address (at your router) to your SONOS player and use that in configuration nodes. 
+3. Use the SONOS app and "store" your music (playlists, album, tracks, ...) in **My Sonos**. That enables you to easily use acitvate and use them. It works for many Musik services (Spotify, Napster, TuneIn, Apple, ...)
 
 4. Use the standard "catch node" to catch all errors and warning and get informed e. g. via email
 
