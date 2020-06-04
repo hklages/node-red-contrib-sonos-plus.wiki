@@ -85,10 +85,12 @@ The **music library** is hosted on a NAS system.
 
 # 4. Planning 
 - 2020-xx DELAYED Events (change track, ...)
-- 2020-04 STARTED Group/play notification improvements (3.0.0)
-- 2020-01 STARTED Merge/cooperate with other SONOS Node-RED packages for e.g. text to speech
+- 2020-01 DELAYED Merge/cooperate with other SONOS Node-RED packages for e.g. text to speech
 
 ## History
+- 2020-06 COMPLETED selection of commands - consolidation of nodes
+- 2020-06 COMPLETED group mode for all relevant commands (prefix group.)
+- 2020-05 COMPLETED play notification in combination with polly
 - 2020-04 COMPLETED Text to Speech as a flow in combination with release 3.0.0
 - 2020-02 COMPLETED More service e. g. Napster, new node My Sonos
 - 2020-02 COMPLETED Special commands like CROSSFADE, NIGHT, ...  
@@ -97,5 +99,5 @@ The **music library** is hosted on a NAS system.
 - 2019-09 COMPLETED Insert SONOS, Music Library, and Amazon Prime standard playlist into SONOS queue, activate line-in, play notification. 
 - 2019-08 COMPLETED Update to the newest version of dependencies (node-sonos), use My_SONOS to select radio stations, use TuneIn Radio id to select radio stations, improve debugging, logging capabilities, fix join_group, leave_group and get group information
 
-# Testing
+# 5. Testing
 Testing is done on Windows10 and then deployed to the Homematic CCU3 running [RedMatic](https://github.com/rdmtc/RedMatic/blob/master/README.en.md).
