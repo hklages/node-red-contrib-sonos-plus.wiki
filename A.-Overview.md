@@ -1,6 +1,6 @@
 # Nodes, commands, properties and My Sonos
 
-There are now only 2 nodes apart from the configuration node:  
+Now there are only two nodes apart from the configuration node:  
 - **Universal**node, providing household, groups and player related commands.
 - **My Sonos** node, providing My Sonos and Music library related commands. 
 
