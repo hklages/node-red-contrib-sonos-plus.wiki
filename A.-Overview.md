@@ -14,11 +14,9 @@ Commands can be selected in the node or provided in the incoming msg - `msg.topi
 
 All group commands (prefix group.) act on the coordinator of the according group. You can use the group command also for stand alone player (coordinator is the only member of that group). As default the config node provides the player. You can override that with `msg.playerName`
 
-I recommend to use the SONOS app and "store" your music (playlists, album, tracks, ...) in My Sonos and control the player with "Universal Node" in combination with "My Sonos" node. That works for many Musik services. 
+I recommend to use the SONOS app and "store" your music (playlists, album, tracks, ...) in **My Sonos** and control the player with "Universal Node" in combination with "My Sonos" node. That works for many Musik services. 
 
-"Universal" node acts now in group mode. All commands with prefix `group.` are redirected to the coordinator in the group. In a standalone group the "coordinator" is the only member - in all other groups there are one or more "joiner".
-
-## Player and My Sonos
+## Hints to better understand the examples
 To better understand the flows, here is some information about my current installation:<br/>
 
 Players: Küche (configNode name coordinator, Play:5), Wohnzimmer (living, Beam), Bad (bath, Play:3), variable (variable, Play:1)
