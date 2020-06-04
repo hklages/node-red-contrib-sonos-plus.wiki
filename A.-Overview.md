@@ -1,7 +1,7 @@
 # Nodes, commands, properties and My Sonos
 
 Now there are only two nodes apart from the configuration node:  
-- **Universal**node, providing household, groups and player related commands.
+- **Universal** node, providing household, groups and player related commands.
 - **My Sonos** node, providing My Sonos and Music library related commands. 
 
 The old nodes "Control Player", "Get Status", "Manage Queue", "Manage Radio" are depreciated and will be removed soon.
