@@ -1,10 +1,18 @@
-# Overview Version 4.0.0
+# Nodes, commands, properties and My Sonos
 
-There are 2 nodes apart from the configuration node:  
+There are now only 2 nodes apart from the configuration node:  
 - **Universal**node, providing household, groups and player related commands.
 - **My Sonos** node, providing My Sonos and Music library related commands. 
 
-The old nodes "Control Player", "Get Status", "Manage Queue", "Manage Radio" are depreciated. 
+The old nodes "Control Player", "Get Status", "Manage Queue", "Manage Radio" are depreciated and will be removed soon.
+
+The new **default mode** for the incoming message is: 
+- `msg.topic` holds the command
+- `msg.payload` holds the "state/message" like on/off, uri, ...
+
+Commands can be selected in the node or provided in the incoming msg - `msg.topic`. Commands are for instance: `group.play`, `group.play.track`, `group.get.playbackstate`.
+
+All group commands (prefix group.) act on the coordinator of the according group. You can use the group command also for stand alone player (coordinator is the only member of that group). As default the config node provides the player. You can override that with `msg.playerName`
 
 I recommend to use the SONOS app and "store" your music (playlists, album, tracks, ...) in My Sonos and control the player with "Universal Node" in combination with "My Sonos" node. That works for many Musik services. 
 
