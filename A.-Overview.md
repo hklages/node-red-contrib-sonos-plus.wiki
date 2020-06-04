@@ -25,10 +25,16 @@ The new **default mode** for the incoming message is:
 ## My Sonos
 I recommend to use the SONOS app and "store" your music (playlists, album, tracks, ...) in **My Sonos** and control the player with "Universal Node" in combination with "My Sonos" node. That works for many Musik services. 
 
-## Hints to better understand the examples
+## Understanding the examples
 To better understand the flows, here is some information about my current installation:<br/>
 
-Players: Küche (configNode name coordinator, Play:5), Wohnzimmer (living, Beam), Bad (bath, Play:3), variable (variable, Play:1)
+Players: 
+| SONOS player name | config node name | type |
+| Küche | coordinator | Play:5 |
+| Wohnzimmer | living | Beam |
+| Bad | bath | Play:3 |
+| variable | variable | Play:1 |
+
 Usually, Küche, Wohnzimmer, Bad are grouped and coordinator is Küche.
 
 The music library is hosted on a NAS system. 
