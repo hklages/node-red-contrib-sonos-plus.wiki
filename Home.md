@@ -1,13 +1,13 @@
 ![sonos](https://user-images.githubusercontent.com/17273119/68068183-0cc71f80-fd53-11e9-8c51-bfa1681c3646.png)
 
-# Abstract
+# 0. Abstract
 **`node-red-contrib-sonos-plus`** is a set of [Node-RED](https://nodered.org/) nodes to control [SONOS](https://www.sonos.com) player in your local network. 
 
 Works well with [RedMatic!](https://github.com/rdmtc/RedMatic/blob/master/README.en.md)
 
 The picture is a prototype based on `node-red-dashboard` and `node-red-contrib-sonos-plus`.
 
-# Nodes, commands, properties and My Sonos
+# 1. Nodes, commands, properties and My Sonos
 
 Now there are only three nodes:  
 - **Config** node, providing the serial number and static ip address of a SONOS player
@@ -31,7 +31,7 @@ All group commands (prefix group.) act on the coordinator of the according group
 > - `msg.topic` holds the command
 > - `msg.payload` holds the "state/message" like on/off, uri, ...
 
-# Recommendations
+# 2. Recommendations
 1. Have a look at the [Nodes and Commands](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.-Overview) and  [How To](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/B.-How-To-and-Examples). Read the [SONOS Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/C.-SONOS-Concept) to understand: 
 - the difference between the SONOS queue and stations (= radio, streams).  
 - the "My Sonos" favorites (stations, playlists, albums, songs)
@@ -45,7 +45,7 @@ All group commands (prefix group.) act on the coordinator of the according group
 5. For debugging set log level to "debug" in settings.js.
 
 
-## Understanding the examples
+# 3. Understanding the examples
 To better understand the flows, here is some information about my current installation:<br/>
 
 **Players**
@@ -83,7 +83,7 @@ The **music library** is hosted on a NAS system.
 - Amazon: Blowin' in the Wind
 
 
-# Planning 
+# 4. Planning 
 - 2020-xx DELAYED Events (change track, ...)
 - 2020-04 STARTED Group/play notification improvements (3.0.0)
 - 2020-01 STARTED Merge/cooperate with other SONOS Node-RED packages for e.g. text to speech
