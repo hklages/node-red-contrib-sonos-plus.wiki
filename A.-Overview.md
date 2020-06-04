@@ -1,7 +1,7 @@
 # Nodes, commands, properties and My Sonos
 
 Now there are only three nodes:  
-- **Config** node, providing the serial number and ip address of a SONOS player
+- **Config** node, providing the serial number and static ip address of a SONOS player
 - **Universal** node, providing household, groups and player related commands.
 - **My Sonos** node, providing My Sonos and Music library related commands. 
 
