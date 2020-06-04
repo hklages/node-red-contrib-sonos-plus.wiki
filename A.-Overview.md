@@ -23,7 +23,7 @@ All group commands (prefix group.) act on the coordinator of the according group
 > - `msg.payload` holds the "state/message" like on/off, uri, ...
 
 ## My Sonos
-I recommend to use the SONOS app and "store" your music (playlists, album, tracks, ...) in **My Sonos** and control the player with "Universal Node" in combination with "My Sonos" node. That works for many Musik services. 
+I recommend to use the SONOS app and "store" your music (playlists, album, tracks, ...) in **My Sonos**. That enables you to easily use acitvate and use them. It works for many Musik services (Spotify, Napster, TuneIn, Apple, ...)
 
 ## Understanding the examples
 To better understand the flows, here is some information about my current installation:<br/>
