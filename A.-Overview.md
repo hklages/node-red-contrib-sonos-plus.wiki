@@ -1,17 +1,14 @@
-# Overview
+# Overview Version 4.0.0
 
-There are 6 nodes apart from the configuration node:  
-- **Universal**, providing group commands, can use SONOS player names. This node will replace the "Manage Queue", "Manage Radio", "Get Status" node and take over many commands form "Control Player". 
-- Control Player, providing the basic commands like play, stop, mute, ... 
-- Get Status, providing information about the status in general
-- My Sonos, handling all "My Sonos" (see the tab in SONOS App) commands
-- Manage Queue, providing SONOS queue related commands
-- Manage Radio, providing commands to play streams, radio stations. 
+There are 2 nodes apart from the configuration node:  
+- **Universal**node, providing household, groups and player related commands.
+- **My Sonos** node, providing My Sonos and Music library related commands. 
 
-My suggestion is to "store" your music (playlists, album, tracks, ...)  in My Sonos and control the player with Universal Node in combination with My Sonos node. That works for many Musik services. s
-Currently, not all functionality is available but it will be in 2020-05/2020-06.
+The old nodes "Control Player", "Get Status", "Manage Queue", "Manage Radio" are depreciated. 
 
-You can find details in the subpages of this Wiki page. 
+I recommend to use the SONOS app and "store" your music (playlists, album, tracks, ...) in My Sonos and control the player with "Universal Node" in combination with "My Sonos" node. That works for many Musik services. 
+
+"Universal" node acts now in group mode. All commands with prefix `group.` are redirected to the coordinator in the group. In a standalone group the "coordinator" is the only member - in all other groups there are one or more "joiner".
 
 ## Player and My Sonos
 To better understand the flows, here is some information about my current installation:<br/>
