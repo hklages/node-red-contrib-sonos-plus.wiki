@@ -88,6 +88,7 @@ The **music library** is hosted on a NAS system.
 - 2020-01 DELAYED Merge/cooperate with other SONOS Node-RED packages for e.g. text to speech
 
 ## History
+- 2020-10 COMPLETED group management is now super easy with household.create.group
 - 2020-06 COMPLETED selection of commands - consolidation of nodes
 - 2020-06 COMPLETED group mode for all relevant commands (prefix group.)
 - 2020-05 COMPLETED play notification in combination with polly
