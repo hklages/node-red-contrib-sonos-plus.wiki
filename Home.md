@@ -27,7 +27,7 @@ The new **default mode** for incoming messages is:
 - `msg.topic` holds the command
 - `msg.payload` holds the "state/message" like on/off, uri, ...
 
-Further information about https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A400.1-Universal-Node](Universal node) or [My Sonos node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A400.2-My-Sonos-Node)
+Further information about [Universal node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A400.1-Universal-Node) or [My Sonos node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A400.2-My-Sonos-Node)
 
 # 2. Recommendations
 1. Read the [SONOS Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/C.-SONOS-Concept) to understand: 
