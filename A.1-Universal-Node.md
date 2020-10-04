@@ -15,28 +15,28 @@ There are 3 major command categories:
 ### Command Selection - full list see in Excel sheet
 
 **household.**    |Description                                                |Payload
-:-------------|:----------------------------------------------------------|:------------------------------------------------------
-create.group  | Creates a new group based on payload.      | string: comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.
-separate.group| All players become standalone players      | payload ignored.
-remove.sonosplaylist | Removes the specified SONOS playlist | string: exact title of playlists. The title can be looked up in then SONOS app.
+:-------------|:----------------------------------------------------------|:---------------------------------------------------------------------------------
+create.group  | Creates a new group based on payload.      |- input, string: comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.
+separate.group| All players become standalone players      |- input ignored.
+remove.sonosplaylist | Removes the specified SONOS playlist |- input, string: exact title of playlists. The title can be looked up in then SONOS app.
 
 
 
 **group.**       |Description (on all player in group)                     |Payload
-:-------------|:----------------------------------------------------------|:------------------------------------------------------
-play.export   | Plays the content provided in payload     | object: defines the content and metadata - see mySonos.export.item
+:-------------|:----------------------------------------------------------|:-------------------------------------------------------------------------------------
+play.export   | Plays the content provided in payload     |- input, object: defines the content and metadata - see mySonos.export.item
 
 
 
 **player.**                |Description (only this player)        |Payload
-:--------------------|:-------------------------------------------|:-------------------------------------------------------------------
-become.standalone    | Become standalone player     | no payload
+:--------------------|:-------------------------------------------|:---------------------------------------------------------------------------------------------
+become.standalone    | Become standalone player     |- input, none
 
 
 
 **coordinator.**                |Description                                 |Payload
 :-------------|:-------------------------------------------|:-------------------------------------------------------------------
-delegate      | Delegates coordinator role to another player in that group.     | string: A _SONOS player name_ in same group
+delegate      | Delegates coordinator role to another player in that group.     |- input, string: A _SONOS player name_ in same group
 
 ------------------------
 
