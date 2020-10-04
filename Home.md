@@ -10,7 +10,7 @@ The picture is a prototype based on `node-red-dashboard` and `node-red-contrib-s
 # 1. Nodes, Commands, Properties
 
 Now there are only three nodes:  
-- **Config** node, providing the serial number and static ip address of a SONOS player
+- **Config** node, providing the serial number and ip (static!) address of a SONOS player
 - **Universal** node, providing household, groups and player related commands.
 - **My Sonos** node, providing My Sonos and Music library related commands. 
 
