@@ -32,7 +32,7 @@ The new **default mode** for incoming messages is:
 - the difference between the SONOS queue and stations.  
 - the "My Sonos" favorites (stations, playlists, albums, songs)
 
-2. Have a look at the [Nodes and Commands](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.-Overview) and  [How To](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/B.-How-To-and-Examples). 
+2. Have a look at the [How To](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/B.-How-To-and-Examples). 
 
 3. Assign a static IP address (at your router) to your SONOS player and use that in configuration nodes. 
 
