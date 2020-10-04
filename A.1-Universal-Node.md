@@ -14,17 +14,26 @@ There are 3 major command categories:
 
 ### Command Selection - full list see in Excel sheet
 
-**household.**    |Description                                                |Payload
-:-------------|:----------------------------------------------------------|:---------------------------------------------------------------------------------
-create.group  | Creates a new group based on payload.      |- input, string: comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.
-separate.group| All players become standalone players      |- input ignored.
-remove.sonosplaylist | Removes the specified SONOS playlist |- input, string: exact title of playlists. The title can be looked up in then SONOS app.
+
+|||**household.create.group**: Creates a new group based on payload.|
+|:-- |:-- |:-- |
+|> msg.payload     |string               | comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.|
+|< msg.payload     |                    | unchanged |
+
+**household.separate.group**: All players become standalone players
+
+
+**remove.sonosplaylist**: Removes the specified SONOS playlist
+
+||||
+|-|-|-|
+| payload     |string               | exact title of playlists. The title can be looked up in then SONOS app.
 
 
 
 **group.**       |Description (on all player in group)                     |Payload
-:-------------|:----------------------------------------------------------|:-------------------------------------------------------------------------------------
-play.export   | Plays the content provided in payload     |- input, object: defines the content and metadata - see mySonos.export.item
+:-------------------|:----------------------------------------------------------|:-----------------------------------------------------------------------
+group.play.export   | Plays the content provided in payload     |- input, object: defines the content and metadata - see mySonos.export.item
 
 
 
