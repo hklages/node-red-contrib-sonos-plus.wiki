@@ -42,10 +42,7 @@ All group commands (prefix group.) act on the coordinator of the according group
 
 5. For debugging set log level to "debug" in settings.js.
 
-
-
-
-# 4. Planning 
+# 3. Planning 
 - 2020-xx DELAYED Events (change track, ...)
 - 2020-01 DELAYED Merge/cooperate with other SONOS Node-RED packages for e.g. text to speech
 
@@ -62,8 +59,8 @@ All group commands (prefix group.) act on the coordinator of the according group
 - 2019-09 COMPLETED Insert SONOS, Music Library, and Amazon Prime standard playlist into SONOS queue, activate line-in, play notification. 
 - 2019-08 COMPLETED Update to the newest version of dependencies (node-sonos), use My_SONOS to select radio stations, use TuneIn Radio id to select radio stations, improve debugging, logging capabilities, fix join_group, leave_group and get group information
 
-# 5. Environment
-Development: Lapttop, Windows 10, VSCode with ESLint standard (no semicolon, single quote), git and github, npm
+# 4. Environment
+Development: Laptop, Windows 10, VSCode with ESLint standard (no semicolon, single quote), git and github, npm
 
 Testing: Laptop, Windows10 and Node-RED
 
