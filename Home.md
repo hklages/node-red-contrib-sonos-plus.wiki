@@ -5,7 +5,7 @@
 
 Works well with [RedMatic!](https://github.com/rdmtc/RedMatic/blob/master/README.en.md)
 
-The picture is a prototype based on `node-red-dashboard` and `node-red-contrib-sonos-plus`.
+The picture above is a prototype based on `node-red-dashboard` and `node-red-contrib-sonos-plus`.
 
 # 1. Nodes, Commands, Properties
 
