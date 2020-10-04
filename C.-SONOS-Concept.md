@@ -2,7 +2,7 @@ Official [user guide](https://www.sonos.com/support/en/sonos-user-guide/index.ht
 
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) SONOS PLAYER, MODES, SOURCES
 **SONOS player** (Play One, Play:1, Play:3, Play:5, Playbase, Playbar, Beam, ...)  may either play  
-* Continuously from a **stream** usually a station (also named radio, radio station)
+* Continuously from a **stream** usually a station (also named radio, radio station, station)
 * Track by track (also named songs) from the **SONOS queue** (an ordered list of tracks). 
 * Content via **line-in / TV line in** at some players (Play:5, playbar, ...)
 
