@@ -43,8 +43,8 @@ All group commands (prefix group.) act on the coordinator of the according group
 5. For debugging set log level to "debug" in settings.js.
 
 # 3. Planning 
-- 2020-xx DELAYED Events (change track, ...)
-- 2020-01 DELAYED Merge/cooperate with other SONOS Node-RED packages for e.g. text to speech
+- 2020-xx DELAYED Events (change track, ...)- work around: use node-red-contrib-sonos-notify
+- 2020-01 DELAYED Notification and TTS - see this Wiki TTS page
 
 ## History
 - 2020-10 COMPLETED group management is now super easy with household.create.group
