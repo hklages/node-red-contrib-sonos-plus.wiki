@@ -13,7 +13,7 @@ There are 3 major command categories:
 2. using msg.playerName via the SONOS player name (e. g. kitchen, ...)
 
 ### Command Selection - full list see in Excel sheet
-payload can be specified in node dialog field state or as msg.payload.
+Payload can be specified in node dialog field state or as msg.payload.
 
 |    |          |                 |              |                                                      
 |:-- |:--       |:--              |:--           |
@@ -23,14 +23,8 @@ payload can be specified in node dialog field state or as msg.payload.
 |::::|          |                 |**household.separate.group**: All players become standalone players                                                              
 |out |payload   |                 |unchanged 
 |::::|          |                 |**household.remove.sonosplaylist**: Removes the specified SONOS playlist 
-|in  |payload   |string           |SONOS playlist name, case sensitive                                                          
+|in  |payload   |string           |SONOS playlist name, case sensitive. It can be looked up in then SONOS app.                                                          
 |out |payload   |                 |unchanged 
-
-
-||||
-|-|-|-|
-| payload     |string               | exact title of playlists. The title can be looked up in then SONOS app.
-
 
 
 **group.**       |Description (on all player in group)                     |Payload
