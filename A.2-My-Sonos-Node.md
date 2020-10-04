@@ -1,8 +1,8 @@
 There are 2  command categories:
 
-* My Sonos: commands are related to My Sonos favorites. 
+* mysons: commands are related to My Sonos favorites. 
 
-* Music Library: commands are related to the Music Library.
+* library: commands are related to the Music Library.
 
 
 ### Command Selection - full list see in Excel sheet
