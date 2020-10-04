@@ -26,22 +26,24 @@ Payload can be specified in node dialog field state or as msg.payload.
 |in  |payload   |string           |SONOS playlist name, case sensitive. It can be looked up in then SONOS app.                                                          
 |out |payload   |                 |unchanged 
 
+|    |          |                 |              |                                                      
+|:-- |:--       |:--              |:--           |
+|::::|          |                 |**group.play.export**: Plays the content provided in payload
+|in  |payload   |object           |content and metadata - see mySonos.export.item
+|out |payload   |                 |unchanged 
 
-**group.**       |Description (on all player in group)                     |Payload
-:-------------------|:----------------------------------------------------------|:-----------------------------------------------------------------------
-group.play.export   | Plays the content provided in payload     |- input, object: defines the content and metadata - see mySonos.export.item
+|    |          |                 |              |                                                      
+|:-- |:--       |:--              |:--           |
+|::::|          |                 |**player.become.standalone**: Become standalone player and leaves any group.
+|in  |playerName|                 |Sonos player name
+|out |payload   |                 |unchanged 
 
-
-
-**player.**                |Description (only this player)        |Payload
-:--------------------|:-------------------------------------------|:---------------------------------------------------------------------------------------------
-become.standalone    | Become standalone player     |- input, none
-
-
-
-**coordinator.**                |Description                                 |Payload
-:-------------|:-------------------------------------------|:-------------------------------------------------------------------
-delegate      | Delegates coordinator role to another player in that group.     |- input, string: A _SONOS player name_ in same group
+|    |          |                 |              |                                                      
+|:-- |:--       |:--              |:--           |
+|::::|          |                 |**coordinator.delegate**: Delegates coordinator role to another player in that group.
+|in  |payload   |string           |_Sonos player name_ of new _coordinator_
+|in  |playerName|string           |_Sonos player name_
+|out |payload   |                 |unchanged 
 
 ------------------------
 
