@@ -7,12 +7,12 @@ There are 2  command categories:
 
 ### Command Selection - full list see in Excel sheet
 
-**mysonos**    |Description                                                   |Payload
+**mysonos.**    |Description                                                   |Payload
 :--------------|:----------------------------------------------------------------------|:--------------------------------------------------------------------
 get.items      | outputs all My Sonos items                                            | - input none<br>- output, array of objects                                                                 
 export.item    | outputs data of the specified item to be used in Universal node| - input, string: search string for My Sonos item title <br>- output object: uri, metaData, queue 
 
-**library**    |Description                                                                |Payload
+**library-**    |Description                                                                |Payload
 :--------------|:--------------------------------------------------------------------------|:----------------------------------------------------------------
 get.playlists  | outputs all Music library playlists                                       | - input none<br>- output, array of objects 
 export.playlist| outputs data of the specified playlist to be used in Universal node | - input, string: search string for My Sonos item title <br>- output, array of objects  
