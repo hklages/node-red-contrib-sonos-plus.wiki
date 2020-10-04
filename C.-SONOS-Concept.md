@@ -9,7 +9,7 @@ Official [user guide](https://www.sonos.com/support/en/sonos-user-guide/index.ht
 Sources for the first two types are: 
 * **Music libraries**, a collection of tracks, usually hosted on a NAS server or PC in the network. Music libraries have to be set up in the SONOS APP with "manage music libraries".   
 
-* **Music services** like TuneIn, Amazon, Spotify, Deezer, etc. Music services have to be added to the SONOS APP except for the build-in service TuneIn.
+* **Music services** like TuneIn, Amazon, Spotify, Deezer, etc. Music services have to be added to the SONOS APP except for the build-in service TuneIn and Sonos Radio.
 
 * Other sources like music on the smartphone. 
 
