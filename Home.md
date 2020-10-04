@@ -20,10 +20,8 @@ You can search in your local network for available SONOS players.
 Entering a valid, **static** ip address avoids player discovery during flow restart. That means less resources and higher stability.
 
 ## Universal and My Sonos Node
-
-Commands can be selected in the node or provided in the incoming msg - `msg.topic`. Commands are for instance: `group.play`, `group.play.track`, `group.get.playbackstate`.
-
-All group commands (prefix group.) act on the coordinator of the according group. You can use the group command also for stand alone player (coordinator is the only member of that group). As default the config node provides the player. You can override that with `msg.playerName`
+Commands can be selected in the node (Field Commands) or provided in the incoming msg. Commands are for instance: `group.play`, `group.play.track`, `group.get.playbackstate`.
+States can be entered in the node (Field State) or provided in the incoming message. State are for instance on/off, player names, ...
 
 > The new **default mode** for incoming messages is: 
 > - `msg.topic` holds the command
