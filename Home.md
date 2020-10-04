@@ -43,7 +43,7 @@ The new **default mode** for incoming messages is:
 6. For debugging set log level to "debug" in settings.js.
 
 # 3. Planning 
-- 2020-xx OPEN Events (change track, ...)- work around: use node-red-contrib-sonos-notify
+- 2020-xx OPEN Events (change track, ...)- work around: use [notify](https://flows.nodered.org/node/node-red-contrib-sonos-notify)
 - 2020-xx OPEN Notification and TTS - see [TTS recommendation](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/B.1-TTS-Notification)
 
 ## History
