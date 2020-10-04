@@ -29,7 +29,7 @@ Payload can be specified in node dialog field state or as msg.payload.
 |    |          |                 |              |                                                      
 |:-- |:--       |:--              |:--           |
 |::::|          |                 |**group.play.export**: Plays the content provided in payload
-|in  |payload   |object           |content and metadata - see mySonos.export.item
+|in  |payload   |object           |content and metadata {uri: string , metaData: string , queue: boolean }  
 |out |payload   |                 |unchanged 
 
 |    |          |                 |              |                                                      
