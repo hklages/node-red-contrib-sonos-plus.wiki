@@ -1,4 +1,4 @@
-![Panorama](https://user-images.githubusercontent.com/17273119/95009544-2f2c8180-0623-11eb-855a-1202b77219ec.png)
+![Panorama](https://user-images.githubusercontent.com/17273119/95011173-15913700-062f-11eb-9ca8-039cfa59b7ce.png)
 
 # 0. Abstract
 **`node-red-contrib-sonos-plus`** is a set of [Node-RED](https://nodered.org/) nodes to control [SONOS](https://www.sonos.com/) player in your local network.
