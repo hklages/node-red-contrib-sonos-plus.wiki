@@ -17,8 +17,8 @@ There are 3 major command categories:
 
 |||**household.create.group**: Creates a new group based on payload.|
 |:-- |:-- |:-- |
-|> msg.payload     |string               | comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.|
-|< msg.payload     |                    | unchanged |
+|-> msg.payload     |string               | comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.|
+|<- msg.payload     |                    | unchanged |
 
 **household.separate.group**: All players become standalone players
 
