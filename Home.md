@@ -62,9 +62,9 @@ All group commands (prefix group.) act on the coordinator of the according group
 - 2019-09 COMPLETED Insert SONOS, Music Library, and Amazon Prime standard playlist into SONOS queue, activate line-in, play notification. 
 - 2019-08 COMPLETED Update to the newest version of dependencies (node-sonos), use My_SONOS to select radio stations, use TuneIn Radio id to select radio stations, improve debugging, logging capabilities, fix join_group, leave_group and get group information
 
-# 5. Envirionment
-Development: Windows 10, VSCode with ESLint standard (no semicolon, single quote)
+# 5. Environment
+Development: Lapttop, Windows 10, VSCode with ESLint standard (no semicolon, single quote), git and github, npm
 
-Testing: Windows10 and Node-RED
+Testing: Laptop, Windows10 and Node-RED
 
-Production: Homematic CCU3 and RedMatic, a Node-RED package for CCU3
+Production: CCU3, Homematic IP and RedMatic, a Node-RED package for CCU3
