@@ -23,9 +23,9 @@ Entering a valid, **static** ip address avoids player discovery during flow rest
 Commands can be selected in the node (Field Commands) or provided in the incoming msg. Commands are for instance: `group.play`, `group.play.track`, `group.get.playbackstate`.
 States can be entered in the node (Field State) or provided in the incoming message. State are for instance on/off, player names, ...
 
-> The new **default mode** for incoming messages is: 
-> - `msg.topic` holds the command
-> - `msg.payload` holds the "state/message" like on/off, uri, ...
+The new **default mode** for incoming messages is: 
+- `msg.topic` holds the command
+- `msg.payload` holds the "state/message" like on/off, uri, ...
 
 # 2. Recommendations
 1. Have a look at the [Nodes and Commands](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.-Overview) and  [How To](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/B.-How-To-and-Examples). Read the [SONOS Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/C.-SONOS-Concept) to understand: 
