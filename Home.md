@@ -43,42 +43,6 @@ All group commands (prefix group.) act on the coordinator of the according group
 5. For debugging set log level to "debug" in settings.js.
 
 
-# 3. Understanding the examples
-To better understand the flows, here is some information about my current installation:<br/>
-
-**Players**
-| SONOS player name | config node name | type |
-| :---------------- | :--------------: | ---: |
-| Küche | coordinator | Play:5 |
-| Wohnzimmer | living | Beam |
-| Bad | bath | Play:3 |
-| variable | variable | Play:1 |
-
-Usually, Küche, Wohnzimmer, Bad are grouped with coordinator is Küche. Variable is stand alone.
-
-The **music library** is hosted on a NAS system. 
-
-**My Sonos Playlists:**
-- Spotify: Daily Mix 2, GloomySunday
-- Amazon: Best of Prime Music, Neu in Prime Music
-- Napster: 20 Jahre Napster
-- Music Library: MLAdele, ML10CC
-- Sonos: SonosDido, SonosMix<br/>
-
-**My Sonos Stations:**
-- TuneIn: Radio Arabella, B5, Bayern 3, hr 3, NDR 2, NonStopOldies, SWR3
-- Amazon: Best of Lovesongs, Pop-Hits, Entspannter Pop, Gute-Laune-Pop
-- Radioplayer: 1A Fitness Hits
-
-**My Sonos Album**
-- Spotify: Daily Mix, Adele
-- Amazon: Thriller, HERZ KRAFT WERKE
-- Music library: Diamond Life
-
-**My Sonos Tracks**
-- Spotify: Angi
-- Napster: Dust in the Wind
-- Amazon: Blowin' in the Wind
 
 
 # 4. Planning 
