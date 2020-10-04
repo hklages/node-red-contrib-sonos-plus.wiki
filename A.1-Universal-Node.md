@@ -30,7 +30,7 @@ play.export   | Plays the content provided in payload     | object: defines the 
 
 **player.**                |Description (only this player)        |Payload
 :--------------------|:-------------------------------------------|:-------------------------------------------------------------------
-become.standalone    | become standalone player     | no payload
+become.standalone    | Become standalone player     | no payload
 
 
 
