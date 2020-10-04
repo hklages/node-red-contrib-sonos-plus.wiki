@@ -28,17 +28,19 @@ The new **default mode** for incoming messages is:
 - `msg.payload` holds the "state/message" like on/off, uri, ...
 
 # 2. Recommendations
-1. Have a look at the [Nodes and Commands](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.-Overview) and  [How To](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/B.-How-To-and-Examples). Read the [SONOS Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/C.-SONOS-Concept) to understand: 
-- the difference between the SONOS queue and stations (= radio, streams).  
+1. Read the [SONOS Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/C.-SONOS-Concept) to understand: 
+- the difference between the SONOS queue and stations.  
 - the "My Sonos" favorites (stations, playlists, albums, songs)
 
-2. Assign a static IP address (at your router) to your SONOS player and use that in configuration nodes. 
+2. Have a look at the [Nodes and Commands](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.-Overview) and  [How To](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/B.-How-To-and-Examples). 
 
-3. Use the SONOS app and "store" your music (playlists, album, tracks, ...) in **My Sonos**. That enables you to easily use acitvate and use them. It works for many Musik services (Spotify, Napster, TuneIn, Apple, ...)
+3. Assign a static IP address (at your router) to your SONOS player and use that in configuration nodes. 
 
-4. Use the standard "catch node" to catch all errors and warning and get informed e. g. via email
+4. Use the SONOS app and "store" your music (playlists, album, tracks, ...) in **My Sonos**. That enables you to easily use actvate and use them. It works for many Musik services (Spotify, Napster, TuneIn, Apple, ...)
 
-5. For debugging set log level to "debug" in settings.js.
+5. Use the standard "catch node" to catch all errors and warning and get informed e. g. via email
+
+6. For debugging set log level to "debug" in settings.js.
 
 # 3. Planning 
 - 2020-xx DELAYED Events (change track, ...)- work around: use node-red-contrib-sonos-notify
