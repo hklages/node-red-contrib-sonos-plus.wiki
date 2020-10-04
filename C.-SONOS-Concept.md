@@ -39,9 +39,6 @@ My Sonos is great for those things you love listening to all the time. Adding yo
 * Tracks: From music services or music libraries
 * My Radio Stations from TuneIn - this category can not be accessed so far (no uri). It is recommended to add a TuneIn Radio Station to "Stations" (see the second item) instead.
 
-## ![#3388FF](https://placehold.it/18/3388FF?text=+) NOTIFICATION
-Notifications are useful in case you need to shortly interrupt the current track and play an alarm or message and afterward continue playing the original track. This capability is not built into the SONOS systems. The workaround is to capture as good as possible the current state of the SONOS player, play the notification and restore the original state. 
-
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) GROUPS and ZONES
 You can group two or more speakers (also called zones, rooms) together so they play the same music in sync. 
 One and only one player - the so-called coordinator - is responsible for the content. All other speakers join the coordinator (therefore I call them joiner). Several commands (play, pause, stop, ...) are only accepted by the coordinator. Others like mute, volume may be used to control all players.
@@ -50,3 +47,5 @@ One and only one player - the so-called coordinator - is responsible for the con
 
 **Stereo pair:** You can combine two of the same Sonos speaker together in the same room, in order to create the left and right speakers of a stereo pair. Whether that's two Sonos One, Sonos One SL, Play:1, Sonos Move, Play:3 or Play:5. You can also create a stereo pair out of a Sonos One and Sonos One SL.
 
+## ![#3388FF](https://placehold.it/18/3388FF?text=+) NOTIFICATION
+Notifications are useful in case you need to shortly interrupt the current track and play an alarm or message and afterward continue playing the original track. This capability is not built into the SONOS systems. The workaround is to capture as good as possible the current state of the SONOS player, play the notification and restore the original state. 
