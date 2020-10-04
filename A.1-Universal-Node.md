@@ -13,17 +13,19 @@ There are 3 major command categories:
 2. using msg.playerName via the SONOS player name (e. g. kitchen, ...)
 
 ### Command Selection - full list see in Excel sheet
+payload can be specified in node dialog field state or as msg.payload.
 
+|    |          |                 |              |                                                      
+|:-- |:--       |:--              |:--           |
+|::::|          |                 |**household.create.group**: Creates a new group based on payload.
+|in  |payload   |string           |comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.
+|out |payload   |                 |unchanged 
+|::::|          |                 |**household.separate.group**: All players become standalone players                                                              
+|out |payload   |                 |unchanged 
+|::::|          |                 |**household.remove.sonosplaylist**: Removes the specified SONOS playlist 
+|in  |payload   |string           |SONOS playlist name, case sensitive                                                          
+|out |payload   |                 |unchanged 
 
-|||**household.create.group**: Creates a new group based on payload.|
-|:-- |:-- |:-- |
-|-> msg.payload     |string               | comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.|
-|<- msg.payload     |                    | unchanged |
-
-**household.separate.group**: All players become standalone players
-
-
-**remove.sonosplaylist**: Removes the specified SONOS playlist
 
 ||||
 |-|-|-|
