@@ -37,9 +37,33 @@ in   |payload   |string     |SONOS playlist name, case sensitive. It can be look
 > **group.play.export**: Plays the content provided in payload
 
 |||||                            
-:--- |:-------  |:--------- |:--                          |
-in  |payload   |object           |content and metadata {uri: string , metaData: string , queue: boolean }  
+:--- |:-------  |:---------                   |:--                          |
+in   |payload   |object                       |content and metadata {uri: string , metaData: string , queue: boolean }  
+<br>
 
+> **group.adjust.volume**: Adjusts (plus/minus) the average group volume - uses group volume snapshot  
+
+|||||                            
+:--- |:-------  |:--------------------------  |:--                          |
+in   |payload   |number/string, -100 ... +100 | volume adjustment - based on the last volume snapshot
+<br>
+
+> **group.create.volumesnap**: Creates a new group volume snapshot. That is being used in group.adjust.volume.
+<br>
+
+> **group.get.actions**: Gets the available actions of the currently played content.  
+
+|||||                            
+:--- |:-------  |:--------------------------  |:--                          |
+out  |payload   |string, comma separated list | valid list items see chapter values  
+<br>
+
+> **group.get.playbackstate**: Gets current group playback state.  
+
+|||||                            
+:--- |:-------  |:--------------------------  |:--                          |
+out  |payload   |string                       | valid values see chapter values  
+<br>
 #### Player (lexical order)
 > **player.become.standalone**: Become standalone player and leaves any group.
 
