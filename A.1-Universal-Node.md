@@ -59,6 +59,33 @@ out  |payload   |string, comma separated list | valid list items see chapter val
 out  |payload   |string                       | valid values see chapter values  
 <br>
 
+> **group.get.state**: Gets current group state (multiple data)  
+
+|||||                            
+:--- |:-----------------------|:--------------------------  |:--                             |
+out  |payload.playbackstate   |string, special values       | valid values see chapter values  
+out  |payload.coordinatorName |string                       | SONOS player name of coordinator 
+out  |payload.volume          |string  0... 100             | group volume (average of all player volumes)  
+out  |payload.muteState       |string  on|off               | mute state valid values see chapter values  
+out  |payload.tvActivated     |boolean                      | is TV activated  
+out  |payload.queueActivated  |boolean                      | is queue activated  
+out  |payload.queueMode       |string, special values       | queue modes - see chapter values 
+out  |payload.queueActivated  |members, array of objects    | all player data in group, first one is coordinator  
+<br>
+
+> **group.get.trackplus**: Get a lot of data related to the currently played content.  
+
+|||||                            
+:--- |:-----------------------|:--------------------------  |:--                             |
+out  |payload.trackData       |object                       | data related to the track: title, album, ...  
+out  |payload.mediaData       |object                       | data related to media: CurrentURI, CurrentURIMetaData, ...
+out  |payload.positionData    |object                       | additional data: TrackURI, TrackDuration, RelTime, ...  
+out  |payload.albumArtURL     |string, uri                  | uri to albumArt  
+out  |payload.title           |string                       | current title 
+out  |payload.artist          |string                       | current artist 
+out  |payload.radioId         |string                       | TuneIn radio id (if TuneIn is playing)  
+out  |payload.queueActivated  |boolean                      | is queue activated
+<br>
 > **group.play.export**: Plays the content provided in payload
 
 |||||                            
