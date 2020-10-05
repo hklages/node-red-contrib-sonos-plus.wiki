@@ -34,12 +34,6 @@ in   |payload   |string     |SONOS playlist name, case sensitive. It can be look
 > **household.separate.group**: All players become standalone players      
 
 #### Group (lexical order)
-> **group.play.export**: Plays the content provided in payload
-
-|||||                            
-:--- |:-------  |:---------                   |:--                          |
-in   |payload   |object                       |content and metadata {uri: string , metaData: string , queue: boolean }  
-<br>
 
 > **group.adjust.volume**: Adjusts (plus/minus) the average group volume - uses group volume snapshot  
 
@@ -64,6 +58,13 @@ out  |payload   |string, comma separated list | valid list items see chapter val
 :--- |:-------  |:--------------------------  |:--                          |
 out  |payload   |string                       | valid values see chapter values  
 <br>
+
+> **group.play.export**: Plays the content provided in payload
+
+|||||                            
+:--- |:-------  |:---------                   |:--                          |
+in   |payload   |object                       |content and metadata {uri: string , metaData: string , queue: boolean }  
+
 #### Player (lexical order)
 > **player.become.standalone**: Become standalone player and leaves any group.
 
