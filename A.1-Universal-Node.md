@@ -17,10 +17,10 @@ Payload can be specified in node dialog field state or as msg.payload.
 
 > **household.create.group**: Creates a new group based on payload.
 
-|    |          |                 |              |                                                      
-|:-- |:--       |:--              |:--           |
-|in  |payload   |string           |comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.
-|out |payload   |                 |unchanged 
+|||||                                                      
+:-- |:--      |:--        |:--
+in  |payload  |string     |comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.
+out |payload  |           |unchanged 
 <br>
 
 > **household.separate.group**: All players become standalone players      
@@ -28,10 +28,10 @@ Payload can be specified in node dialog field state or as msg.payload.
                                                         
 > **household.remove.sonosplaylist**: Removes the specified SONOS playlist 
 
-    |          |                 |                                                                          
-:-- |:--       |:--              |:--           
-in  |payload   |string           |SONOS playlist name, case sensitive. It can be looked up in then SONOS app.                                                          
-out |payload   |                 |unchanged 
+|||||                            
+|----|--------|-----------------|------------------------------------------------------------------------------------------------|           
+|in  |payload |string           |SONOS playlist name, case sensitive. It can be looked up in then SONOS app. |                                     
+|out |payload |                 |unchanged |                                              
 <br>
 
 |    |          |                 |              |                                                      
