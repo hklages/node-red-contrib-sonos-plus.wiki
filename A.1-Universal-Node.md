@@ -18,9 +18,8 @@ Payload can be specified in node dialog field state or as msg.payload.
 > **household.create.group**: Creates a new group based on payload.
 
 |||||                                                      
-:-- |:--      |:--        |:--
-in  |payload  |string     |comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.
-out |payload  |           |unchanged 
+:--- |:-------  |:--------- |:--
+in  |payload  |string       |comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.
 <br>
 
 > **household.separate.group**: All players become standalone players      
@@ -29,29 +28,28 @@ out |payload  |           |unchanged
 > **household.remove.sonosplaylist**: Removes the specified SONOS playlist 
 
 |||||                            
-|----|--------|-----------------|------------------------------------------------------------------------------------------------|           
-|in  |payload |string           |SONOS playlist name, case sensitive. It can be looked up in then SONOS app. |                                     
-|out |payload |                 |unchanged |                                              
+:--- |:-------  |:--------- |:--         
+in   |payload   |string     |SONOS playlist name, case sensitive. It can be looked up in then SONOS app. |                                                                                 
 <br>
 
-|    |          |                 |              |                                                      
-|:-- |:--       |:--              |:--           |
-|::::|          |                 |**group.play.export**: Plays the content provided in payload
+> **group.play.export**: Plays the content provided in payload
+|||||                            
+:--- |:-------  |:--------- |:--         
+|::::|          |                 |
 |in  |payload   |object           |content and metadata {uri: string , metaData: string , queue: boolean }  
-|out |payload   |                 |unchanged 
+<br>
 
-|    |          |                 |              |                                                      
-|:-- |:--       |:--              |:--           |
-|::::|          |                 |**player.become.standalone**: Become standalone player and leaves any group.
-|in  |playerName|                 |Sonos player name
-|out |payload   |                 |unchanged 
+> **player.become.standalone**: Become standalone player and leaves any group.
+|||||                            
+:--- |:-------  |:--------- |:--   
+|in  |playerName|           |Sonos player name
+<br>
 
-|    |          |                 |              |                                                      
-|:-- |:--       |:--              |:--           |
-|::::|          |                 |**coordinator.delegate**: Delegates coordinator role to another player in that group.
-|in  |payload   |string           |_Sonos player name_ of new _coordinator_
-|in  |playerName|string           |_Sonos player name_
-|out |payload   |                 |unchanged 
+> **coordinator.delegate**: Delegates coordinator role to another player in that group.
+|||||                            
+:--- |:-------  |:--------- |:--   
+|in  |payload   |string     |_Sonos player name_ of new _coordinator_
+|in  |playerName|string     |_Sonos player name_
 
 ------------------------
 
