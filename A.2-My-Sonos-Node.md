@@ -23,7 +23,8 @@ out  |processingType| string | either 'stream' or 'queue' - used for further pro
 out  |radioId| string | in case of TuneIn station it is the TuneIn radio id
 <br>
 
-> **mysonos.export.item**: Outputs on specific item. The data can be used with Universal node `group.play.export` to play that item.
+#### **mysonos.export.item**
+Outputs on specific item. The data can be used with Universal node `group.play.export` to play that item.
 
 |||||                                                      
 :--- |:-------  |:--------- |:--
@@ -33,10 +34,11 @@ out  |uri | string | uri, can be used together with payload.metadata to play tha
 out  |metadata | string | metadata, <DIDL-Lite>: provides additional information
 out  |radioId| string | in case of TuneIn station it is the TuneIn radio id
 
-> **mysonos.stream.item** and **mysonos.queue.item** are shortcuts and play the select item immediately. Disadvantage is that you have to choose the right command. Recommendation: Use **mysonos.export.item**
+#### **mysonos.stream.item** and **mysonos.queue.item**
+ are shortcuts and play the select item immediately. Disadvantage is that you have to choose the right command. Recommendation: Use **mysonos.export.item**
 
-
-> **library.get.playlists**: Outputs an array of all Music library playlists. Each playlist is an object. 
+#### **library.get.playlists**
+Outputs an array of all Music library playlists. Each playlist is an object. 
 
 |||||                                                      
 :--- |:-------  |:--------- |:--
@@ -48,7 +50,7 @@ out  |artist | string | artist if available
 out  |album | string | artist if available
 out  |albumArtURI| string | link to album art/ station logo ... if available
 out  |uri | string | uri, can be used together with payload.metadata to play that item
-# 
+
 
 ### List of commands (default mode)
 ![mySonos command list](https://user-images.githubusercontent.com/17273119/83762228-9a674680-a677-11ea-885b-29d131c04c0f.png)
