@@ -62,7 +62,7 @@ out  |metadata | string | metadata, <DIDL-Lite>: provides additional information
 out  |queue | boolean | usually true as playlists have to be queued
 
 #### **library.queue.item**
-is a shortcuts and plays the selected item immediately. Recommendation: Use **mysonos.export.item**
+is a shortcuts and queues the selected playlist immediately. Recommendation: Use **mysonos.export.item**
 
 ### List of commands (default mode)
 ![mySonos command list](https://user-images.githubusercontent.com/17273119/83762228-9a674680-a677-11ea-885b-29d131c04c0f.png)
