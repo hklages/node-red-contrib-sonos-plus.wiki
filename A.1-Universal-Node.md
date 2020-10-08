@@ -47,7 +47,7 @@ Gets current group playback state.
 :--- |:-------  |:--------------------------  |:--                          |
 out  |payload   |string                       | such as Play, Stop, ... Valid values see chapter values. 
 
-#### **group.get.crossfade/loudness/mutestate/volume/**
+#### **group.get.crossfade group.get.loudness group.get.mutestate group.get.volume/**
 Gets current group states for these items.  
 
 |||||                            
