@@ -32,6 +32,11 @@ out  |uri | string | uri, can be used together with payload.metadata to play tha
 out  |metadata | string | metadata, <DIDL-Lite>: provides additional information
 out  |radioId| string | in case of TuneIn station it is the TuneIn radio id
 
+mysonos.stream.item and mysonos.queue.item are shortcuts and play the select item immediately. Disadvantage is that you have to choose the right command.
+
+
+Recommendation is to use mysonos.export.item.
+
 
 **library.**    |Description                                                                |Payload
 :--------------|:--------------------------------------------------------------------------|:----------------------------------------------------------------
