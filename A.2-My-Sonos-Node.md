@@ -4,7 +4,6 @@ There are 2  command categories:
 
 * library: commands are related to the Music Library, usually hosted on a NAS server in you local network. It has to be made accessable with the help of your SONOS app.
 
-
 ### Commands (only a selection - full list see in Excel sheet)
 
 #### **mysonos.get.items**
