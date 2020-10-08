@@ -38,14 +38,14 @@ Gets the available actions of the currently played content.
 
 |||||                            
 :--- |:-------  |:--------------------------  |:--                          |
-out  |payload   |string, comma separated list | valid list items see chapter values  
+out  |payload   |string, comma separated list | such as Set, Play, .. Valid list items see chapter values.
 
 #### **group.get.playbackstate**
 Gets current group playback state.  
 
 |||||                            
 :--- |:-------  |:--------------------------  |:--                          |
-out  |payload   |string                       | valid values see chapter values  
+out  |payload   |string                       | such as Play, Stop, ... Valid values see chapter values. 
 
 #### **group.get.state**
 Gets current group state (multiple data)  
