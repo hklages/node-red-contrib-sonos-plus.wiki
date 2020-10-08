@@ -23,7 +23,7 @@ Delegates coordinator role to another player in that group.
 in  |payload    |string     |_Sonos player name_ of new _coordinator_
 in  |playerName |string     |_Sonos player name_, must be a coordinator
 
-### **group.adjust.volume**
+#### **group.adjust.volume**
 Adjusts (plus/minus) the average group volume - uses group volume snapshot  
 
 |||||                            
