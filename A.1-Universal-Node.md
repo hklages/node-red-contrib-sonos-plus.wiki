@@ -24,14 +24,13 @@ in  |payload    |string     |_Sonos player name_ of new _coordinator_
 in  |playerName |string     |_Sonos player name_, must be a coordinator
 
 #### **group.adjust.volume**
-Adjusts (plus/minus) the average group volume - uses group volume snapshot  
-
+Adjusts (plus/minus) the average group volume. What is group volume: [Groupvolume](https://community.webcore.co/t/sonos-group-volume-control/14341) 
 |||||                            
 :--- |:-------  |:--------------------------  |:--                          |
 in   |payload   |number/string, -100 ... +100 | volume adjustment - based on the last volume snapshot
 
 #### **group.create.volumesnap**
-Creates a new group volume snapshot. That is being used in group.adjust.volume.
+Creates a new group volume snapshot. That is being used in group.adjust.volume. What is group volume: [Groupvolume](https://community.webcore.co/t/sonos-group-volume-control/14341) 
 
 
 #### **group.get.actions**
