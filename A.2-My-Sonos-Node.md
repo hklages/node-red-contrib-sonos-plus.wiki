@@ -1,6 +1,6 @@
 There are 2  command categories:
 
-* mysonos: commands are related to My Sonos favorites. 
+* mysonos: commands are related to My Sonos favorites (see the My Sonos tab - a star - in your SONOS app)
 
 * library: commands are related to the Music Library, usually hosted on a NAS server in you local network. It has to be made accessable with the help of your SONOS app.
 
