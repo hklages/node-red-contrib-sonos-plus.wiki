@@ -47,12 +47,12 @@ Gets current group playback state.
 :--- |:-------  |:--------------------------  |:--                          |
 out  |payload   |string                       | such as Play, Stop, ... Valid values see chapter values. 
 
-#### **group.get.crossfade group.get.loudness group.get.mutestate group.get.volume/**
+#### **group.get.crossfade group.get.mutestate group.get.volume/**
 Gets current group states for these items.  
 
 |||||                            
 :--- |:-------  |:--------------------------  |:--                          |
-out  |payload   |string                       | all are on/off, volume -100 ... 100 
+out  |payload   |string                       | all are on/off, volume 0 ... 100 
 
 
 #### **group.get.state**
@@ -90,9 +90,13 @@ Plays the content provided in payload-
 :--- |:-------  |:---------                   |:--                          |
 in   |payload   |object                       |content and metadata {uri: string , metaData: string , queue: boolean }  
 
+#### **group.set.crossfade group.set.mutestate group.set.volume/**
+Sets current group states for these items.  
+
 |||||                            
-:--- |:-------  |:--------- |:--   
-in   |playerName|           |Sonos player name
+:--- |:-------  |:--------------------------  |:--                          |
+in   |payload   |string                       | all are on/off, volume 0 ... 100 
+
 
 #### **household.create.group**
 Creates a new group based on payload.
