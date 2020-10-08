@@ -7,7 +7,7 @@ There are 2  command categories:
 
 ### Command Selection - full list see in Excel sheet
 
-**mysonos.get.items**: Outputs an array of all My Sonos items. Each items is an object. 
+> **mysonos.get.items**: Outputs an array of all My Sonos items. Each items is an object. 
 |||||                                                      
 :--- |:-------  |:--------- |:--
 out  |payload  |array of objects  | Each item is object (see above)
@@ -21,9 +21,15 @@ out  |processingType| string | either 'stream' or 'queue' - used for further pro
 out  |radioId| string | in case of TuneIn station it is the TuneIn radio id
 <br>
 
-**mysonos.**    |Description                                                   |Payload
-:--------------|:----------------------------------------------------------------------|:---------------------------------------------------------------                                                               
-export.item    | outputs data of the specified item to be used in Universal node| - input, string: search string for My Sonos item title <br>- output object: uri, metaData, queue 
+> **mysonos.export.item**: Outputs on specific item. The data can be used with Universal node `group.play.export` to play that item.  
+|||||                                                      
+:--- |:-------  |:--------- |:--
+in   |payload  |string  | search string being used to identify the My Sonos item - field title.
+out  |payload  |array of objects  | Each item is object (see above)
+out  |uri | string | uri, can be used together with payload.metadata to play that item
+out  |metadata | string | metadata, <DIDL-Lite>: provides additional information
+out  |radioId| string | in case of TuneIn station it is the TuneIn radio id
+
 
 **library.**    |Description                                                                |Payload
 :--------------|:--------------------------------------------------------------------------|:----------------------------------------------------------------
