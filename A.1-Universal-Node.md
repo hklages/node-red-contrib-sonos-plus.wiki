@@ -125,6 +125,13 @@ Outputs the corresponding value.
 :--- |:-------  |:--------- |:--         
 out   |payload   |number     | corresponding value  
 
+#### **player.set.bass player.set.volume player.set.subgain player.set.treble**
+Sets the device to the paylaod value.
+
+|||||                            
+:--- |:-------  |:--------- |:--         
+in   |payload   |number/string     | corresponding value
+
 #### **player.get.dialoglevel player.get.led player.get.loudness player.get.mutestate player.get.nightmode**
 Outputs the corresponding value.
 
@@ -132,6 +139,13 @@ Outputs the corresponding value.
 :--- |:-------  |:--------- |:--         
 out   |payload   |string     | on\|off  
 
+
+#### **player.set.dialoglevel player.set.led player.set.loudness player.set.mutestate player.set.nightmode**
+Set the device status the given payload.
+
+|||||                            
+:--- |:-------  |:--------- |:--         
+in   |payload   |string     | on\|off 
 ------------------------
 
 ### Excel file with details
