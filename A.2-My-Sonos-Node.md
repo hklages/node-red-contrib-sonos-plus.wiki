@@ -7,7 +7,7 @@ There are 2  command categories:
 
 ### Commands (only a selection - full list see in Excel sheet)
 
-> **mysonos.get.items**: Outputs an array of all My Sonos items. Each items is an object. 
+#### **mysonos.get.items**: Outputs an array of all My Sonos items. Each items is an object. 
 
 |||||                                                      
 :--- |:-------  |:--------- |:--
@@ -32,15 +32,22 @@ out  |uri | string | uri, can be used together with payload.metadata to play tha
 out  |metadata | string | metadata, <DIDL-Lite>: provides additional information
 out  |radioId| string | in case of TuneIn station it is the TuneIn radio id
 
-> **mysonos.stream.item** and **mysonos.queue.item** are shortcuts and play the select item immediately. Disadvantage is that you have to choose the right command.
-
-Recommendation: Use **mysonos.export.item**.
+> **mysonos.stream.item** and **mysonos.queue.item** are shortcuts and play the select item immediately. Disadvantage is that you have to choose the right command. Recommendation: Use **mysonos.export.item**
 
 
-**library.**    |Description                                                                |Payload
-:--------------|:--------------------------------------------------------------------------|:----------------------------------------------------------------
-get.playlists  | outputs all Music library playlists                                       | - input none<br>- output, array of objects 
-export.playlist| outputs data of the specified playlist to be used in Universal node | - input, string: search string for My Sonos item title <br>- output, array of objects  
+> **library.get.playlists**: Outputs an array of all Music library playlists. Each playlist is an object. 
+
+|||||                                                      
+:--- |:-------  |:--------- |:--
+out  |payload  |array of objects  | Each item is an object/ playlist (see above)
+out  |id | string | playlist id
+out  |parentID| string | parent id - usually playlist
+out  |title | string | playlist title means name
+out  |artist | string | artist if available
+out  |album | string | artist if available
+out  |albumArtURI| string | link to album art/ station logo ... if available
+out  |uri | string | uri, can be used together with payload.metadata to play that item
+# 
 
 ### List of commands (default mode)
 ![mySonos command list](https://user-images.githubusercontent.com/17273119/83762228-9a674680-a677-11ea-885b-29d131c04c0f.png)
