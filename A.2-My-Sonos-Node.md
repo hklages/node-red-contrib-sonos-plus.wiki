@@ -5,7 +5,7 @@ There are 2  command categories:
 * library: commands are related to the Music Library.
 
 
-### Command Selection - full list see in Excel sheet
+### Commands (only a selection - full list see in Excel sheet)
 
 > **mysonos.get.items**: Outputs an array of all My Sonos items. Each items is an object. 
 
