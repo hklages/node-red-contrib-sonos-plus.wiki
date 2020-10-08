@@ -21,7 +21,6 @@ out  |sid| string | service provider id to identify the service
 out  |upnpClass| string | can be used for further processing of uri
 out  |processingType| string | either 'stream' or 'queue' - used for further processing of uri
 out  |radioId| string | in case of TuneIn station it is the TuneIn radio id
-<br>
 
 #### **mysonos.export.item**
 Outputs a specific item. The data work together with Universal node `group.play.export`.
