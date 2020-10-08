@@ -55,7 +55,7 @@ Outputs a specific playlist. The data work together with Universal node `group.p
 
 |||||                                                      
 :--- |:-------  |:--------- |:--
-in   |payload  |string  | search string being used to identify the SONOS playlist - field title.
+in   |payload  |string  | search string being used to identify the Music Library playlist - field title.
 out  |payload  |array of objects  | Each item is object (see above)
 out  |uri | string | uri, can be used together with payload.metadata to play that item
 out  |metadata | string | metadata, <DIDL-Lite>: provides additional information
