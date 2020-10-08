@@ -11,14 +11,14 @@ There are 2  command categories:
 |||||                                                      
 :--- |:-------  |:--------- |:--
 out  |payload  |array of objects  | Each item is object (see above)
-out  |payload.title | string | item title  means name
-out  |payload.albumArt | string | link to album art/ station logo ...
-out  |payload.uri | string | uri, can be used together with payload.metadata to play that item
-out  |payload.metadata | string | metadata, <DIDL-Lite>: provides additional information
-out  |payload.sid| string | service provider id to identify the service
-out  |payload.upnpClass| string | can be used for further processing of uri
-out  |payload.processingType| string | either 'stream' or 'queue' - used for further processing of uri
-out  |payload.radioId| string | in case of TuneIn station it is the TuneIn radio id
+out  |title | string | item title  means name
+out  |albumArt | string | link to album art/ station logo ...
+out  |uri | string | uri, can be used together with payload.metadata to play that item
+out  |metadata | string | metadata, <DIDL-Lite>: provides additional information
+out  |sid| string | service provider id to identify the service
+out  |upnpClass| string | can be used for further processing of uri
+out  |processingType| string | either 'stream' or 'queue' - used for further processing of uri
+out  |radioId| string | in case of TuneIn station it is the TuneIn radio id
 <br>
 
 **mysonos.**    |Description                                                   |Payload
