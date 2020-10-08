@@ -12,7 +12,7 @@ There are 3 major command categories:
 1.  using the config node via ip-address/port or serial number (default)
 2. using msg.playerName via the SONOS player name (e. g. kitchen, ...)
 
-### Command Selection - full list see in Excel sheet
+### Commands (only a selection - full list see in Excel sheet)
 Payload can be specified in node dialog field state or as msg.payload.
 
 #### Household (lexical order)
