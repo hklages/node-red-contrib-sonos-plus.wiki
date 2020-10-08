@@ -15,51 +15,50 @@ There are 3 major command categories:
 ### Commands (only a selection - full list see in Excel sheet)
 Payload can be specified in node dialog field state or as msg.payload.
 
-#### Household (lexical order)
-
-> **household.create.group**: Creates a new group based on payload.
+#### **household.create.group**
+Creates a new group based on payload.
 
 |||||                                                      
 :--- |:-------  |:--------- |:--
 in  |payload  |string       |comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.
-<br>
                                                         
-> **household.remove.sonosplaylist**: Removes the specified SONOS playlist 
+#### **household.remove.sonosplaylist**
+Removes the specified SONOS playlist 
 
 |||||                            
 :--- |:-------  |:--------- |:--         
 in   |payload   |string     |SONOS playlist name, case sensitive. It can be looked up in then SONOS app. |                                                                                 
-<br>
 
-> **household.separate.group**: All players become standalone players      
+#### **household.separate.group**
+All players become standalone players      
 
-#### Group (lexical order)
-
-> **group.adjust.volume**: Adjusts (plus/minus) the average group volume - uses group volume snapshot  
+### **group.adjust.volume**
+Adjusts (plus/minus) the average group volume - uses group volume snapshot  
 
 |||||                            
 :--- |:-------  |:--------------------------  |:--                          |
 in   |payload   |number/string, -100 ... +100 | volume adjustment - based on the last volume snapshot
-<br>
 
-> **group.create.volumesnap**: Creates a new group volume snapshot. That is being used in group.adjust.volume.
-<br>
+#### **group.create.volumesnap**
+Creates a new group volume snapshot. That is being used in group.adjust.volume.
 
-> **group.get.actions**: Gets the available actions of the currently played content.  
+
+#### **group.get.actions**
+Gets the available actions of the currently played content.  
 
 |||||                            
 :--- |:-------  |:--------------------------  |:--                          |
 out  |payload   |string, comma separated list | valid list items see chapter values  
-<br>
 
-> **group.get.playbackstate**: Gets current group playback state.  
+#### **group.get.playbackstate**
+Gets current group playback state.  
 
 |||||                            
 :--- |:-------  |:--------------------------  |:--                          |
 out  |payload   |string                       | valid values see chapter values  
-<br>
 
-> **group.get.state**: Gets current group state (multiple data)  
+#### **group.get.state**
+Gets current group state (multiple data)  
 
 |||||                            
 :--- |:-----------------------|:--------------------------  |:--                             |
@@ -71,9 +70,9 @@ out  |payload.tvActivated     |boolean                      | is TV activated
 out  |payload.queueActivated  |boolean                      | is queue activated  
 out  |payload.queueMode       |string, special values       | queue modes - see chapter values 
 out  |payload.queueActivated  |members, array of objects    | all player data in group, first one is coordinator  
-<br>
 
-> **group.get.trackplus**: Get a lot of data related to the currently played content.  
+#### **group.get.trackplus**
+Get a lot of data related to the currently played content.  
 
 |||||                            
 :--- |:-----------------------|:--------------------------  |:--                             |
@@ -85,22 +84,24 @@ out  |payload.title           |string                       | current title
 out  |payload.artist          |string                       | current artist 
 out  |payload.radioId         |string                       | TuneIn radio id (if TuneIn is playing)  
 out  |payload.queueActivated  |boolean                      | is queue activated
-<br>
-> **group.play.export**: Plays the content provided in payload
+
+#### **group.play.export**
+Plays the content provided in payload-
 
 |||||                            
 :--- |:-------  |:---------                   |:--                          |
 in   |payload   |object                       |content and metadata {uri: string , metaData: string , queue: boolean }  
 
-#### Player (lexical order)
-> **player.become.standalone**: Become standalone player and leaves any group.
+
+#### **player.become.standalone**
+Become standalone player and leaves any group.
 
 |||||                            
 :--- |:-------  |:--------- |:--   
 in   |playerName|           |Sonos player name
-<br>
 
-> **coordinator.delegate**: Delegates coordinator role to another player in that group.
+#### **coordinator.delegate**
+Delegates coordinator role to another player in that group.
 
 |||||                            
 :--- |:-------  |:--------- |:--   
