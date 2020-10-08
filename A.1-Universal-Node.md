@@ -1,8 +1,8 @@
-There are 3 major command categories:
+There are 5 major command categories:
 
 * Group: commands are always redirected to the _coordinator_. This means that all other player in this group are impacted as they "follow" the _coordinator_.
 
-* Player: commands are related to specific player properties, for instance volume, loudness, led, mute state and more. Sometimes it is required to be coordinator or a non-coodinator (= joiner) - therefore also these prefix exist.
+* Player: commands are related to specific player, for instance volume, loudness, led, mute state and more. Sometimes it is required to be coordinator or a non-coodinator (= joiner) - therefore also these prefix exist. 
 
 * Household: commands handle grouping/binding and the SONOS playlists (available on all player)
 
@@ -15,22 +15,13 @@ There are 3 major command categories:
 ### Commands (only a selection - full list see in Excel sheet)
 Payload can be specified in node dialog field state or as msg.payload.
 
-#### **household.create.group**
-Creates a new group based on payload.
-
-|||||                                                      
-:--- |:-------  |:--------- |:--
-in  |payload  |string       |comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.
-                                                        
-#### **household.remove.sonosplaylist**
-Removes the specified SONOS playlist 
+#### **coordinator.delegate**
+Delegates coordinator role to another player in that group.
 
 |||||                            
-:--- |:-------  |:--------- |:--         
-in   |payload   |string     |SONOS playlist name, case sensitive. It can be looked up in then SONOS app. |                                                                                 
-
-#### **household.separate.group**
-All players become standalone players      
+:--- |:-------  |:--------- |:--   
+in  |payload    |string     |_Sonos player name_ of new _coordinator_
+in  |playerName |string     |_Sonos player name_
 
 ### **group.adjust.volume**
 Adjusts (plus/minus) the average group volume - uses group volume snapshot  
@@ -92,21 +83,29 @@ Plays the content provided in payload-
 :--- |:-------  |:---------                   |:--                          |
 in   |payload   |object                       |content and metadata {uri: string , metaData: string , queue: boolean }  
 
-
-#### **player.become.standalone**
-Become standalone player and leaves any group.
-
 |||||                            
 :--- |:-------  |:--------- |:--   
 in   |playerName|           |Sonos player name
 
-#### **coordinator.delegate**
-Delegates coordinator role to another player in that group.
+#### **household.create.group**
+Creates a new group based on payload.
+
+|||||                                                      
+:--- |:-------  |:--------- |:--
+in  |payload  |string       |comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.
+                                                        
+#### **household.remove.sonosplaylist**
+Removes the specified SONOS playlist 
 
 |||||                            
-:--- |:-------  |:--------- |:--   
-in  |payload    |string     |_Sonos player name_ of new _coordinator_
-in  |playerName |string     |_Sonos player name_
+:--- |:-------  |:--------- |:--         
+in   |payload   |string     |SONOS playlist name, case sensitive. It can be looked up in then SONOS app. |                                                                                 
+
+#### **household.separate.group**
+All players become standalone players      
+
+#### **player.become.standalone**
+Become standalone player and leaves any group.
 
 ------------------------
 
