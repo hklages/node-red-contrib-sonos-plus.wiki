@@ -24,7 +24,7 @@ out  |radioId| string | in case of TuneIn station it is the TuneIn radio id
 <br>
 
 #### **mysonos.export.item**
-Outputs on specific item. The data can be used with Universal node `group.play.export` to play that item.
+Outputs a specific item. The data work together with Universal node `group.play.export`.
 
 |||||                                                      
 :--- |:-------  |:--------- |:--
