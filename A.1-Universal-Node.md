@@ -13,7 +13,7 @@ There are 5 major command categories:
 2. using msg.playerName via the SONOS player name (e. g. kitchen, ...)
 
 ### Commands (only a selection - full list see in Excel sheet)
-Payload can be specified in node dialog field state or as msg.payload.
+Payload can be specified in node dialog field state or as msg.payload. msg.playerName is optional and will override the player specified in config node.
 
 #### **coordinator.delegate**
 Delegates coordinator role to another player in that group.
@@ -21,7 +21,7 @@ Delegates coordinator role to another player in that group.
 |||||                            
 :--- |:-------  |:--------- |:--   
 in  |payload    |string     |_Sonos player name_ of new _coordinator_
-in  |playerName |string     |_Sonos player name_
+in  |playerName |string     |_Sonos player name_, must be a coordinator
 
 ### **group.adjust.volume**
 Adjusts (plus/minus) the average group volume - uses group volume snapshot  
