@@ -118,6 +118,20 @@ All players become standalone players
 #### **player.become.standalone**
 Become standalone player and leaves any group.
 
+#### **player.get.bass player.get.volume player.get.subgain player.get.treble**
+Outputs the corresponding value.
+
+|||||                            
+:--- |:-------  |:--------- |:--         
+out   |payload   |number     | corresponding value  
+
+#### **player.get.dialoglevel player.get.led player.get.loudness player.get.mutestate player.get.nightmode**
+Outputs the corresponding value.
+
+|||||                            
+:--- |:-------  |:--------- |:--         
+out   |payload   |string     | on\|off  
+
 ------------------------
 
 ### Excel file with details
