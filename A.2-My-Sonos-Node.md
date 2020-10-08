@@ -7,7 +7,7 @@ There are 2  command categories:
 
 ### Commands (only a selection - full list see in Excel sheet)
 
-#### **mysonos.get.items**: Outputs an array of all My Sonos items. Each items is an object. 
+##### **mysonos.get.items**: Outputs an array of all My Sonos items. Each items is an object. 
 
 |||||                                                      
 :--- |:-------  |:--------- |:--
