@@ -1,7 +1,7 @@
 1. Wire an inject node together with the universal node.
 2. Open the universal node and create a config node
-2.1Push the serach button and select a player
-2.3 Recommended: enter the corresponding ip address
+2.1 Push the serach button and select a player
+2.2 Recommended: enter the corresponding ip address
 2.3 Give a name that you can find that player again
 3. leave the config node dialog
 4. as command select 'group.play.tunein'
