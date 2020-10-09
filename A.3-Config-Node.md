@@ -1,7 +1,7 @@
 **UNDER CONSTRUCTION**
 
 ## Usage
-The configuration node enables you to search player in your local network, take over the the serial number and give that ip address a label (name)
+The configuration node enables you to search player in your local network, take over the the serial number, enter the corresponding ip address and give that combination a label (name). Serial number is only used, if ip address could not be reached.
 
 ### Why to use a config node
 1. Selecting the config-node is more convenient then entering the ip address or the serial number in all nodes.
