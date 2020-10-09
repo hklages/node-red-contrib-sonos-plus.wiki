@@ -207,6 +207,14 @@ Adds the given uri to the end of the queue.
 in   |payload   |string                       |uri
 in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 
+#### **group.save.queue**
+Save the content of the queue to a SONOS playlists. 
+
+|||||                            
+:--- |:-------  |:---------        |:---
+in   |payload   |string            |new playlist name
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+
 #### **group.set.crossfade group.set.mutestate group.set.volume/**
 Sets current group parameter for these items.  
 
@@ -278,6 +286,9 @@ Outputs the corresponding value.
 :--- |:-------  |:--------- |:---
 in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node    
 out  |payload   |number     |corresponding value  
+
+#### **player.get.queue**
+Outputs array of queue items of the specified player. Each item is an object -see group.get.queue
 
 #### **player.get.dialoglevel player.get.led player.get.loudness player.get.mutestate player.get.nightmode**
 Outputs the corresponding value.
