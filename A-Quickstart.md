@@ -1,13 +1,13 @@
 * Wire an inject node together with the universal node.
-* Open the universal node and create a config node
-    - Push the serach button and select a player
-    - Recommended: enter the corresponding ip address
-    - Give a name that you can find that player again
+* Open the universal node and edit field config node
+    - Push the search button, wait and select your player
+    - Recommended: enter the corresponding ip address in the ip field
+    - Give the config node a speaking name that you can find that player again
     - leave the config node dialog
 * as command select 'group.play.tunein'
 * as state enter 's24896"
 
-Done. 
+Done. When you press inject Radio Arabella should play on your player (in case the player is not a joiner in a group)
 
 ![tunein](https://user-images.githubusercontent.com/17273119/95587613-8fb42800-0a42-11eb-85c9-936f14f7dc94.png)
 
