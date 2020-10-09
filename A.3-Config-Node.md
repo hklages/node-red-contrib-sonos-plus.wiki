@@ -1,5 +1,6 @@
 **UNDER CONSTRUCTION**
 
+## Usage
 The configuration node enables you to search player in your local network, take over the the serial number and give that ip address a label (name)
 
 ### Why to use a config node
