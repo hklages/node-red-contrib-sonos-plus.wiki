@@ -115,6 +115,14 @@ out  |payload.artist          |string                       |current artist
 out  |payload.radioId         |string                       |TuneIn radio id (if TuneIn is playing)  
 out  |payload.queueActivated  |boolean                      |is queue activated
 
+#### **group.play group.pause group.stop group.next.track group.previous track **
+Executes the just this action on the coordinator - all player in group follow them.
+
+|||||                            
+:--- |:-------  |:---------                   |:---
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+
+
 #### **group.play.export**
 Plays the content provided in payload on all players. The volume may be specified, also duration. 
 
