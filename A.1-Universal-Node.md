@@ -244,6 +244,13 @@ Set the device status the given payload.
 in   |payload   |string     |on\|off 
 in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 
+#### **player.play.avtransport**
+Special command to set the AVTransport state. It can be used to switch to line in, TV, ... and even join a group.
+
+|||||                            
+:--- |:-------  |:---------        |:---
+in   |payload   |string     |new avTransport state such as: x-rincon-stream:RINCON_5CAAFD00223601400 (last digits: mac + 0 + port)
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 
 #### **player.set.bass player.set.volume player.set.subgain player.set.treble**
 Sets the device to the paylaod value.
