@@ -189,6 +189,24 @@ Plays the data based on the created snapshot - see group.create.snap
 in  |payload    |object            |the saved data - see group.create.snap
 in  |playerName |string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 
+#### **group.play.track**
+Starts playing from queue with the specified track. Play must not be empty. 
+
+|||||                            
+:--- |:-------  |:---------                   |:---
+in   |payload   |string                       |position in queue
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in   |volume    |string/number - optional     |new volume
+in   |sameVolume|boolean - optional           |shall all players change to specified volume. Default is true
+
+#### **group.queue.uri**
+Adds the given uri to the end of the queue. 
+
+|||||                            
+:--- |:-------  |:---------                   |:---
+in   |payload   |string                       |uri
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+
 #### **group.set.crossfade group.set.mutestate group.set.volume/**
 Sets current group parameter for these items.  
 
@@ -321,6 +339,8 @@ _group_              |A group is used to play content in sync on all player. I c
 _coordinator_        |In every group (also when stand alone) there is exactly one coordinator
 _joiner_             |All non-coordinator in a group. There are none in a group with 1 player (stand alone player)
 _stereopair_         | Two players bind together - each for left/right channel. They act as one player (the other one is hidden)
+uri                  |
+uuid                 |
 
 --------------
 
