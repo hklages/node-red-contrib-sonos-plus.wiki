@@ -174,6 +174,20 @@ Creates a new group based on payload.
 |||||                                                      
 :--- |:-------  |:--------- |:---
 in  |payload  |string       |comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.
+
+#### **household.get.groups**
+Outputs an array of groups. Each groups is an array of players. The coordinator is the first element (index 0). 
+Invisible members are not shown.
+
+|||||                                                      
+:--- |:-------  |:--------- |:---
+out  |payload                 |string |all groups with all members (object)
+out  |payload[][].urlHostname |string |ip address such as 192.168.178.37 
+out  |payload[][].urlPort     |string |port such as 1400 
+out  |payload[][].baseUrl     |string |baseUrl such as http://192.168.178.37:1400 
+out  |payload[][].uuid        |string |uuid such as RINCON_xxxxxx
+out  |payload[][].sonosName   |string |_SONOS player name_ suchs as kitchen
+
                                                         
 #### **household.remove.sonosplaylist**
 Removes the specified SONOS playlist 
@@ -200,14 +214,6 @@ Outputs the corresponding value.
 in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node    
 out  |payload   |number     |corresponding value  
 
-#### **player.set.bass player.set.volume player.set.subgain player.set.treble**
-Sets the device to the paylaod value.
-
-|||||                            
-:--- |:-------  |:--------- |:---         
-in   |payload   |number/string     |corresponding value
-in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
-
 #### **player.get.dialoglevel player.get.led player.get.loudness player.get.mutestate player.get.nightmode**
 Outputs the corresponding value.
 
@@ -225,6 +231,11 @@ in   |playerName|string - optional |_SONOS player name_ being shown in the app, 
 out  |payload   |string     | standalone \| joiner \| coordinator  
 out  |playerName|string     |_SONOS player name_
 
+#### **player.join.group player.leave.group**
+Player joins or leaves a group.
+
+Recommendation: Use household.create.group, player.become.standalone
+
 #### **player.set.dialoglevel player.set.led player.set.loudness player.set.mutestate player.set.nightmode**
 Set the device status the given payload.
 
@@ -233,6 +244,14 @@ Set the device status the given payload.
 in   |payload   |string     |on\|off 
 in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 
+
+#### **player.set.bass player.set.volume player.set.subgain player.set.treble**
+Sets the device to the paylaod value.
+
+|||||                            
+:--- |:-------  |:--------- |:---         
+in   |payload   |number/string     |corresponding value
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 ------------------------
 
 ### Excel file with details
