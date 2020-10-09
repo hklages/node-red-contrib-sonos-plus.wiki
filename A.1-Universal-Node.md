@@ -116,30 +116,57 @@ out  |payload.radioId         |string                       |TuneIn radio id (if
 out  |payload.queueActivated  |boolean                      |is queue activated
 
 #### **group.play.export**
-Plays the content provided in payload-
+Plays the content provided in payload on all players. The volume may be specified, also duration. 
+
+|||||                            
+:--- |:-------  |:---------                   |:---
+in   |payload   |string                       |uri - content to be played as notification  
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+
+#### **group.play.notification**
+Plays a notification - that means a specified content - and after having finished returns to the previous content.
 
 |||||                            
 :--- |:-------  |:---------                   |:---
 in   |payload   |object                       |content and metadata {uri: string , metaData: string , queue: boolean }  
-in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in   |volume    |string/number - optional     |new volume for playing the notification 
+in   |sameVolume|boolean - optional           |shall all players play the message at the specified volume (true is default)
+in   |duration  |string - optional            |duration in format hh:mm:ss, default is that program calculates the duration
+in   |playerName|string - optional            |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 
+#### **group.play.queue **
+Starts playing the tracks in the queue. Queue must not be empty. The volume will
+
+|||||                            
+:--- |:-------  |:---------                   |:---
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in   |volume    |string/number - optional     |new volume
+in   |sameVolume|boolean - optional           |shall all players change to specified volume. Default is true
 
 #### group.play.snap
 Plays the data based on the created snapshot - see group.create.snap
 
 |||||                            
-:--- |:-------  |:--------------------------  |:---
-in  |payload    |object               |the saved data - see group.create.snap
-in  |playerName |string - optional    |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+:--- |:-------  |:-----------------|:---
+in  |payload    |object            |the saved data - see group.create.snap
+in  |playerName |string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 
 #### **group.set.crossfade group.set.mutestate group.set.volume/**
-Sets current group states for these items.  
+Sets current group parameter for these items.  
 
 |||||                            
-:--- |:-------  |:--------------------------  |:---
-in   |payload   |string                       |all are on/off, volume 0 ... 100 
+:--- |:-------  |:-----------------|:---
+in   |payload   |string            |all are on/off, volume 0 ... 100 
 in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 
+
+#### **group.set.queuemode**
+Sets current group queue mode. There is no explicit get - you can see use group.get.state
+
+|||||                            
+:--- |:-------  |:-----------------|:---
+in   |payload   |string            | qeueu mode such as SHUFFLE - more see chapter Values
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 
 #### **household.create.group**
 Creates a new group based on payload.
@@ -189,6 +216,14 @@ Outputs the corresponding value.
 in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node  
 out  |payload   |string     |on\|off  
 
+#### **player.get.role**
+Outputs the current role of the player.
+
+|||||                            
+:--- |:-------  |:--------- |:---       
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node  
+out  |payload   |string     | standalone \| joiner \| coordinator  
+out  |playerName|string     |_SONOS player name_
 
 #### **player.set.dialoglevel player.set.led player.set.loudness player.set.mutestate player.set.nightmode**
 Set the device status the given payload.
