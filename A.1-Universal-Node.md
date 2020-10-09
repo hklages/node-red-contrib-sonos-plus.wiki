@@ -20,8 +20,8 @@ Delegates coordinator role to another player in that group.
 
 |||||                            
 :--- |:-------  |:--------- |:--   
-in   |payload           |string     |_Sonos player name_ of new _coordinator_
-in   |playerName        |string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node, must be a coordinator here!
+in   |payload   |string     |_Sonos player name_ of new _coordinator_
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node, must be a coordinator here!
 
 #### **group.adjust.volume**
 Adjusts (plus/minus) the average group volume. What is group volume: [Groupvolume](https://community.webcore.co/t/sonos-group-volume-control/14341) 
@@ -44,16 +44,16 @@ Creates a snapshot that means the current "state" is captured. The "state" inclu
 |||||                            
 :--- |:-------  |:--------------------------  |:---
 in   |playerName        |string - optional    |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
-out  |payload           |object               |the saved data
-out  |payload.playbackstate     |string          |group playback state
-out  |payload.wasPlaying        |boolean         |true\|false
-out  |payload.CurrentURI        |string          |uri (pointer to source)
-out  |payload.CurrentURIMetadata|string          |corresponding meta data
-out  |payload.NrTracks|           |string          |number of tracks
-out  |payload.Track|            |number          |position in queue
-out  |payload.TrackDuration     |string          |duration of current track in format hh:mm:ss
-out  |payload.RelTime           |string          |position in track in format hh:mm:ss
-out  |paylaod.members   |array of object      | each member data, first member is coordinator in group
+out  |payload           |object               |the saved data (snap)
+out  |payload.playbackstate     |string       |group playback state
+out  |payload.wasPlaying        |boolean      |true\|false
+out  |payload.CurrentURI        |string       |uri (pointer to source)
+out  |payload.CurrentURIMetadata|string       |corresponding meta data
+out  |payload.NrTracks          |string       |number of tracks
+out  |payload.Track             |number       |position in queue
+out  |payload.TrackDuration     |string       |duration of current track in format hh:mm:ss
+out  |payload.RelTime           |string       |position in track in format hh:mm:ss
+out  |paylaod.members                |array of object | each member data, first member is coordinator in group
 out  |payload.members[*].urlHostname |string  |the urlHostname such as 192.168.178.37
 out  |payload.members[*].port        |string  |such as 1400 (default)
 out  |payload.members[*].sonosName   |string  |such as kitchen
@@ -129,15 +129,9 @@ Plays the data based on the created snapshot - see group.create.snap
 
 |||||                            
 :--- |:-------  |:--------------------------  |:---
-in   |playerName        |string - optional    |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
-out  |payload           |object               |the saved data
-out  |payload.isPlaying |boolean              |group playback state
-out  |paylaod.members   |array of object      | each member data, first member is coordinator in group
-out  |payload.members[*].urlHostname |string  |the urlHostname such as 192.168.178.37
-out  |payload.members[*].port        |string  |such as 1400 (default)
-out  |payload.members[*].sonosName   |string  |such as kitchen
-out  |payload.members[*].volume      |string  |such as 30
-out  |payload.members[*].mutestate   |string  |on\|off
+in  |payload    |object               |the saved data - see group.create.snap
+in  |playerName |string - optional    |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+
 #### **group.set.crossfade group.set.mutestate group.set.volume/**
 Sets current group states for these items.  
 
