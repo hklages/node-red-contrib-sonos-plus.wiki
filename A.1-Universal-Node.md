@@ -20,14 +20,14 @@ Delegates coordinator role to another player in that group.
 
 |||||                            
 :--- |:-------  |:--------- |:--   
-in  |payload    |string     |_Sonos player name_ of new _coordinator_
-in  |playerName |string     |_Sonos player name_, must be a coordinator
+in   |payload           |string     |_Sonos player name_ of new _coordinator_
+in   |playerName        |string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node, must be a coordinator here!
 
 #### **group.adjust.volume**
 Adjusts (plus/minus) the average group volume. What is group volume: [Groupvolume](https://community.webcore.co/t/sonos-group-volume-control/14341) 
 
 |||||                            
-:--- |:-------  |:--------------------------  |:--                          |
+:--- |:-------  |:--------------------------  |:---
 in   |payload   |number/string, -100 ... +100 | volume adjustment - based on the last volume snapshot
 in   |playerName|string - optional | _SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node  
 
@@ -35,103 +35,109 @@ in   |playerName|string - optional | _SONOS player name_ being shown in the app,
 Creates a new group volume snapshot. That is being used in group.adjust.volume. What is group volume: [Groupvolume](https://community.webcore.co/t/sonos-group-volume-control/14341) 
 
 ||||| 
-:--- |:-------  |:--------------------------  |:--                          |
+:--- |:-------  |:--------------------------  |:---
 in   |playerName|string - optional | _SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node  
 
 #### **group.create.snap**
-Creates a snapshot that means the current "state" is captured. The "state" includes the playback state and for each group members urlHostname, port, sonosName, volume, mutestate.  That data can be directly used in group.restore.snapshot. 
+Creates a snapshot that means the current "state" is captured. The "state" includes the playback state and for each group members additional data. That data can be directly used in group.restore.snapshot.
 
 |||||                            
-:--- |:-------  |:--------------------------  |:--
-in   |playerName|string - optional | _SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
-out  |payload   |object | the saved data
-out  |payload.isPlaying | boolean | group playback state
-out  |paylaod.members   | array of object| each member data, first member is coordinator in group
-out  |payload.members[*].urlHostname | string | the urlHostname such as 192.168.178.37
-out  |payload.members[*].port        | string | such as 1400 (default)
-out  |payload.members[*].sonosName   | string | such as kitchen
-out  |payload.members[*].volume      | string | such as 30
-out  |payload.members[*].mutestate   | string | on\|off
+:--- |:-------  |:--------------------------  |:---
+in   |playerName        |string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+out  |payload           |object |the saved data
+out  |payload.isPlaying |boolean |group playback state
+out  |paylaod.members   |array of object| each member data, first member is coordinator in group
+out  |payload.members[*].urlHostname |string |the urlHostname such as 192.168.178.37
+out  |payload.members[*].port        |string |such as 1400 (default)
+out  |payload.members[*].sonosName   |string |such as kitchen
+out  |payload.members[*].volume      |string |such as 30
+out  |payload.members[*].mutestate   |string |on\|off
 
 #### **group.get.actions**
 Gets the available actions of the currently played content.  
 
 |||||                            
-:--- |:-------  |:--------------------------  |:--                          
-in   |playerName|string - optional | _SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
-out  |payload   |string, comma separated list | such as Set, Play, .. Valid list items see chapter values.
+:--- |:-------  |:--------------------------  |:---                          
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+out  |payload   |string, comma separated list |such as Set, Play, .. Valid list items see chapter values.
 
 #### **group.get.playbackstate**
 Gets current group playback state.  
 
 |||||                            
-:--- |:-------  |:--------------------------  |:--                          |
-out  |payload   |string                       | such as Play, Stop, ... Valid values see chapter values. 
+:--- |:-------  |:--------------------------  |:---
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+out  |payload   |string                       |such as Play, Stop, ... Valid values see chapter values. 
 
 #### **group.get.crossfade group.get.mutestate group.get.volume/**
 Gets current group states for these items.  
 
 |||||                            
-:--- |:-------  |:--------------------------  |:--                          |
-out  |payload   |string                       | all are on/off, volume 0 ... 100 
+:--- |:-------  |:--------------------------  |:---
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+out  |payload   |string                       |all are on/off, volume 0 ... 100 
 
 
 #### **group.get.state**
 Gets current group state (multiple data)  
 
 |||||                            
-:--- |:-----------------------|:--------------------------  |:--                             |
-out  |payload.playbackstate   |string, special values       | valid values see chapter values  
-out  |payload.coordinatorName |string                       | SONOS player name of coordinator 
-out  |payload.volume          |string  0... 100             | group volume (average of all player volumes)  
-out  |payload.muteState       |string  on|off               | mute state valid values see chapter values  
-out  |payload.tvActivated     |boolean                      | is TV activated  
-out  |payload.queueActivated  |boolean                      | is queue activated  
-out  |payload.queueMode       |string, special values       | queue modes - see chapter values 
-out  |payload.queueActivated  |members, array of objects    | all player data in group, first one is coordinator  
+:--- |:-----------------------|:--------------------------  |:---
+in   |playerName              |string - optional            |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+out  |payload.playbackstate   |string, special values       |valid values see chapter values  
+out  |payload.coordinatorName |string                       |SONOS player name of coordinator 
+out  |payload.volume          |string  0... 100             |group volume (average of all player volumes)  
+out  |payload.muteState       |string  on|off               |mute state valid values see chapter values  
+out  |payload.tvActivated     |boolean                      |is TV activated  
+out  |payload.queueActivated  |boolean                      |is queue activated  
+out  |payload.queueMode       |string, special values       |queue modes - see chapter values 
+out  |payload.queueActivated  |members, array of objects    |all player data in group, first one is coordinator  
 
 #### **group.get.trackplus**
 Get a lot of data related to the currently played content.  
 
 |||||                            
-:--- |:-----------------------|:--------------------------  |:--                             |
-out  |payload.trackData       |object                       | data related to the track: title, album, ...  
-out  |payload.mediaData       |object                       | data related to media: CurrentURI, CurrentURIMetaData, ...
-out  |payload.positionData    |object                       | additional data: TrackURI, TrackDuration, RelTime, ...  
-out  |payload.albumArtURL     |string, uri                  | uri to albumArt  
-out  |payload.title           |string                       | current title 
-out  |payload.artist          |string                       | current artist 
-out  |payload.radioId         |string                       | TuneIn radio id (if TuneIn is playing)  
-out  |payload.queueActivated  |boolean                      | is queue activated
+:--- |:-----------------------|:--------------------------  |:---
+in   |playerName              |string - optional            |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+out  |payload.trackData       |object                       |data related to the track: title, album, ...  
+out  |payload.mediaData       |object                       |data related to media: CurrentURI, CurrentURIMetaData, ...
+out  |payload.positionData    |object                       |additional data: TrackURI, TrackDuration, RelTime, ...  
+out  |payload.albumArtURL     |string                       |uri to albumArt  
+out  |payload.title           |string                       |current title 
+out  |payload.artist          |string                       |current artist 
+out  |payload.radioId         |string                       |TuneIn radio id (if TuneIn is playing)  
+out  |payload.queueActivated  |boolean                      |is queue activated
 
 #### **group.play.export**
 Plays the content provided in payload-
 
 |||||                            
-:--- |:-------  |:---------                   |:--                          |
+:--- |:-------  |:---------                   |:---
 in   |payload   |object                       |content and metadata {uri: string , metaData: string , queue: boolean }  
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 
 #### **group.set.crossfade group.set.mutestate group.set.volume/**
 Sets current group states for these items.  
 
 |||||                            
-:--- |:-------  |:--------------------------  |:--                          |
-in   |payload   |string                       | all are on/off, volume 0 ... 100 
+:--- |:-------  |:--------------------------  |:---
+in   |payload   |string                       |all are on/off, volume 0 ... 100 
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 
 
 #### **household.create.group**
 Creates a new group based on payload.
 
 |||||                                                      
-:--- |:-------  |:--------- |:--
+:--- |:-------  |:--------- |:---
 in  |payload  |string       |comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.
                                                         
 #### **household.remove.sonosplaylist**
 Removes the specified SONOS playlist 
 
 |||||                            
-:--- |:-------  |:--------- |:--         
-in   |payload   |string     |SONOS playlist name, case sensitive. It can be looked up in then SONOS app. |                                                                                 
+:--- |:-------  |:--------- |:---         
+in   |payload   |string     |SONOS playlist name, case sensitive. It can be looked up in then SONOS app.                                                                              
 
 #### **household.separate.group**
 All players become standalone players      
@@ -139,34 +145,43 @@ All players become standalone players
 #### **player.become.standalone**
 Become standalone player and leaves any group.
 
+|||||                            
+:--- |:-------  |:---------        |:---         
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+
 #### **player.get.bass player.get.volume player.get.subgain player.get.treble**
 Outputs the corresponding value.
 
 |||||                            
-:--- |:-------  |:--------- |:--         
-out   |payload   |number     | corresponding value  
+:--- |:-------  |:--------- |:---
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node    
+out  |payload   |number     |corresponding value  
 
 #### **player.set.bass player.set.volume player.set.subgain player.set.treble**
 Sets the device to the paylaod value.
 
 |||||                            
-:--- |:-------  |:--------- |:--         
-in   |payload   |number/string     | corresponding value
+:--- |:-------  |:--------- |:---         
+in   |payload   |number/string     |corresponding value
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 
 #### **player.get.dialoglevel player.get.led player.get.loudness player.get.mutestate player.get.nightmode**
 Outputs the corresponding value.
 
 |||||                            
-:--- |:-------  |:--------- |:--         
-out   |payload   |string     | on\|off  
+:--- |:-------  |:--------- |:---       
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node  
+out  |payload   |string     |on\|off  
 
 
 #### **player.set.dialoglevel player.set.led player.set.loudness player.set.mutestate player.set.nightmode**
 Set the device status the given payload.
 
 |||||                            
-:--- |:-------  |:--------- |:--         
-in   |payload   |string     | on\|off 
+:--- |:-------  |:--------- |:---         
+in   |payload   |string     |on\|off 
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+
 ------------------------
 
 ### Excel file with details
@@ -178,10 +193,10 @@ Text&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbs
 :--------------------|:-------------------------------------------------------------------
 _player_             |Any SONOS player. It has a unique ip address, serialnumber and _SONOS player name_
 _SONOS player name_  |The SONOS player name being shown in the app, e. g. Kitchen
-_group_              | A group is used to play content in sync on all player. I consider a stand alone player as group with one member. A group act almost like a single player.
-_coordinator_        | In every group (also when stand alone) there is exactly one coordinator
-_joiner_             | All non-coordinator in a group. There are none in a group with 1 player (stand alone player)
-_stereopair_          | Two players bind together - each for left/right channel. They act as one player (the other one is hidden)
+_group_              |A group is used to play content in sync on all player. I consider a stand alone player as group with one member. A group act almost like a single player.
+_coordinator_        |In every group (also when stand alone) there is exactly one coordinator
+_joiner_             |All non-coordinator in a group. There are none in a group with 1 player (stand alone player)
+_stereopair_         | Two players bind together - each for left/right channel. They act as one player (the other one is hidden)
 
 --------------
 
