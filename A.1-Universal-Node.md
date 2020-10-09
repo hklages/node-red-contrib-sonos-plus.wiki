@@ -31,6 +31,13 @@ Adjusts (plus/minus) the average group volume. What is group volume: [Groupvolum
 in   |payload   |number/string, -100 ... +100 | volume adjustment - based on the last volume snapshot
 in   |playerName|string - optional | _SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node  
 
+#### **group.clear.queue**
+Removes all entries from the queue that means queue is now empty and has to be refilled. If you was activated it stops playing.
+
+||||| 
+:--- |:-------  |:--------------------------  |:---
+in   |playerName|string - optional | _SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node  
+
 #### **group.create.volumesnap**
 Creates a new group volume snapshot. That is being used in group.adjust.volume. What is group volume: [Groupvolume](https://community.webcore.co/t/sonos-group-volume-control/14341) 
 
@@ -68,14 +75,6 @@ Gets the available actions of the currently played content.
 in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 out  |payload   |string, comma separated list |such as Set, Play, .. Valid list items see chapter values.
 
-#### **group.get.playbackstate**
-Gets current group playback state.  
-
-|||||                            
-:--- |:-------  |:--------------------------  |:---
-in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
-out  |payload   |string                       |such as Play, Stop, ... Valid values see chapter values. 
-
 #### **group.get.crossfade group.get.mutestate group.get.volume/**
 Gets current group states for these items.  
 
@@ -84,9 +83,34 @@ Gets current group states for these items.
 in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 out  |payload   |string                       |all are on/off, volume 0 ... 100 
 
+#### **group.get.playbackstate**
+Outputs current group playback state.  
+
+|||||                            
+:--- |:-------  |:--------------------------  |:---
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+out  |payload   |string                       |such as Play, Stop, ... Valid values see chapter values. 
+
+
+#### **group.get.queue**
+Outputs an array of queue items. Each item is an object.
+
+|||||                            
+:--- |:-------  |:--------------------------  |:---
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+out  |payload   |array of objects             |queue items
+out  |payload[].id         | string | id  
+out  |payload[].parentID   | string | parent id
+out  |payload[].title      | string | title
+out  |payload[].artist     | string | artist
+out  |payload[].album      | string | album
+out  |payload[].albumArtURI| string | album Art link
+out  |payload[].uri        | string | uri
+
+
 
 #### **group.get.state**
-Gets current group state (multiple data)  
+Outputs current group state (multiple data)  
 
 |||||                            
 :--- |:-----------------------|:--------------------------  |:---
@@ -101,7 +125,7 @@ out  |payload.queueMode       |string, special values       |queue modes - see c
 out  |payload.queueActivated  |members, array of objects    |all player data in group, first one is coordinator  
 
 #### **group.get.trackplus**
-Get a lot of data related to the currently played content.  
+Outputs data related to the currently played content.  
 
 |||||                            
 :--- |:-----------------------|:--------------------------  |:---
