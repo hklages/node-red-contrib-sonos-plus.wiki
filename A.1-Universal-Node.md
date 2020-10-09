@@ -107,7 +107,13 @@ out  |payload[].album      | string | album
 out  |payload[].albumArtURI| string | album Art link
 out  |payload[].uri        | string | uri
 
+#### **group.get.sleeptimer**
+Outputs the sleeptimer for this group.  
 
+|||||                            
+:--- |:-------  |:----------------  |:---
+in   |playerName|string - optional  |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+out  |payload   |string             | the time in format h:mm:ss 
 
 #### **group.get.state**
 Outputs current group state (multiple data)  
@@ -199,6 +205,15 @@ Sets current group queue mode. There is no explicit get - you can see use group.
 :--- |:-------  |:-----------------|:---
 in   |payload   |string            | qeueu mode such as SHUFFLE - more see chapter Values
 in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+
+#### **group.set.sleeptimer**
+Sets the new sleeptimer for this group.  
+
+|||||                            
+:--- |:-------  |:----------------  |:---
+in   |playerName|string             |new sleep timer in format h:mm:ss
+in   |playerName|string - optional  |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+
 
 #### **household.create.group**
 Creates a new group based on payload.
