@@ -2,7 +2,7 @@
 
 The configuration node enables you to search player in your local network, take over the the serial number and give that ip address a label (name)
 
-Why to use a config ode
+**Why to use a config node**
 1. Selecting the config-node is more convenient then entering the ip address or the serial number in all nodes.
 2. When changing the ip address you only have to change the config node and all Universal node will use that new ip address
 
@@ -13,3 +13,8 @@ When you change your network and use a different ip address you have to update a
 
 Why not using discovery at the Universal node / My Sonos during first time usage and entering the serial number
 During flow restart all nodes will do a discovery. Depending on the used number of nodes that will cause issues and player are not discovered
+
+**Planned changes** 
+I consider to totally avoid the serial number and discover should target only for ip address and enter that automatically. 
+Disadvantage: everyone has to use static ip address (what makes sense)
+Advantage: performance, reliability and easier coding
