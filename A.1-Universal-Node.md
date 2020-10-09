@@ -25,19 +25,40 @@ in  |playerName |string     |_Sonos player name_, must be a coordinator
 
 #### **group.adjust.volume**
 Adjusts (plus/minus) the average group volume. What is group volume: [Groupvolume](https://community.webcore.co/t/sonos-group-volume-control/14341) 
+
 |||||                            
 :--- |:-------  |:--------------------------  |:--                          |
 in   |payload   |number/string, -100 ... +100 | volume adjustment - based on the last volume snapshot
+in   |playerName|string - optional | _SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node  
 
 #### **group.create.volumesnap**
 Creates a new group volume snapshot. That is being used in group.adjust.volume. What is group volume: [Groupvolume](https://community.webcore.co/t/sonos-group-volume-control/14341) 
 
+||||| 
+:--- |:-------  |:--------------------------  |:--                          |
+in   |playerName|string - optional | _SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node  
+
+#### **group.create.snap**
+Creates a snapshot that means the current "state" is captured. The "state" includes the playback state and for each group members urlHostname, port, sonosName, volume, mutestate.  That data can be directly used in group.restore.snapshot. 
+
+|||||                            
+:--- |:-------  |:--------------------------  |:--
+in   |playerName|string - optional | _SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+out  |payload   |object | the saved data
+out  |payload.isPlaying | boolean | group playback state
+out  |paylaod.members   | array of object| each member data, first member is coordinator in group
+out  |payload.members[*].urlHostname | string | the urlHostname such as 192.168.178.37
+out  |payload.members[*].port        | string | such as 1400 (default)
+out  |payload.members[*].sonosName   | string | such as kitchen
+out  |payload.members[*].volume      | string | such as 30
+out  |payload.members[*].mutestate   | string | on\|off
 
 #### **group.get.actions**
 Gets the available actions of the currently played content.  
 
 |||||                            
-:--- |:-------  |:--------------------------  |:--                          |
+:--- |:-------  |:--------------------------  |:--                          
+in   |playerName|string - optional | _SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 out  |payload   |string, comma separated list | such as Set, Play, .. Valid list items see chapter values.
 
 #### **group.get.playbackstate**
