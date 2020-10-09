@@ -1,4 +1,4 @@
-There are 5 major command categories:
+There are 3 major command categories:
 
 * Group: commands are always redirected to the _coordinator_. This means that all other player in this group are impacted as they "follow" the _coordinator_.
 
