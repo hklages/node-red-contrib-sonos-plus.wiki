@@ -249,6 +249,22 @@ Save the content of the queue to a SONOS playlists.
 in   |payload   |string            |new playlist name
 in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 
+#### **group.seek**
+Moves forward in current song to specified absolut position - only if content allows this such as tracks in queue.
+
+|||||                            
+:--- |:-------  |:---------        |:---
+in   |payload   |string            |new position in format hh:mm:ss
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+
+#### **group.seek.delta**
+Moves forward in current song to specified position relative to current position - only if content allows this such as tracks in queue.
+
+|||||                            
+:--- |:-------  |:---------        |:---
+in   |payload   |string            |new position in format +hh:mm:ss or -hh:mm:ss (back)
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+
 #### **group.set.crossfade group.set.mutestate group.set.volume/**
 Sets current group parameter for these items.  
 
@@ -274,6 +290,12 @@ Sets the new sleeptimer for this group.
 in   |playerName|string             |new sleep timer in format h:mm:ss
 in   |playerName|string - optional  |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 
+#### **group.toggle.playback**
+Toggles the current playback state - stop to play and play to stop.   
+
+|||||                            
+:--- |:-------  |:----------------  |:---
+in   |playerName|string - optional  |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 
 #### **household.create.group**
 Creates a new group based on payload.
