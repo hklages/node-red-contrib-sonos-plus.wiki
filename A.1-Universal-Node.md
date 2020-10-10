@@ -306,6 +306,7 @@ in  |payload  |string       |comma separated list of _SONOS player names_. First
 
 #### **household.create.stereopair**
 Creates a new stereopair of players - one for left one for right channel. Config node defines the right player.
+left player gets hidden.
 
 |||||                                                      
 :--- |:-------  |:--------- |:---
@@ -351,6 +352,35 @@ in   |payload   |string     |SONOS playlist name, case sensitive. It can be look
 #### **household.separate.group**
 All players become standalone players      
 
+#### **household.seperate.stereopair**
+Separates a stereopair of players. (????? Is it necessary to send to right or left? ) 
+
+#### **household.test.player**
+Tests whether a player is available. The player in config node should be different to the checked player!
+
+|||||                            
+:--- |:-------  |:--------- |:---         
+in   |payload   |string     |_SONOS playlist name_ to be checked.    
+
+#### **joiner.play.notification**
+Plays a notification on a joiner (only on that joiner - not on other members of the group) and then rejoins the group again. 
+
+|||||                            
+:--- |:-------  |:---------                   |:---
+in   |payload   |object                       |content and metadata {uri: string , metaData: string , queue: boolean }  
+in   |volume    |string/number - optional     |new volume for playing the notification 
+in   |sameVolume|boolean - optional           |shall all players play the message at the specified volume (true is default)
+in   |duration  |string - optional            |duration in format hh:mm:ss, default is that program calculates the duration
+in   |playerName|string - optional            |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+
+#### **player.adjust.volume**
+Adjusts the player volume - base is current volume.
+
+|||||                            
+:--- |:-------  |:--------- |:---         
+in   |payload   |number/string     |corresponding value + (increase), - (decrease)
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+
 #### **player.become.standalone**
 Become standalone player and leaves any group.
 
@@ -365,6 +395,21 @@ Outputs the corresponding value.
 :--- |:-------  |:--------- |:---
 in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node    
 out  |payload   |number     |corresponding value  
+
+#### **player.get.properties**
+Outputs the player properties.
+
+|||||                            
+:--- |:-------  |:--------- |:---         
+in   |playerName |string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+out  |payload   |object     | see below
+out  |payload.playerName | string | _SONOS player name_ such "kitchen"
+out  |payload.uuid       | string | player uuid such as "RINCON_949F3EC13B9901400"
+out  |payload.serialNum  | string | serial numbers such as "94-9F-3E-C1-3B-99:8"
+out  |payload.MACAddress | string | mac address such as "94:9F:3E:C1:3B:99"
+out  |payload.friendlyName | string | friendly name such as "192.168.178.36 - Sonos Beam"
+out  |payload.modelName  | string | model name such as ""Sonos Beam
+and more!
 
 #### **player.get.queue**
 Outputs array of queue items of the specified player. Each item is an object -see group.get.queue
@@ -414,6 +459,7 @@ Sets the device to the paylaod value.
 :--- |:-------  |:--------- |:---         
 in   |payload   |number/string     |corresponding value
 in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+
 ------------------------
 
 ### Excel file with details
