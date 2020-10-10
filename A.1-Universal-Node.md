@@ -154,11 +154,11 @@ in   |playerName|string - optional |_SONOS player name_ being shown in the app, 
 
 
 #### **group.play.export**
-Plays the content provided in payload on all players. The volume may be specified, also duration. 
+Plays the content provided in payload on all players. Payload should be exported in node My Sonos. 
 
 |||||                            
 :--- |:-------  |:---------                   |:---
-in   |payload   |string                       |uri - content to be played as notification  
+in   |payload   |object                       |object properties see node My Sonos, mysonos.export.item 
 in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 
 #### **group.play.notification**
@@ -189,6 +189,23 @@ Plays the data based on the created snapshot - see group.create.snap
 in  |payload    |object            |the saved data - see group.create.snap
 in  |playerName |string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 
+
+#### **group.play.streamhttp**
+Plays the content provided in payload on all players.
+
+|||||                            
+:--- |:-------  |:---------        |:---
+in   |payload   |string            |must be a valid http stream address for a station/stream/radio such as http://www.fritz.de/live.m3u 
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+
+#### **group.play.streamhttp**
+Plays the content provided in payload on all players.
+
+|||||                            
+:--- |:-------  |:---------        |:---
+in   |payload   |string            |must be a valid http stream address for a station/stream/radio such as http://www.fritz.de/live.m3u 
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+
 #### **group.play.track**
 Starts playing from queue with the specified track. Play must not be empty. 
 
@@ -207,6 +224,23 @@ Adds the given uri to the end of the queue.
 in   |payload   |string                       |uri
 in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 
+#### **group.queue.urispotify**
+Adds the given valid Spotify uri to the end of the queue. Recommendation is to use My Sonos instead. Uri can by playlist, album, track, ...
+
+|||||                            
+:--- |:-------  |:---------                   |:---
+in   |payload   |string                       | spotifiy uri such as spotify:album:1TSZDcvlPtAnekTaItI3qO
+in   |playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+
+#### **group.remove.tracks**
+Removes the specified tracks from the queue. 
+
+|||||                            
+:--- |:-------      |:---------     |:---
+in   |payload       |number/string  | start position of tracks to be removed
+in   |numberOfTracks| number/string - optional |number of tracks, default is 1
+in   |playerName    |string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+ 
 #### **group.save.queue**
 Save the content of the queue to a SONOS playlists. 
 
