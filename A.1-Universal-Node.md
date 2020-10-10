@@ -476,7 +476,8 @@ _coordinator_        |In every group (also when stand alone) there is exactly on
 _joiner_             |All non-coordinator in a group. There are none in a group with 1 player (stand alone player)
 _stereopair_         | Two players bind together - each for left/right channel. They act as one player (the other one is hidden)
 uri                  |
-uuid                 |
+UUID                 |
+UDN                  |
 
 --------------
 
