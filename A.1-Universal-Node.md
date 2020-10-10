@@ -304,19 +304,42 @@ Creates a new group based on payload.
 :--- |:-------  |:--------- |:---
 in  |payload  |string       |comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.
 
+#### **household.create.stereopair**
+Creates a new stereopair of players - one for left one for right channel. Config node defines the right player.
+
+|||||                                                      
+:--- |:-------  |:--------- |:---
+in  |payload         |string  |left player name
+in  |playerNameRight | string - optional | defines the right player name and overrides the given config node. 
+
 #### **household.get.groups**
 Outputs an array of groups. Each groups is an array of players. The coordinator is the first element (index 0). 
 Invisible members are not shown.
 
 |||||                                                      
 :--- |:-------  |:--------- |:---
-out  |payload                 |string |all groups with all members (object)
-out  |payload[][].urlHostname |string |ip address such as 192.168.178.37 
-out  |payload[][].urlPort     |string |port such as 1400 
-out  |payload[][].baseUrl     |string |baseUrl such as http://192.168.178.37:1400 
-out  |payload[][].uuid        |string |uuid such as RINCON_xxxxxx
-out  |payload[][].sonosName   |string |_SONOS player name_ suchs as kitchen
+out  |payload                 |array of array of objects |all groups with all members (object)
+out  |payload[].urlHostname |string |ip address such as 192.168.178.37 
+out  |payload[].urlPort     |string |port such as 1400 
+out  |payload[].baseUrl     |string |baseUrl such as http://192.168.178.37:1400 
+out  |payload[].uuid        |string |uuid such as RINCON_xxxxxx
+out  |payload[].sonosName   |string |_SONOS player name_ suchs as kitchen
 
+#### **household.get.sonosplaylists**
+Outputs an array of all available SONOS playlists. Each item is an object. 
+
+|||||                                                      
+:--- |:-------  |:--------- |:---
+out  |payload                 |Object |all groups with all members (object)
+out  |payload[].albumArt        |string                       |uri to albumArt  
+out  |payload[].title           |string                       |playlist title 
+out  |payload[].uri             |string                       |uri
+out  |payload[].metadata        |string                       |metadata (not used)
+out  |payload[].upnpClass       |string                       |upnp claus (not used)
+out  |payload[].artist          |string                       |playlist artist 
+out  |payload[].sid             |string                       |service id (not used)
+out  |payload[].radioId         |string                       |Tune in Radio id (not used)
+out  |payload[].processingType  |string                       |queue or stream
                                                         
 #### **household.remove.sonosplaylist**
 Removes the specified SONOS playlist 
