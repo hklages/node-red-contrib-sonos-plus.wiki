@@ -14,9 +14,9 @@
   * As command select 'group.play.tunein'
   * As state enter 's24896' - Done!
 
-<img src= https://user-images.githubusercontent.com/17273119/95671459-bfc10f80-0b97-11eb-8a36-bd637abf1420.png width="45%" height="45%"/> <img src=https://user-images.githubusercontent.com/17273119/95671467-d6fffd00-0b97-11eb-8651-e252a67f83d0.png width="45%" height="45%"/>)
+<img src= https://user-images.githubusercontent.com/17273119/95679838-b8205b80-0bd5-11eb-94ec-c0d43b1156c7.png width="34%" height="34%"/> <img src=https://user-images.githubusercontent.com/17273119/95679843-b9518880-0bd5-11eb-9e65-cf2714d5989b.png width="45%" height="45%"/>)
 
-Flow export: `[{"id":"40cef2c3.a9cf9c","type":"inject","z":"b2388fad.b774e","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":170,"y":120,"wires":[["86f159a4.aff2c8"]]},{"id":"86f159a4.aff2c8","type":"sonos-universal","z":"b2388fad.b774e","confignode":"a0512c56.201a","compatibilityMode":false,"command":"group.play.tunein","state":"s24896","stateType":"str","name":"","x":360,"y":120,"wires":[[]]},{"id":"a0512c56.201a","type":"sonos-config","z":"","name":"Kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
+Flow export: `[{"id":"6c6411b9.0804b","type":"inject","z":"978eb95a.7e19f8","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":180,"y":120,"wires":[["b86ed224.83d2c"]]},{"id":"b86ed224.83d2c","type":"sonos-universal","z":"978eb95a.7e19f8","confignode":"88e9fa70.4a53e8","compatibilityMode":false,"command":"group.play.tunein","state":"s24896","stateType":"str","name":"","x":370,"y":120,"wires":[[]]},{"id":"88e9fa70.4a53e8","type":"sonos-config","z":"","name":"kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
 
 ## Start Playing Songs from the SONOS Queue (must not be empty!)
 
@@ -27,7 +27,7 @@ Flow export: `[{"id":"40cef2c3.a9cf9c","type":"inject","z":"b2388fad.b774e","nam
   * Reuse the config node 'Kitchen' from above
   * As command select 'group.play.queue'
 
-Flow export: `[{"id":"6c4f999a.3ef0c8","type":"inject","z":"b2388fad.b774e","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":168,"y":200,"wires":[["f13a087a.8d5e08"]]},{"id":"f13a087a.8d5e08","type":"sonos-universal","z":"b2388fad.b774e","confignode":"a0512c56.201a","compatibilityMode":false,"command":"group.play.queue","state":"s24896","stateType":"str","name":"","x":351,"y":200,"wires":[[]]},{"id":"a0512c56.201a","type":"sonos-config","z":"","name":"Kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
+Flow export: `[{"id":"99c2ca9b.f70388","type":"inject","z":"978eb95a.7e19f8","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":181,"y":221,"wires":[["a4ba410a.87d84"]]},{"id":"a4ba410a.87d84","type":"sonos-universal","z":"978eb95a.7e19f8","confignode":"88e9fa70.4a53e8","compatibilityMode":false,"command":"group.play.queue","state":"s24896","stateType":"str","name":"","x":364,"y":221,"wires":[[]]},{"id":"88e9fa70.4a53e8","type":"sonos-config","z":"","name":"kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
 
 ## Play any item from My Sonos
 
@@ -43,9 +43,9 @@ Use the official SONOS app and add stations, albums, playlists, songs, ... to th
   * As command select mysonos.export.item
   * As state use 'KEXP' - the name of the My Sonos item, could be part of it
 
-<img src= https://user-images.githubusercontent.com/17273119/95671836-7ecafa00-0b9b-11eb-89da-b81ad8bc3742.png width="45%" height="45%"/>)
+<img src= https://user-images.githubusercontent.com/17273119/95679839-b8b8f200-0bd5-11eb-8d78-9043f57524a2.png width="40%" height="40%"/>  <img src=https://user-images.githubusercontent.com/17273119/95679840-b8b8f200-0bd5-11eb-8a7b-ceb3bfbd793f.png width="45%" height="45%"/>
 
-Flow export: `[{"id":"7a55ff53.293b2","type":"inject","z":"b2388fad.b774e","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":159,"y":277,"wires":[["88d28897.ac7238"]]},{"id":"b91db42a.91a3f8","type":"sonos-universal","z":"b2388fad.b774e","confignode":"a0512c56.201a","compatibilityMode":false,"command":"group.play.export","state":"s24896","stateType":"str","name":"","x":549,"y":277,"wires":[[]]},{"id":"88d28897.ac7238","type":"sonos-manage-mysonos","z":"b2388fad.b774e","confignode":"a0512c56.201a","compatibilityMode":false,"command":"mysonos.export.item","state":"KEXP","stateType":"str","name":"","x":339,"y":277,"wires":[["b91db42a.91a3f8"]]},{"id":"a0512c56.201a","type":"sonos-config","z":"","name":"Kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
+Flow export: `[{"id":"f367b.ef37b985","type":"inject","z":"978eb95a.7e19f8","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":180,"y":321,"wires":[["807a5104.6e8f9"]]},{"id":"182e34b.6e09dcb","type":"sonos-universal","z":"978eb95a.7e19f8","confignode":"88e9fa70.4a53e8","compatibilityMode":false,"command":"group.play.export","state":"","stateType":"str","name":"","x":570,"y":321,"wires":[[]]},{"id":"807a5104.6e8f9","type":"sonos-manage-mysonos","z":"978eb95a.7e19f8","confignode":"88e9fa70.4a53e8","compatibilityMode":false,"command":"mysonos.export.item","state":"KEXP","stateType":"str","name":"","x":360,"y":321,"wires":[["182e34b.6e09dcb"]]},{"id":"88e9fa70.4a53e8","type":"sonos-config","z":"","name":"kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
 
 ## Group 2 Player
 
@@ -59,6 +59,6 @@ Assuming you own 2 SONOS player and did create 2 config nodes named 'Kitchen' an
   * As command select household.create.group
   * As state use 'Küche,Wohnen'
 
-<img src= https://user-images.githubusercontent.com/17273119/95673606-6b735b00-0baa-11eb-8a27-86b0721e338b.png width="45%" height="45%"/>)
+<img src= https://user-images.githubusercontent.com/17273119/95679842-b8b8f200-0bd5-11eb-8545-27929b7e44b5.png width="45%" height="45%"/>)
 
-Flow export: `[{"id":"f264caf7.761918","type":"inject","z":"b2388fad.b774e","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":160,"y":378,"wires":[["9268c532.234ce8"]]},{"id":"9268c532.234ce8","type":"sonos-universal","z":"b2388fad.b774e","confignode":"a0512c56.201a","compatibilityMode":false,"command":"household.create.group","state":"Küche,Wohnzimmer","stateType":"str","name":"","x":370,"y":378,"wires":[[]]},{"id":"a0512c56.201a","type":"sonos-config","z":"","name":"Kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
+Flow export: `[{"id":"2d329f5a.67a8f","type":"inject","z":"978eb95a.7e19f8","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":181,"y":422,"wires":[["11c69f7a.0a4871"]]},{"id":"11c69f7a.0a4871","type":"sonos-universal","z":"978eb95a.7e19f8","confignode":"88e9fa70.4a53e8","compatibilityMode":false,"command":"household.create.group","state":"Küche,Wohnzimmer","stateType":"str","name":"","x":391,"y":422,"wires":[[]]},{"id":"88e9fa70.4a53e8","type":"sonos-config","z":"","name":"kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
