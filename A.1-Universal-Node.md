@@ -1,8 +1,8 @@
-# The Universal Node
+# Universal Node
 
 There are 3 major command categories:
 
-* Group: commands are always redirected to the _coordinator_. This means that all other player in this group are impacted as they "follow" the _coordinator_.
+* Group: commands are always redirected to the _coordinator_. This means that all other player in this group are impacted as they 'follow' the _coordinator_.
 
 * Player: commands are related to specific player, for instance volume, loudness, led, mute state and more. Sometimes it is required to be coordinator or a non-coodinator (= joiner) - therefore also these prefix exist.
 
@@ -16,7 +16,7 @@ There are 3 major command categories:
 
 2. using msg.playerName via the SONOS player name (e. g. kitchen, ...)
 
-## Commands
+## List of Commands
 
 Payload can be specified in node dialog field state or as msg.payload. msg.playerName is optional and will override the player specified in config node.
 
@@ -60,7 +60,7 @@ in|playerName|string - optional | _SONOS player name_ being shown in the app, e.
 
 #### **group.create.snap**
 
-Creates a snapshot that means the current "state" is captured. The "state" includes the group playback state and for each group member additional data. That data can be directly used in group.restore.snapshot.
+Creates a snapshot that means the current 'state' is captured. The 'state' includes the group playback state and for each group member additional data. That data can be directly used in group.restore.snapshot.
 
 |||||
 :--- |:-------  |:--------------------------  |:---
@@ -366,7 +366,7 @@ Outputs an array of all available SONOS playlists. Each item is an object.
 out  |payload  |Object |all groups with all members (object)
 out  |payload[].albumArt  |string  |uri to albumArt  
 out  |payload[].title  |string  |playlist title
-out  |payload[].uri |string  |URI 
+out  |payload[].uri |string  |URI
 out  |payload[].metadata  |string  |metadata (not used)
 out  |payload[].upnpClass |string  |upnp claus (not used)
 out  |payload[].artist |string  |playlist artist
@@ -448,12 +448,12 @@ Outputs the player properties.
 :--- |:-------  |:--------- |:---
 in|playerName |string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
 out  |payload|object  | see below
-out  |payload.playerName | string | _SONOS player name_ such "kitchen"
-out  |payload.uuid | string | player uuid such as "RINCON_949F3EC13B9901400"
-out  |payload.serialNum  | string | serial numbers such as "94-9F-3E-C1-3B-99:8"
-out  |payload.MACAddress | string | mac address such as "94:9F:3E:C1:3B:99"
-out  |payload.friendlyName | string | friendly name such as "192.168.178.36 - Sonos Beam"
-out  |payload.modelName  | string | model name such as ""Sonos Beam
+out  |payload.playerName | string | _SONOS player name_ such 'kitchen'
+out  |payload.uuid | string | player uuid such as 'RINCON_949F3EC13B9901400'
+out  |payload.serialNum  | string | serial numbers such as '94-9F-3E-C1-3B-99:8'
+out  |payload.MACAddress | string | mac address such as '94:9F:3E:C1:3B:99'
+out  |payload.friendlyName | string | friendly name such as '192.168.178.36 - Sonos Beam'
+out  |payload.modelName  | string | model name such as 'Sonos Beam
 and more!
 
 #### **player.get.queue**
@@ -525,8 +525,8 @@ _coordinator_  |In every group (also when stand alone) there is exactly one coor
 _joiner_ |All non-coordinator in a group. There are none in a group with 1 player (stand alone player)
 _stereopair_| Two players bind together - each for left/right channel. They act as one player (the other one is hidden)
 URI| A Uniform Resource Identifier (URI) is a string of characters that unambiguously identifies a particular resource. To guarantee uniformity, all URIs follow a predefined set of syntax rules, but also maintain extensibility through a separately defined hierarchical naming scheme (e.g. http://). <https://en.wikipedia.org/wiki/Uniform_Resource_Identifier>
-UUID  |
-UDN|
+UUID  | A universally unique identifier (UUID) is a 128-bit number used to identify information in computer systems such as 'RINCON_949F3EC13B9901400'
+UDN| Unique Device Name such as 'uuid:RINCON_949F3EC13B9901400' (uuid:\<UUID\>)
 
 ## Values (selection)
 

@@ -1,7 +1,11 @@
-### Understanding the examples
-To better understand the flows, here is some information about my current installation:<br/>
+# How To and Examples
 
-**Players**
+## Understanding the examples
+
+To better understand the flows, here is some information about my current installation:
+
+### Players
+
 | SONOS player name | config node name | type |
 | :---------------- | :--------------: | ---: |
 | Küche | coordinator | Play:5 |
@@ -11,26 +15,30 @@ To better understand the flows, here is some information about my current instal
 
 Usually, Küche, Wohnzimmer, Bad are grouped with coordinator is Küche. Variable is stand alone.
 
-The **music library** is hosted on a NAS system. 
+The **music library** is hosted on a NAS system.
 
-**My Sonos Playlists:**
+### My Sonos Playlists
+
 - Spotify: Daily Mix 2, GloomySunday
 - Amazon: Best of Prime Music, Neu in Prime Music
 - Napster: 20 Jahre Napster
 - Music Library: MLAdele, ML10CC
-- Sonos: SonosDido, SonosMix<br/>
+- Sonos: SonosDido, SonosMix
 
-**My Sonos Stations:**
+### My Sonos Stations
+
 - TuneIn: Radio Arabella, B5, Bayern 3, hr 3, NDR 2, NonStopOldies, SWR3
 - Amazon: Best of Lovesongs, Pop-Hits, Entspannter Pop, Gute-Laune-Pop
 - Radioplayer: 1A Fitness Hits
 
-**My Sonos Album**
+### My Sonos Album
+
 - Spotify: Daily Mix, Adele
 - Amazon: Thriller, HERZ KRAFT WERKE
 - Music library: Diamond Life
 
-**My Sonos Tracks**
+### My Sonos Tracks
+
 - Spotify: Angi
 - Napster: Dust in the Wind
 - Amazon: Blowin' in the Wind
@@ -38,28 +46,36 @@ The **music library** is hosted on a NAS system.
 ## Examples
 
 ### Example 1
+
 Play a radio station output the title, artist. The station is selected from My Sonos via a search string in msg.topic.
 
 ### Example 2
-Play a playlist. The playlist is selected from My Sonos via a search string in msg.topic. 
+
+Play a playlist. The playlist is selected from My Sonos via a search string in msg.topic.
 
 ### Example 3
-The queue is being flushed, a new playlist is added. The SONOS queue is being activated. 
+
+The queue is being flushed, a new playlist is added. The SONOS queue is being activated.
 
 ### Example 4
-Activate Line in on specific players. 
+
+Activate Line in on specific players.
 
 ### Example 5
+
 Flushes the queue, selects a Music Library playlist by a search string, queues these songs and activates the SONOS queue.
 
 ### Example 6
-Set quietly a station to be played in the morning via players' buttons. 
+
+Set quietly a station to be played in the morning via players' buttons.
 
 ### Example 7
+
 Starts playing a radio station on the coordinator and adds another player to that group.
 
 ### Example 8
-Saves the current queue, creates a snapshot and stops playing. You can now play podcast, notification. 
+
+Saves the current queue, creates a snapshot and stops playing. You can now play podcast, notification.
 The second flow restores the previous state (content, queue, playing, ...).
 
 ![complex](https://user-images.githubusercontent.com/17273119/94993444-50449200-0591-11eb-82c0-42c9f0168110.png)
