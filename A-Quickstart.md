@@ -1,6 +1,6 @@
 # Quickstart
 
-## Play a TuneIn Radio Station
+## Play a TuneIn Radio Station ( simple test to verify installation)
 
 ![playtunein](https://user-images.githubusercontent.com/17273119/95672270-bb98f000-0b9f-11eb-9be3-a20cae859dba.png)
 
@@ -61,6 +61,6 @@ Assuming you own 2 SONOS player and did create 2 config nodes named 'Kitchen' an
   * As command select household.create.group
   * As state use 'Küche,Wohnen'
 
-![group](https://user-images.githubusercontent.com/17273119/95672020-812e5380-0b9d-11eb-902c-cf7752d262cc.png)
+![groupDialog](https://user-images.githubusercontent.com/17273119/95673606-6b735b00-0baa-11eb-8a27-86b0721e338b.png)
 
-Flow export: `[{"id":"f264caf7.761918","type":"inject","z":"b2388fad.b774e","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":160,"y":378,"wires":[["9268c532.234ce8"]]},{"id":"9268c532.234ce8","type":"sonos-universal","z":"b2388fad.b774e","confignode":"a0512c56.201a","compatibilityMode":false,"command":"household.create.group","state":"Küche,Wohnen","stateType":"str","name":"","x":370,"y":378,"wires":[[]]},{"id":"a0512c56.201a","type":"sonos-config","z":"","name":"Kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
+Flow export: `[{"id":"f264caf7.761918","type":"inject","z":"b2388fad.b774e","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":160,"y":378,"wires":[["9268c532.234ce8"]]},{"id":"9268c532.234ce8","type":"sonos-universal","z":"b2388fad.b774e","confignode":"a0512c56.201a","compatibilityMode":false,"command":"household.create.group","state":"Küche,Wohnzimmer","stateType":"str","name":"","x":370,"y":378,"wires":[[]]},{"id":"a0512c56.201a","type":"sonos-config","z":"","name":"Kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`

@@ -10,7 +10,7 @@ There are 3 major command categories:
 
 ![#FF0000](https://placehold.it/12/FF0000?text=+) Important: In node-red-contrib-sonos-plus **standalone player** are treated as a group (with size 1)! So you should use the group commands to control standalone player!
 
-![#FF0000](https://placehold.it/12/FF0000?text=+) Important: For all group and player commands there are 2 options to specify the group/player: **2. overrides 1.**
+![#FF0000](https://placehold.it/12/FF0000?text=+) Important: For all group and player commands there are 2 options to specify the group/player: **2. overrules 1.**
 
 1. using the config node via ip-address/port or serial number (default)
 
@@ -18,7 +18,7 @@ There are 3 major command categories:
 
 ## List of Commands
 
-Payload can be specified in node dialog field state or as msg.payload. msg.playerName is optional and will override the player specified in config node.
+Payload can be specified in node dialog field state or as msg.payload. msg.playerName is optional and overrules the player specified in config node.
 
 ### Coordinator
 
@@ -29,7 +29,7 @@ Delegates coordinator role to another player in that group.
 |||||
 :--- |:-------  |:--------- |:--
 in|payload|string  |_Sonos player name_ of new _coordinator_
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node, must be a coordinator here!
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node, must be a coordinator here!
 
 ### Group
 
@@ -40,7 +40,7 @@ Adjusts (plus/minus) the average group volume. What is group volume: [Groupvolum
 |||||
 :--- |:-------  |:--------------------------  |:---
 in|payload|number/string, -100 ... +100 | volume adjustment - based on the last volume snapshot
-in|playerName|string - optional | _SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node  
+in|playerName|string - optional | _SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node  
 
 #### **group.clear.queue**
 
@@ -48,7 +48,7 @@ Removes all entries from the queue that means queue is now empty and has to be r
 
 |||||
 :--- |:-------  |:--------------------------  |:---
-in|playerName|string - optional | _SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node  
+in|playerName|string - optional | _SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node  
 
 #### **group.create.volumesnap**
 
@@ -56,7 +56,7 @@ Creates a new group volume snapshot. That is being used in group.adjust.volume. 
 
 |||||
 :--- |:-------  |:--------------------------  |:---
-in|playerName|string - optional | _SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node  
+in|playerName|string - optional | _SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node  
 
 #### **group.create.snap**
 
@@ -64,7 +64,7 @@ Creates a snapshot that means the current 'state' is captured. The 'state' inclu
 
 |||||
 :--- |:-------  |:--------------------------  |:---
-in|playerName  |string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName  |string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 out  |payload  |object|the saved data (snap)
 out  |payload.playbackstate  |string |group playback state
 out  |payload.wasPlaying  |boolean|true\|false
@@ -87,7 +87,7 @@ Gets the available actions of the currently played content.
 
 |||||
 :--- |:-------  |:--------------------------  |:---  
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 out  |payload|string, comma separated list |such as Set, Play, .. Valid list items see chapter values.
 
 #### **group.get.crossfade group.get.mutestate group.get.volume/**
@@ -96,7 +96,7 @@ Gets current group states for these items.
 
 |||||
 :--- |:-------  |:--------------------------  |:---
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 out  |payload|string  |all are on/off, volume 0 ... 100
 
 #### **group.get.playbackstate**
@@ -105,7 +105,7 @@ Outputs current group playback state.
 
 |||||
 :--- |:-------  |:--------------------------  |:---
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 out  |payload|string  |such as Play, Stop, ... Valid values see chapter values.
 
 #### **group.get.queue**
@@ -114,7 +114,7 @@ Outputs an array of queue items. Each item is an object.
 
 |||||
 :--- |:-------  |:--------------------------  |:---
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 out  |payload|array of objects |queue items
 out  |payload[].id| string | id  
 out  |payload[].parentID| string | parent id
@@ -130,7 +130,7 @@ Outputs the sleeptimer for this group.
 
 |||||
 :--- |:-------  |:----------------  |:---
-in|playerName|string - optional  |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional  |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 out  |payload|string | the time in format h:mm:ss
 
 #### **group.get.state**
@@ -139,7 +139,7 @@ Outputs current group state (multiple data)
 
 |||||
 :--- |:-----------------------|:--------------------------  |:---
-in|playerName  |string - optional|_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName  |string - optional|_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 out  |payload.playbackstate|string, special values |valid values see chapter values  
 out  |payload.coordinatorName |string  |SONOS player name of coordinator
 out  |payload.volume |string  0... 100 |group volume (average of all player volumes)  
@@ -155,7 +155,7 @@ Outputs data related to the currently played content.
 
 |||||
 :--- |:-----------------------|:--------------------------  |:---
-in|playerName  |string - optional|_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName  |string - optional|_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 out  |payload.trackData |object  |data related to the track: title, album, ...  
 out  |payload.mediaData |object  |data related to media: CurrentURI, CurrentURIMetaData, ...
 out  |payload.positionData |object  |additional data: TrackURI, TrackDuration, RelTime, ...  
@@ -171,7 +171,7 @@ Executes the just this action on the coordinator - all player in group follow th
 
 |||||
 :--- |:-------  |:--------- |:---
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 #### **group.play.export**
 
@@ -180,7 +180,7 @@ Plays the content provided in payload on all players. Payload should be exported
 |||||
 :--- |:-------  |:--------- |:---
 in|payload|object  |object properties see node My Sonos, mysonos.export.item
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 #### **group.play.notification**
 
@@ -192,7 +192,7 @@ in|payload|object  |content and metadata {uri: string , metaData: string , queue
 in|volume |string/number - optional  |new volume for playing the notification
 in|sameVolume|boolean - optional  |shall all players play the message at the specified volume (true is default)
 in|duration  |string - optional|duration in format hh:mm:ss, default is that program calculates the duration
-in|playerName|string - optional|_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional|_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 #### **group.play.queue**
 
@@ -200,7 +200,7 @@ Starts playing the tracks in the queue. Queue must not be empty. The volume will
 
 |||||
 :--- |:-------  |:--------- |:---
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 in|volume |string/number - optional  |new volume
 in|sameVolume|boolean - optional  |shall all players change to specified volume. Default is true
 
@@ -211,7 +211,7 @@ Plays the data based on the created snapshot - see group.create.snap
 |||||
 :--- |:-------  |:-----------------|:---
 in  |payload |object|the saved data - see group.create.snap
-in  |playerName |string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in  |playerName |string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 #### **group.play.streamhttp**
 
@@ -220,7 +220,7 @@ Plays the content provided in payload on all players.
 |||||
 :--- |:-------  |:---------  |:---
 in|payload|string|must be a valid http stream address for a station/stream/radio such as <http://www.fritz.de/live.m3u>
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 #### **group.play.track**
 
@@ -229,7 +229,7 @@ Starts playing from queue with the specified track. Play must not be empty.
 |||||
 :--- |:-------  |:--------- |:---
 in|payload|string  |position in queue
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 in|volume |string/number - optional  |new volume
 in|sameVolume|boolean - optional  |shall all players change to specified volume. Default is true
 
@@ -240,7 +240,7 @@ Adds the given uri to the end of the queue.
 |||||
 :--- |:-------  |:--------- |:---
 in|payload|string  |uri
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 #### **group.queue.urispotify**
 
@@ -249,7 +249,7 @@ Adds the given valid Spotify uri to the end of the queue. Recommendation is to u
 |||||
 :--- |:-------  |:--------- |:---
 in|payload|string  | spotifiy uri such as spotify:album:1TSZDcvlPtAnekTaItI3qO
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 #### **group.remove.tracks**
 
@@ -259,7 +259,7 @@ Removes the specified tracks from the queue.
 :--- |:-------|:---------  |:---
 in|payload |number/string  | start position of tracks to be removed
 in|numberOfTracks| number/string - optional |number of tracks, default is 1
-in|playerName |string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName |string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 #### **group.save.queue**
 
@@ -268,7 +268,7 @@ Save the content of the queue to a SONOS playlists.
 |||||
 :--- |:-------  |:---------  |:---
 in|payload|string|new playlist name
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 #### **group.seek**
 
@@ -277,7 +277,7 @@ Moves forward in current song to specified absolut position - only if content al
 |||||
 :--- |:-------  |:---------  |:---
 in|payload|string|new position in format hh:mm:ss
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 #### **group.seek.delta**
 
@@ -286,7 +286,7 @@ Moves forward in current song to specified position relative to current position
 |||||
 :--- |:-------  |:---------  |:---
 in|payload|string|new position in format +hh:mm:ss or -hh:mm:ss (back)
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 #### **group.set.crossfade group.set.mutestate group.set.volume/**
 
@@ -295,7 +295,7 @@ Sets current group parameter for these items.
 |||||
 :--- |:-------  |:-----------------|:---
 in|payload|string|all are on/off, volume 0 ... 100
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 #### **group.set.queuemode**
 
@@ -304,7 +304,7 @@ Sets current group queue mode. There is no explicit get - you can see use group.
 |||||
 :--- |:-------  |:-----------------|:---
 in|payload|string| qeueu mode such as SHUFFLE - more see chapter Values
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 #### **group.set.sleeptimer**
 
@@ -313,7 +313,7 @@ Sets the new sleeptimer for this group.
 |||||
 :--- |:-------  |:----------------  |:---
 in|playerName|string |new sleep timer in format h:mm:ss
-in|playerName|string - optional  |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional  |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 #### **group.toggle.playback**
 
@@ -321,7 +321,7 @@ Toggles the current playback state - stop to play and play to stop.
 
 |||||
 :--- |:-------  |:----------------  |:---
-in|playerName|string - optional  |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional  |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 ### Household commands
 
@@ -341,7 +341,7 @@ left player gets hidden.
 |||||  
 :--- |:-------  |:--------- |:---
 in  |payload|string  |left player name
-in  |playerNameRight | string - optional | defines the right player name and overrides the given config node.
+in  |playerNameRight | string - optional | defines the right player name and overrules the given config node.
 
 #### **household.get.groups**
 
@@ -410,7 +410,7 @@ in|payload|object  |content and metadata {uri: string , metaData: string , queue
 in|volume |string/number - optional  |new volume for playing the notification
 in|sameVolume|boolean - optional  |shall all players play the message at the specified volume (true is default)
 in|duration  |string - optional|duration in format hh:mm:ss, default is that program calculates the duration
-in|playerName|string - optional|_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional|_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 ### Player Commands
 
@@ -421,7 +421,7 @@ Adjusts the player volume - base is current volume.
 |||||
 :--- |:-------  |:--------- |:---
 in|payload|number/string  |corresponding value + (increase), - (decrease)
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 #### **player.become.standalone**
 
@@ -429,7 +429,7 @@ Become standalone player and leaves any group.
 
 |||||
 :--- |:-------  |:---------  |:---
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 #### **player.get.bass player.get.volume player.get.subgain player.get.treble**
 
@@ -437,7 +437,7 @@ Outputs the corresponding value.
 
 |||||
 :--- |:-------  |:--------- |:---
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 out  |payload|number  |corresponding value  
 
 #### **player.get.properties**
@@ -446,7 +446,7 @@ Outputs the player properties.
 
 |||||
 :--- |:-------  |:--------- |:---
-in|playerName |string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName |string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 out  |payload|object  | see below
 out  |payload.playerName | string | _SONOS player name_ such 'kitchen'
 out  |payload.uuid | string | player uuid such as 'RINCON_949F3EC13B9901400'
@@ -466,7 +466,7 @@ Outputs the corresponding value.
 
 |||||
 :--- |:-------  |:--------- |:---
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node  
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node  
 out  |payload|string  |on\|off  
 
 #### **player.get.role**
@@ -475,7 +475,7 @@ Outputs the current role of the player.
 
 |||||
 :--- |:-------  |:--------- |:---
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node  
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node  
 out  |payload|string  | standalone \| joiner \| coordinator  
 out  |playerName|string  |_SONOS player name_
 
@@ -492,7 +492,7 @@ Set the device status the given payload.
 |||||
 :--- |:-------  |:--------- |:---
 in|payload|string  |on\|off
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 #### **player.play.avtransport**
 
@@ -501,7 +501,7 @@ Special command to set the AVTransport state. It can be used to switch to line i
 |||||
 :--- |:-------  |:---------  |:---
 in|payload|string  |new avTransport state such as: x-rincon-stream:RINCON_5CAAFD00223601400 (last digits: mac + 0 + port)
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 #### **player.set.bass player.set.volume player.set.subgain player.set.treble**
 
@@ -510,7 +510,7 @@ Sets the device to the paylaod value.
 |||||
 :--- |:-------  |:--------- |:---
 in|payload|number/string  |corresponding value
-in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrides player given in config node
+in|playerName|string - optional |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
 
 ------------------------
 
