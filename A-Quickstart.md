@@ -14,9 +14,7 @@
   * As command select 'group.play.tunein'
   * As state enter 's24896' - Done!
 
-![confignode](https://user-images.githubusercontent.com/17273119/95671459-bfc10f80-0b97-11eb-8a36-bd637abf1420.png)
-
-![universalnode](https://user-images.githubusercontent.com/17273119/95671467-d6fffd00-0b97-11eb-8651-e252a67f83d0.png)
+<img src=https://user-images.githubusercontent.com/17273119/95671459-bfc10f80-0b97-11eb-8a36-bd637abf1420.png width="50%" height="50%"/> <img src=https://user-images.githubusercontent.com/17273119/95671467-d6fffd00-0b97-11eb-8651-e252a67f83d0.png width="50%" height="50%"/>)
 
 Flow export: `[{"id":"40cef2c3.a9cf9c","type":"inject","z":"b2388fad.b774e","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":170,"y":120,"wires":[["86f159a4.aff2c8"]]},{"id":"86f159a4.aff2c8","type":"sonos-universal","z":"b2388fad.b774e","confignode":"a0512c56.201a","compatibilityMode":false,"command":"group.play.tunein","state":"s24896","stateType":"str","name":"","x":360,"y":120,"wires":[[]]},{"id":"a0512c56.201a","type":"sonos-config","z":"","name":"Kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
 
