@@ -7,7 +7,7 @@ Official [user guide](https://www.sonos.com/support/en/sonos-user-guide/index.ht
 **SONOS player** (Play One, Play:1, Play:3, Play:5, Playbase, Playbar, Beam, ...)  may either play  
 
 * Continuously from a **stream** usually a station (also named radio, radio station, station)
-* Track by track (also named songs) from the **_SonosQueue_** (an ordered list of tracks).
+* Track by track (also named songs) from the **_SONOS-Queue_** (an ordered list of tracks).
 * Content via **line-in / TV line in** at some players (Play:5, playbar, ...)
 
 Sources for the first two types are:
@@ -22,27 +22,27 @@ A stream is typically chosen from TuneIn or Amazon, etc but you can also provide
 
 **TuneIn radio id** is the radio identifier. It usually looks like "s24896" - leading "s" and digits.
 
-### THE _SonosQueue_
+### THE _SONOS-Queue_
 
-The _SonosQueue_ can be filled by queuing (adding/inserting) tracks from a playlist, album or even by inserting tracks step by step. Only a non-empty _SonosQueue_ can be activated (that starts playing). There are several operating modes, for instance, normal and shuffle. Shuffle will reorder the tracks in the queue in random order. There are commands to flush the queue, reorder the sequence, delete ranges, play a track at a specific position, save as playlist, ...
+The _SONOS-Queue_ can be filled by queuing (adding/inserting) tracks from a playlist, album or even by inserting tracks step by step. Only a non-empty _SONOS-Queue_ can be activated (that starts playing). There are several operating modes, for instance, normal and shuffle. Shuffle will reorder the tracks in the queue in random order. There are commands to flush the queue, reorder the sequence, delete ranges, play a track at a specific position, save as playlist, ...
 
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) Playlists
 
 There are different types of playlists:
 
-* **_SonosPlaylist_s** can easily be created, modified, stored, renamed, deleted, tracks reordered or replaced with the SONOS APP (e. g. save current queue). _SonosPlaylist_s are stored within the SONOS system. Their file name is something like `file:///jffs/settings/savedqueues.rsq#28`
+* **_SONOS-Playlist_s** can easily be created, modified, stored, renamed, deleted, tracks reordered or replaced with the SONOS APP (e. g. save current queue). _SONOS-Playlist_s are stored within the SONOS system. Their file name is something like `file:///jffs/settings/savedqueues.rsq#28`
 * Playlists from other music services. These can not be modified in the SONOS App. Some services provide their own tools to create and modify playlists.
 * Playlists from a music library.
 
-Hint: Don't mix up _SonosPlaylist_s with the _SonosQueue_.
-Hint: Don't mix up _SonosPlaylist_s with My Sonos.  
+Hint: Don't mix up _SONOS-Playlist_s with the _SONOS-Queue_.
+Hint: Don't mix up _SONOS-Playlist_s with My Sonos.  
 
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) MY SONOS
 
 > My Sonos is great for those things you love listening to all the time. Adding your favorites to My Sonos makes them much more accessible, requiring just a quick tap in the bottom left of the app. Once added, there is no need to search for them or open your chosen music streaming service to find them. It works for playlists, tracks, radio stations, bands, and artists.
 
 * Stations: Usually from TuneIn but also from Music Services
-* Playlists: _SonosPlaylist_, created by yourself but also predefined from music services, libraries
+* Playlists: _SONOS-Playlist_, created by yourself but also predefined from music services, libraries
 * Album: From music services or music libraries
 * Tracks: From music services or music libraries
 * My Radio Stations from TuneIn - this category can not be accessed so far (no uri). It is recommended to add a TuneIn Radio Station to "Stations" (see the second item) instead.

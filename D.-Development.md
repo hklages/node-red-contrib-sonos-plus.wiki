@@ -8,7 +8,7 @@ Player may be identified by
 - ip address - you can define in your local network
 - serial number (build from mac address).  
 - mac address
-- UUID (build from mac address and port with leading 0)
+- _UUID_ (build from mac address and port with leading 0)
 - the packagen config name (which points to IP adress or serial number)
 
 SONOS player name | Bad                      | Wohnzimmer               | Küche
@@ -17,7 +17,7 @@ config nam        | bath                     | living                   | kitche
 ip address        | 192.168.178.35           | 192.168.178.36           | 192.168.178.37
 serial number     | 00-0E-58-FE-3A-EA:5      | 94-9F-3E-C1-3B-99:8      | 5C-AA-FD-00-22-36:1
 mac address       | 00:0E:58:FE:3A:EA        | 94:9F:3E:C1:3B:99        | 5C:AA:FD:00:22:36
-uuid              | RINCON_000E58FE3AEA01400 | RINCON_949F3EC13B9901400 | RINCON_5CAAFD00223601400
+_UUID_              | RINCON_000E58FE3AEA01400 | RINCON_949F3EC13B9901400 | RINCON_5CAAFD00223601400
 type              | Play:3                   | Beam                     | Play:5
 
 There is one more player named  "Erker" (config name Wintergarden) - but that one is usually off.
@@ -29,7 +29,7 @@ The so-called baseUrl is built from ip-address and port: <http://192.168.178.37:
 CurrntURI is usually set via SetAVTransportURI.
 Type         | CurrentUri
 :----------  | :------------------------------
-_SonosQueue_  | x-rincon-queue:${uuid}#0
+_SONOS-Queue_  | x-rincon-queue:${uuid}#0
 TV           | x-sonos-htastream:${uuid}:spdif
 Line in      | x-rincon-stream:${UUID}
 stream       | x-sonosapi-radio:*
@@ -103,13 +103,13 @@ Caution: Part of the amazon string is masked with ***.
 
 ***
 
-## 3. _SonosQueue_: Insert a playlist, album, song and activate/play
+## 3. _SONOS-Queue_: Insert a playlist, album, song and activate/play
 
 ### Insert Playlist
 
-Using "My Sonos" - export.item and "Univeral" nodes play.export are the recommended ways to insert songs into the _SonosQueue_.
+Using "My Sonos" - export.item and "Univeral" nodes play.export are the recommended ways to insert songs into the _SONOS-Queue_.
 
-Music Library and _SonosPlaylist_ can be inserted without adding them to My Sonos.
+Music Library and _SONOS-Playlist_ can be inserted without adding them to My Sonos.
 
 #### Music Library (recommended to use My Sonos)
 
@@ -119,7 +119,7 @@ node-sonos: `queue`
 
 `x-file-cifs://nas2019/Multimedia/Music/MyMusic/Playlists/ML10CC.wpl`
 
-#### _SonosPlaylist_
+#### _SONOS-Playlist_
 
 n-r-c-s-p: Manage Queue `insert_sonos_playlist`
 
@@ -127,7 +127,7 @@ node-sonos: `queue`
 
 `file:///jffs/settings/savedqueues.rsq#8`
 
-### Insert a Song/Album into _SonosQueue_
+### Insert a Song/Album into _SONOS-Queue_
 
 #### http
 

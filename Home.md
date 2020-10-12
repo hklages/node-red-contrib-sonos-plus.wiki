@@ -36,7 +36,7 @@ Further information about [Universal node](https://github.com/hklages/node-red-c
 # 2. Recommendations
 
 - Read the [SONOS Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/C.-SONOS-Concept) to understand:
-  - The difference between the _SonosQueue_ and stations.  
+  - The difference between the _SONOS-Queue_ and stations.  
   - The "My Sonos" favorites (stations, playlists, albums, songs)
 - Have a look at the [How To](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/B.-How-To-and-Examples) and the **Quickstart**
 - Assign a static IP address (at your router) to your SONOS player and use that in configuration nodes. 
@@ -60,7 +60,7 @@ Further information about [Universal node](https://github.com/hklages/node-red-c
 - 2020-02 COMPLETED Special commands like CROSSFADE, NIGHT, ...  
 - 2019-12 COMPLETED Spotify functionality
 - 2019-09 COMPLETED More queue handling, playlist handling
-- 2019-09 COMPLETED Insert SONOS, Music Library, and Amazon Prime standard playlist into _SonosQueue_, activate line-in, play notification. 
+- 2019-09 COMPLETED Insert SONOS, Music Library, and Amazon Prime standard playlist into _SONOS-Queue_, activate line-in, play notification. 
 - 2019-08 COMPLETED Update to the newest version of dependencies (node-sonos), use My_SONOS to select radio stations, use TuneIn Radio id to select radio stations, improve debugging, logging capabilities, fix join_group, leave_group and get group information
 
 # 4. Environment
