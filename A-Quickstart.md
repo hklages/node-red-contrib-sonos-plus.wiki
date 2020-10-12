@@ -9,7 +9,7 @@
   * edit field config node
     * Push the search button, wait and select your player
     * Recommended: enter the corresponding ip address in the ip field
-    * Give a speaking name to the config node - here 'Kitchen'
+    * Give a speaking name to the config node - here 'kitchen'
     * Add the config node (Add button)
   * As command select 'group.play.tunein'
   * As state enter 's24896' - Done!
@@ -24,7 +24,7 @@ Flow export: `[{"id":"6c6411b9.0804b","type":"inject","z":"978eb95a.7e19f8","nam
 
 * Wire an inject node together with universal node.
 * Open the universal node and
-  * Reuse the config node 'Kitchen' from above
+  * Reuse the config node 'kitchen' from above
   * As command select 'group.play.queue'
 
 Flow export: `[{"id":"99c2ca9b.f70388","type":"inject","z":"978eb95a.7e19f8","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":181,"y":221,"wires":[["a4ba410a.87d84"]]},{"id":"a4ba410a.87d84","type":"sonos-universal","z":"978eb95a.7e19f8","confignode":"88e9fa70.4a53e8","compatibilityMode":false,"command":"group.play.queue","state":"s24896","stateType":"str","name":"","x":364,"y":221,"wires":[[]]},{"id":"88e9fa70.4a53e8","type":"sonos-config","z":"","name":"kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
@@ -36,10 +36,10 @@ Flow export: `[{"id":"99c2ca9b.f70388","type":"inject","z":"978eb95a.7e19f8","na
 Use the official SONOS app and add stations, albums, playlists, songs, ... to the My Sonos tab (the one with the star). You can then use this node to select and play the  item - selection is by part of the title. Assuming that you added the station "KEXP" to My Sonos.
 
 * Wire an inject node together with my sonos and with universal node.
-* Open the universal node and reuse the config node 'Kitchen' from above
+* Open the universal node and reuse the config node 'kitchen' from above
   * As command select group.play.export
 * Open the mysonos node and
-  * Reuse the config node 'Kitchen' from above
+  * Reuse the config node 'kitchen' from above
   * As command select mysonos.export.item
   * As state use 'KEXP' - the name of the My Sonos item, could be part of it
 
@@ -51,11 +51,11 @@ Flow export: `[{"id":"f367b.ef37b985","type":"inject","z":"978eb95a.7e19f8","nam
 
 <img src= https://user-images.githubusercontent.com/17273119/95672266-ba67c300-0b9f-11eb-989d-774ecb356810.png width="45%" height="45%"/>)
 
-Assuming you own 2 SONOS player and did create 2 config nodes named 'Kitchen' and the SONOS player names (see SONOS app) are 'Küche', 'Wohnen'.
+Assuming you own 2 SONOS player and did create 2 config nodes named 'kitchen' / 'living' and the SONOS player names (see SONOS app) are 'Küche', 'Wohnenzimmer'.
 
 * Wire an inject node together with universal node.
 * Open the universal node and
-  * Reuse the config node 'Kitchen' from above
+  * Reuse the config node 'kitchen' from above
   * As command select household.create.group
   * As state use 'Küche,Wohnen'
 

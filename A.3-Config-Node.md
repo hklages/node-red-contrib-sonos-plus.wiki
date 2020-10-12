@@ -4,7 +4,7 @@
 
 The configuration node enables you to associate a label (the config node name) with a specific SONOS player in your local network. That makes it easier for you to reuse this SONOS player in Universal/My Sonos nodes.
 
-* Enter a name - such as 'Kitchen' for this config node (must field)
+* Enter a name - such as 'kitchen' for this config node (must field)
 * Push the search icon to get a list of all avaible SONOS player in your network
 * Select your player - the serial number will be taken over
 * Recommendation is to fill in the IP Address of that player. IP Address overrules the serial number.

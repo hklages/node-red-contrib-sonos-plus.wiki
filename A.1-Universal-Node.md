@@ -533,7 +533,7 @@ Outputs the device properties.
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 out  |payload         |object            | see below
-out  |.playerName     | string           | _SONOS-Playername_ such 'kitchen'
+out  |.playerName     | string           | _SONOS-Playername_ such 'Küche'
 out  |.uuid           | string           | player _UUID_ such as 'RINCON_949F3EC13B9901400'
 out  |.serialNum      | string           | serial numbers such as '94-9F-3E-C1-3B-99:8'
 out  |.MACAddress     | string           | mac address such as '94:9F:3E:C1:3B:99'
@@ -611,7 +611,7 @@ in   |playerName      |string-optional   |_SONOS-Playername_, overrules config n
 
 Text                |Meaning
 :------------------ |:------------------------------------------------------------------------------
-SONOS-Playername    |The SONOS player name being shown in the app, e. g. Kitchen
+SONOS-Playername    |The SONOS player name being shown in the app, e. g. Küche
 SONOS-Queue         |The one and only _SONOS-Queue_. Every SONOS player has one queue
 SONOS-Playlist      |A playlist, created inside the SONOS system. Is available on all player in household
 coordinator         |In every group (also when stand alone) there is exactly one coordinator

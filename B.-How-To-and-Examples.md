@@ -6,20 +6,20 @@ To better understand the flows, here is some information about my current instal
 
 ### Players
 
-SONOS player name | Bad                      | Wohnzimmer               | Küche
+_SONOS-Playername_ | Bad                      | Wohnzimmer               | Küche
 :---------------- | :----------------------  | :----------------------  | :------------------------
 config name       | bath                     | living                   | kitchen
 ip address        | 192.168.178.35           | 192.168.178.36           | 192.168.178.37
 serial number     | 00-0E-58-FE-3A-EA:5      | 94-9F-3E-C1-3B-99:8      | 5C-AA-FD-00-22-36:1
 mac address       | 00:0E:58:FE:3A:EA        | 94:9F:3E:C1:3B:99        | 5C:AA:FD:00:22:36
-uuid              | RINCON_000E58FE3AEA01400 | RINCON_949F3EC13B9901400 | RINCON_5CAAFD00223601400
+_UUID_            | RINCON_000E58FE3AEA01400 | RINCON_949F3EC13B9901400 | RINCON_5CAAFD00223601400
 type              | Play:3                   | Beam                     | Play:5
 
 Usually, Küche, Wohnzimmer, Bad are grouped and coordinator is Küche. 
 
 The **music library** is hosted on a NAS system.
 
-### My _SONOS-Playlist_s
+### My Sonos Playlists
 
 - Spotify: Daily Mix 2, GloomySunday
 - Amazon: Best of Prime Music, Neu in Prime Music

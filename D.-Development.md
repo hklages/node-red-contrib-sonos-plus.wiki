@@ -17,7 +17,7 @@ config nam        | bath                     | living                   | kitche
 ip address        | 192.168.178.35           | 192.168.178.36           | 192.168.178.37
 serial number     | 00-0E-58-FE-3A-EA:5      | 94-9F-3E-C1-3B-99:8      | 5C-AA-FD-00-22-36:1
 mac address       | 00:0E:58:FE:3A:EA        | 94:9F:3E:C1:3B:99        | 5C:AA:FD:00:22:36
-_UUID_              | RINCON_000E58FE3AEA01400 | RINCON_949F3EC13B9901400 | RINCON_5CAAFD00223601400
+_UUID_            | RINCON_000E58FE3AEA01400 | RINCON_949F3EC13B9901400 | RINCON_5CAAFD00223601400
 type              | Play:3                   | Beam                     | Play:5
 
 There is one more player named  "Erker" (config name Wintergarden) - but that one is usually off.
@@ -29,7 +29,7 @@ The so-called baseUrl is built from ip-address and port: <http://192.168.178.37:
 CurrntURI is usually set via SetAVTransportURI.
 Type         | CurrentUri
 :----------  | :------------------------------
-_SONOS-Queue_  | x-rincon-queue:${uuid}#0
+_SONOS-Queue_| x-rincon-queue:${uuid}#0
 TV           | x-sonos-htastream:${uuid}:spdif
 Line in      | x-rincon-stream:${UUID}
 stream       | x-sonosapi-radio:*
