@@ -1,12 +1,14 @@
 # Universal Node
 
+Version 4.1.4 2020-10-12
+
 There are 3 major command categories:
 
 **Group:** Grouped player act almost in the same way as a stand alone player. The coordinator - there is exactly one per group - leads the group. The content ist played on all players in sync. Most of the commands such as playback (stop/play/ etc) are only allowed on the coordinator and ignored (throw error message) on joiner (aka all non -coordinator in a group).
 
 Thats why in this package group commands are always and automatically beeing redirected to the _coordinator_.
 
-The coordinators SONOS queue act as the group SONOS queue. Group mute will mute all player in the group. Group volume is very special. 
+The coordinators SONOS queue act as the group SONOS queue. Group mute will mute all player in the group. Group volume is very special. [See Group Volume](#Group-Volume)
 
 ![#FF0000](https://placehold.it/12/FF0000?text=+) Important: In node-red-contrib-sonos-plus **standalone player** are treated as a group (with size 1)! So you should use the group commands to control standalone player!
 
@@ -56,7 +58,7 @@ in   |playerName      |string-optional   |_SONOS player name_, overrules config 
 
 #### **group.create.snap**
 
-Creates a snapshot of the current group. It includes the group playback state and for each group member additional data. That output can be directly used in group.restore.snapshot.
+Creates a snapshot of the given group. It includes the group playback state and for each group member additional data. That output can be directly used in group.restore.snapshot.
 
 |||||
 :--- |:-------------- |:---------------- |:---
@@ -69,7 +71,7 @@ out  |.wasPlaying     |boolean           |true\|false
 out  |.CurrentURI     |string            |URI - content
 out  |.CurrentURIMetadata|string         |URI meta data
 out  |.NrTracks       |string            |number of tracks
-out  |.Track          |number            |position in queue
+out  |.Track          |number            |position in SONOS queue
 out  |.TrackDuration  |string            |duration of current track in format hh:mm:ss
 out  |.RelTime        |string            |position in track in format hh:mm:ss
 out  |.members        |array of object   |each member data, first member is coordinator in group
@@ -79,9 +81,10 @@ out  |..[].sonosName  |string            |such as 'Küche'
 out  |..[].volume     |string            |in range 0 to 100 - only if requested
 out  |..[].mutestate  |string            |on\|off - only if requested
 
+
 #### **group.create.volumesnap**
 
-Creates a new group volume snapshot. That is being used in group.adjust/set.volume. What is group volume: [Groupvolume](https://community.webcore.co/t/sonos-group-volume-control/14341)
+Creates a new group volume snapshot. That is being used in group.adjust/set.volume. [See Group Volume](#Group-Volume)
 
 |||||
 :--- |:-------------- |:---------------- |:---
@@ -89,16 +92,16 @@ in   |playerName      |string-optional   |_SONOS player name_, overrules config 
 
 #### **group.get.actions**
 
-Outputs available actions of the currently played content.  
+Outputs available actions of the currently played content.
 
 |||||
 :--- |:-------------- |:---------------  |:---  
 in   |playerName      |string-optional   |_SONOS player name_, overrules config node player
-out  |payload         |string, csv list  |such as Set, Play, .. Valid list items see chapter values.
+out  |payload         |string, csv list  |such as Set, Play, .. [See Values](#Values)
 
 #### **group.get.crossfade group.get.mutestate
 
-Outputs group states for crossfade / mute state.  
+Outputs crossfade / mute state.  
 
 |||||
 :--- |:-------------- |:---------------- |:---
@@ -107,7 +110,7 @@ out  |payload         |string            |on\|off
 
 #### **group.get.playbackstate**
 
-Outputs current group playback state.
+Outputs playback state.
 
 |||||
 :--- |:-------------- |:---------------- |:---
@@ -121,7 +124,7 @@ Outputs an array of queue items. Each item is an object.
 |||||
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS player name_, overrules config node player
-out  |payload         |array of objects  |queue items
+out  |payload         |array of objects  |SONOS queue items
 out  |.[].id          | string           |id  
 out  |.[].parentID    | string           |parent id
 out  |.[].title       | string           |title
@@ -132,7 +135,7 @@ out  |.[].uri         | string           |URI, content
 
 #### **group.get.sleeptimer**
 
-Outputs the sleeptimer.
+Outputs sleeptimer.
 
 |||||
 :--- |:-------------- |:---------------- |:---
@@ -141,22 +144,22 @@ out  |payload         |string            | the time in format h:mm:ss or if not 
 
 #### **group.get.state**
 
-Outputs current several group related data.
+Outputs several group states and properties.
 
 |||||
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS player name_, overrules config node player
-out  |.playbackstate  |string            |valid values see chapter Values  
+out  |.playbackstate  |string            |valid values see chapter [See Values](#Values)  
 out  |.coordinatorName|string            |_SONOS player name_ of _coordinator_
 out  |.volume         |string            |group volume
 out  |.muteState      |string            |group mute state - on\|off  
 out  |.tvActivated    |boolean           |true if TV is activated  
-out  |.queueActivated |boolean           |true if queue is activated  
-out  |.queueMode      |string            |queue modes - see chapter values
+out  |.queueActivated |boolean           |true if SONOS queue is activated  
+out  |.queueMode      |string            |SONOS queue modes - [See values](#Values)
 out  |.id             |string            |group id
 out  |.name           |string            |group name
 out  |.size           |number            |amount of members in group
-out  |.members        |array of object   |all members in queue, coordinator is first
+out  |.members        |array of object   |all members in SONOS queue, coordinator is first
 out  |..[].urlHostname|string            |such as '192.168.178.37'
 out  |..[].port       |string            |such as '1400' (default)
 out  |..[].baseUrl    |string            |base urls such as <http://192.168.178.37:1400>
@@ -179,11 +182,11 @@ out  |.albumArtURL    |string            |URI, albumArt
 out  |.title          |string            |current title
 out  |.artist         |string            |current artist
 out  |.radioId        |string            |TuneIn radio id if TuneIn is playing)
-out  |.queueActivated |boolean           |true if queue is activated
+out  |.queueActivated |boolean           |true if SONOS queue is activated
 
 #### **group.get.volume**
 
-Output the group volume.
+Output the group volume. [See Group Volume](#Group-Volume)
 
 |||||
 :--- |:-------------- |:-------------------- |:---
@@ -192,22 +195,22 @@ out  |payload         |string                |volume in range 0 to 100
 
 #### **group.play**
 
-Executes the just this action.
+Start playing content. Content must exist/have been set before.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
 in   |playerName      |string-optional       |_SONOS player name_, overrules config node player
 in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
-in   |clearQueue      |boolean-optional      |if exist and true: clear the queue
+in   |clearQueue      |boolean-optional      |if exist and true: clear the SONOS queue
 
 #### **group.play.export**
 
-Plays the content provided in payload. Payload should be exported by node My Sonos.
+Plays the given content. Payload should be exported by node My Sonos.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
-in   |payload         |object                |object properties see node My Sonos, mysonos.export.item
+in   |payload         |object                |content, see node My Sonos, mysonos.export.item
 in   |playerName      |string-optional       |_SONOS player name_, overrules config node player
 
 #### **group.pause group.stop group.next.track group.previous track**
@@ -220,12 +223,11 @@ in   |playerName      |string-optional       |_SONOS player name_, overrules con
 
 #### **group.play.notification**
 
-Plays the given content (means notification) and then returns to the previous content (stations, track in queue).
-If volume is given all players uses the new volume for the notification!!!
+Plays the given content (means notification) and then returns to the previous content (stations, track in SONOS queue). If volume is given all players uses the new volume for the notification!!!
 
 |||||
 :--- |:-------------- |:-------------------- |:---
-in   |payload         |object                |URI, content being played as notification  
+in   |payload         |string                |URI, content being played as notification  
 in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
 in   |sameVolume      |boolean-optional      |if exist and false: set new volume only on coordinator
 in   |duration        |string-optional       |if exist: overrules the internal calculation for the notification. Format hh:mm:ss
@@ -233,7 +235,7 @@ in   |playerName      |string-optional       |_SONOS player name_, overrules con
 
 #### **group.play.queue**
 
-Starts playing the tracks from the SONOS queue. SONOS queue must not be empty. If volume is given, the given player will use that volume.
+Resumes playing tracks from the SONOS queue. SONOS queue must not be empty. If volume is given, the given player will use that volume.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
@@ -247,7 +249,7 @@ Plays the given content which should have been created with command group.create
 
 |||||
 :--- |:-------------- |:-------------------- |:---
-in   |payload         |object                |the saved data - see group.create.snap
+in   |payload         |object                |content, the saved data - see group.create.snap
 in   |playerName      |string-optional       |_SONOS player name_, overrules config node player
 in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
@@ -258,7 +260,7 @@ Plays the given content. If volume is given, the given player will use that volu
 
 |||||
 :--- |:-------------- |:-------------------- |:---
-in   |payload         |string                |must be a valid http stream address for a station/stream/radio such as <http://www.fritz.de/live.m3u>
+in   |payload         |string                |content, must be a valid http stream address for a station/stream/radio such as <http://www.fritz.de/live.m3u>
 in   |playerName      |string-optional       |_SONOS player name_, overrules config node player
 in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
@@ -269,7 +271,7 @@ Starts playing from SONOS queue with the given track. SONOS queue must not be em
 
 |||||
 :--- |:-------------- |:-------------------- |:---
-in   |payload         |string                |position in queue - 1 to queue length
+in   |payload         |string                |position in SONOS queue - 1 to SONOS queue length
 in   |playerName      |string-optional       |_SONOS player name_, overrules config node player
 in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
@@ -287,7 +289,7 @@ in   |sameVolume      |boolean-optional      |if exist and true: set volume on a
 
 #### **group.queue.uri**
 
-Adds the given URI to the end of the queue.
+Adds the given URI to the end of the SONOS queue.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
@@ -296,7 +298,8 @@ in   |playerName      |string-optional       |_SONOS player name_, overrules con
 
 #### **group.queue.urispotify**
 
-Adds the given valid Spotify URI to the end of the queue. Recommendation is to use My Sonos instead. Uri can by playlist, album, track, ...
+Adds the given valid Spotify URI to the end of the SONOS queue.  Uri can by playlist, album, track, ...
+It is recommendat to use My Sonos instead.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
@@ -309,7 +312,7 @@ Removes the given tracks from the SONOS queue.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
-in   |payload         |number/string         |start position of tracks to be removed - 1 to end of queue
+in   |payload         |number/string         |start position of tracks to be removed - 1 to end of SONOS queue
 in   |numberOfTracks  |number/string-optional|number of tracks, default is 1
 in   |playerName      |string-optional       |_SONOS player name_, overrules config node player
 
@@ -351,33 +354,33 @@ in   |playerName      |string-optional       |_SONOS player name_, overrules con
 
 #### **group.set.queuemode**
 
-Sets current group queue mode. There is no explicit get - you can see use group.get.state
+Sets current SONOS queue mode.
 
 |||||
 :--- |:-------------- |:---------------- |:---
-in   |payload         |string            | qeueu mode such as SHUFFLE - more see chapter Values
+in   |payload         |string            | qeueu mode such as SHUFFLE. [See Values](#Values)
 in   |playerName      |string-optional   |_SONOS player name_, overrules config node playere
 
 #### **group.set.sleeptimer**
 
-Sets the new sleeptimer for this group.  
+Sets the new sleeptimer.
 
 |||||
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string            |new sleep timer in format h:mm:ss
-in   |playerName      |string-optional   |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
+in   |playerName      |string-optional   |_SONOS player name_, overrules config node playere
 
 #### **group.toggle.playback**
 
-Toggles the current playback state - stop to play and play to stop.
+Toggles the current playback state - stop turns to play and play turns to stop.
 
 |||||
 :--- |:-------------- |:---------------- |:---
-in   |playerName      |string-optional    |_SONOS player name_ being shown in the app, e. g. Kitchen, overrules player given in config node
+in   |playerName      |string-optional   |_SONOS player name_, overrules config node playere
 
 #### **group.set.volume/**
 
-Sets group volume. The group volume is the players average.
+Sets group volume. [See Group Volume](#Group-Volume)
 
 |||||
 :--- |:-------------- |:---------------- |:---
@@ -426,7 +429,7 @@ Outputs an array of all available SONOS playlists. Each item is an object.
 :--- |:-------------- |:---------------- |:---
 out  |payload         |Object            |all groups with all members (object)
 out  |.[].albumArt    |string            |URI, albumArt  
-out  |.[].title       |string            |playlist title
+out  |.[].title       |string            |SONOS playlist title
 out  |.[].uri         |string            |URI
 out  |.[].upnpClass   |string            |upnp class
 out  |.[].Id          |string            |object id
@@ -482,7 +485,7 @@ in   |playerName      |string-optional       |_SONOS player name_, overrules con
 
 #### **player.adjust.volume**
 
-Adjusts the player volume - base is current volume.
+Adjusts volume - base is current volume.
 
 |||||
 :--- |:-------------- |:---------------- |:---
@@ -517,7 +520,7 @@ out  |payload|string  |on\|off
 
 #### **player.get.properties**
 
-Outputs the player properties.
+Outputs the device properties.
 
 |||||
 :--- |:-------------- |:---------------- |:---
@@ -534,11 +537,11 @@ and more!
 
 #### **player.get.queue**
 
-Outputs array of queue items of the given player. Each item is an object -see group.get.queue
+Outputs array of SONOS queue items. Each item is an object -see group.get.queue
 
 #### **player.get.role**
 
-Outputs the current role of the player.
+Outputs the current role.
 
 |||||
 :--- |:-------------- |:---------------- |:---
@@ -572,7 +575,7 @@ in   |playerName      |string-optional   |_SONOS player name_, overrules config 
 
 #### **player.set.bass player.set.subgain player.set.treble**
 
-Sets the device to the paylaod value.
+Sets device properties to the given values.
 
 |||||
 :--- |:-------------- |:---------------- |:---
@@ -581,7 +584,7 @@ in   |playerName      |string-optional   |_SONOS player name_, overrules config 
 
 #### **player.set.dialoglevel player.set.led player.set.loudness player.set.mutestate player.set.nightmode**
 
-Set the device status the given payload.
+Set the device property to given payload.
 
 |||||
 :--- |:-------------- |:---------------- |:---
@@ -599,9 +602,11 @@ in   |playerName      |string-optional   |_SONOS player name_, overrules config 
 
 ## Definitions
 
-Text                 |Meaning
-:--------------------|:-------------------------------------------------------------------
+Text&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;          |Meaning
+:---------------------------- |:-------------------------------------------------------------------
 _player_             |Any SONOS player. It has a unique ip address, serialnumber and _SONOS player name_
+SONOS queue          |The one and only SONOS queue. Every SONOS player has one queue
+SONOS playlist       |A playlist, created inside the SONOS system. Is available on all player in household
 _SONOS player name_  |The SONOS player name being shown in the app, e. g. Kitchen
 _group_              |A group is used to play content in sync on all player. I consider a stand alone player as group with one member. A group act almost like a single player.
 _coordinator_        |In every group (also when stand alone) there is exactly one coordinator
@@ -623,3 +628,5 @@ Actions            | 'Set' 'Stop' 'Pause' 'Play' 'X_DLNA_SeekTime' 'Next' 'X_DLN
 ## Group Volume
 
 Although it is the average of all player volumes any change to it will taken in account the relation of player volumes to each others captured as a special point in time. You can create a new snapshot with group.create.snapvolume.
+
+See also: [Groupvolume](https://community.webcore.co/t/sonos-group-volume-control/14341)
