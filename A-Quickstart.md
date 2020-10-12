@@ -18,7 +18,7 @@
 
 Flow export: `[{"id":"6c6411b9.0804b","type":"inject","z":"978eb95a.7e19f8","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":180,"y":120,"wires":[["b86ed224.83d2c"]]},{"id":"b86ed224.83d2c","type":"sonos-universal","z":"978eb95a.7e19f8","confignode":"88e9fa70.4a53e8","compatibilityMode":false,"command":"group.play.tunein","state":"s24896","stateType":"str","name":"","x":370,"y":120,"wires":[[]]},{"id":"88e9fa70.4a53e8","type":"sonos-config","z":"","name":"kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
 
-## Start Playing Songs from the SONOS Queue (must not be empty!)
+## Start Playing Songs from the _SonosQueue_ (must not be empty!)
 
 <img src= https://user-images.githubusercontent.com/17273119/95672268-bb005980-0b9f-11eb-8dfe-f05fd5c319f8.png width="45%" height="45%"/>
 

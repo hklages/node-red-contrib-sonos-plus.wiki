@@ -29,7 +29,7 @@ The so-called baseUrl is built from ip-address and port: <http://192.168.178.37:
 CurrntURI is usually set via SetAVTransportURI.
 Type         | CurrentUri
 :----------  | :------------------------------
-SONOS queue  | x-rincon-queue:${uuid}#0
+_SonosQueue_  | x-rincon-queue:${uuid}#0
 TV           | x-sonos-htastream:${uuid}:spdif
 Line in      | x-rincon-stream:${UUID}
 stream       | x-sonosapi-radio:*
@@ -103,13 +103,13 @@ Caution: Part of the amazon string is masked with ***.
 
 ***
 
-## 3. SONOS QUEUE: Insert a playlist, album, song and activate/play
+## 3. _SonosQueue_: Insert a playlist, album, song and activate/play
 
 ### Insert Playlist
 
-Using "My Sonos" - export.item and "Univeral" nodes play.export are the recommended ways to insert songs into the SONOS queue.
+Using "My Sonos" - export.item and "Univeral" nodes play.export are the recommended ways to insert songs into the _SonosQueue_.
 
-Music Library and Sonos playlist can be inserted without adding them to My Sonos.
+Music Library and _SonosPlaylist_ can be inserted without adding them to My Sonos.
 
 #### Music Library (recommended to use My Sonos)
 
@@ -119,7 +119,7 @@ node-sonos: `queue`
 
 `x-file-cifs://nas2019/Multimedia/Music/MyMusic/Playlists/ML10CC.wpl`
 
-#### Sonos Playlist
+#### _SonosPlaylist_
 
 n-r-c-s-p: Manage Queue `insert_sonos_playlist`
 
@@ -127,7 +127,7 @@ node-sonos: `queue`
 
 `file:///jffs/settings/savedqueues.rsq#8`
 
-### Insert a Song/Album into SONOS queue
+### Insert a Song/Album into _SonosQueue_
 
 #### http
 
