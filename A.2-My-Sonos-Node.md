@@ -4,7 +4,7 @@ There are 2  command categories:
 
 * mysonos: commands are related to My Sonos favorites (see the My Sonos tab - a star - in your SONOS app)
 
-* library: commands are related to the Music Library, usually hosted on a NAS server in you local network. It has to be made accessable with the help of your SONOS app.
+* library: commands are related to the Music Library, usually hosted on a NAS server in you local network. It has to be made accessable with SONOS app.
 
 ## Commands
 
@@ -15,32 +15,32 @@ There are 2  command categories:
 Outputs an array of all My Sonos items. Each items is an object.
 
 |||||
-:--- |:-------  |:--------- |:--
-out  |payload  |array of objects  | Each item is object (see above)
-out  |title | string | item title  means name
-out  |albumArt | string | link to album art/ station logo ...
-out  |uri | string | uri, can be used together with payload.metadata to play that item
-out  |metadata | string | metadata, \<DIDL-Lite\>: provides additional information
-out  |sid| string | service provider id to identify the service
-out  |upnpClass| string | can be used for further processing of uri
-out  |processingType| string | either 'stream' or 'queue' - used for further processing of uri
-out  |radioId| string | in case of TuneIn station it is the TuneIn radio id
+:--- |:-------------- |:----------------- |:---
+out  |payload         |array of objects   |Each item is object (see above)
+out  |.[].title       |string             |item title
+out  |.[].albumArt    |string             |URI, album art - cover page, station logo, ...
+out  |.[].uri         |string             |URI, content
+out  |.[].metadata    |string             |metadata, \<DIDL-Lite\>: provides additional information
+out  |.[].sid         |string             |service provider id to identify the service
+out  |.[].upnpClass   |string             |can be used for further processing of URI
+out  |.[].processingType|string           |either 'stream' or 'queue' - used for further processing of URI
+out  |.[].radioId     | string            |if item is TuneIn station: TuneIn radio id
 
 #### **mysonos.export.item**
 
-Outputs a specific item. The data work together with Universal node `group.play.export`.
+Outputs a specific item - first one matching search string. The data work together with Universal node `group.play.export`.
 
 |||||
-:--- |:-------  |:--------- |:--
-in   |payload  |string  | search string being used to identify the My Sonos item - field title.
-out  |payload  |array of objects  | Each item is object (see above)
-out  |uri | string | uri, can be used together with payload.metadata to play that item
-out  |metadata | string | metadata, \<DIDL-Lite\>: provides additional information
-out  |queue   | boolean | is true if queue ist use
+:--- |:-------------- |:----------------- |:---
+in   |payload         |string             |search string to identify the My Sonos item - field title
+out  |payload         |array of objects   |Each item is object (see above)
+out  |.[].uri         |string             |URI, can be used together with payload.metadata to play that item
+out  |.[].metadata    |string             |metadata, \<DIDL-Lite\>: provides additional information
+out  |.[].queue       |boolean            |is true if queue ist use
 
 #### **mysonos.stream.item** and **mysonos.queue.item**
 
- are shortcuts and play the selected item immediately. Disadvantage is that you have to choose the right command. Recommendation: Use **mysonos.export.item**
+both are shortcuts and play the selected item. Disadvantage is that you have to choose the right command. Recommendation: Use **mysonos.export.item**
 
 ### Music Library Commands
 
@@ -49,28 +49,28 @@ out  |queue   | boolean | is true if queue ist use
 Outputs an array of all Music library playlists. Each playlist is an object.
 
 |||||
-:--- |:-------  |:--------- |:--
-out  |payload  |array of objects  | Each item is an object/ playlist (see above)
-out  |id | string | playlist id
-out  |parentID| string | parent id - usually playlist
-out  |title | string | playlist title means name
-out  |artist | string | artist if available
-out  |album | string | artist if available
-out  |albumArtURI| string | link to album art/ station logo ... if available
-out  |uri | string | uri, can be used together with payload.metadata to play that item
+:--- |:-------------- |:----------------- |:---
+out  |payload         |array of objects   |Each item is an object/ playlist (see above)
+out  |.[].id          |string             |playlist id
+out  |.[].parentID    |string             |parent id - usually playlist
+out  |.[].title       |string             |playlist title
+out  |.[].artist      |string             |artist if available
+out  |.[].album       |string             |artist if available
+out  |.[].albumArtURI |string             |URI, album art - cover page, ...
+out  |.[].uri         |string             |URI, content
 
-#### **library.export.item**
+#### **library.export.playlist**
 
-Outputs a specific playlist. The data work together with Universal node `group.play.export`.
+Outputs a Music Library playlist - first one matching search string. The data work together with Universal node `group.play.export`.
 
 |||||
-:--- |:-------  |:--------- |:--
-in   |payload  |string  | search string being used to identify the Music Library playlist - field title.
-out  |payload  |array of objects  | Each item is object (see above)
-out  |uri | string | uri, can be used together with payload.metadata to play that item
-out  |metadata | string | metadata, \<DIDL-Lite\>: provides additional information
-out  |queue | boolean | usually true as playlists have to be queued
+:--- |:-------------- |:--------------- |:---
+in   |payload         |string           |search string to identify the Music Library playlist - field title.
+out  |payload         |array of objects |Each item is object (see above)
+out  |.[].uri         |string           |URI, can be used together with payload.metadata to play that item
+out  |.[].metadata    |string           |metadata, \<DIDL-Lite\>: provides additional information
+out  |.[].queue       |boolean          |usually true as playlists have to be queued
 
 #### **library.queue.item**
 
-is a shortcuts and queues the selected playlist immediately. Recommendation: Use **mysonos.export.item**
+is a shortcut and queues the selected playlist. Recommendation: Use **mysonos.export.item**

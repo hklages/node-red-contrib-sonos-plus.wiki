@@ -48,6 +48,14 @@ Adjusts the group value based on the current group value. [See Group Volume](#Gr
 in   |payload         |number/string     |volume adjustment (delta), range -100 to 100
 in   |playerName      |string-optional   |_SONOS player name_, overrules config node player
 
+#### **group.cancel.sleeptimer**
+
+Cancels the current sleeptimer - if one exists.
+
+|||||
+:--- |:-------------- |:-----------------|:---
+in   |playerName      |string-optional   |_SONOS player name_, overrules config node player  
+
 #### **group.clear.queue**
 
 Removes all entries from the SONOS queue. If the SONOS queue was activated it stops playing.
@@ -68,8 +76,8 @@ in   |snapMutestates  |boolean-optional  |player mute states are captures
 out  |payload         |object            |the saved data (snap)
 out  |.playbackstate  |string            |group playback state
 out  |.wasPlaying     |boolean           |true\|false
-out  |.CurrentURI     |string            |URI - content
-out  |.CurrentURIMetadata|string         |URI meta data
+out  |.CurrentURI     |string            |URI, content
+out  |.CurrentURIMetadata|string         |URI, meta data
 out  |.NrTracks       |string            |number of tracks
 out  |.Track          |number            |position in SONOS queue
 out  |.TrackDuration  |string            |duration of current track in format hh:mm:ss
@@ -80,7 +88,6 @@ out  |..[].port       |string            |such as 1400 (default)
 out  |..[].sonosName  |string            |such as 'Küche'
 out  |..[].volume     |string            |in range 0 to 100 - only if requested
 out  |..[].mutestate  |string            |on\|off - only if requested
-
 
 #### **group.create.volumesnap**
 
@@ -298,7 +305,7 @@ in   |playerName      |string-optional       |_SONOS player name_, overrules con
 
 #### **group.queue.urispotify**
 
-Adds the given valid Spotify URI to the end of the SONOS queue.  Uri can by playlist, album, track, ...
+Adds the given valid Spotify URI to the end of the SONOS queue.  URI can by playlist, album, track, ...
 It is recommendat to use My Sonos instead.
 
 |||||
@@ -323,7 +330,7 @@ Saves the content of the SONOS queue to a SONOS playlist.
 |||||
 :--- |:-------------- |:-------------------- |:---
 in   |payload         |string                |new SONOS playlist name
-in   |playerName      |string-optional       |_SONOS player name_, overrules config node playere
+in   |playerName      |string-optional       |_SONOS player name_, overrules config node player
 
 #### **group.seek**
 
@@ -358,8 +365,8 @@ Sets current SONOS queue mode.
 
 |||||
 :--- |:-------------- |:---------------- |:---
-in   |payload         |string            | qeueu mode such as SHUFFLE. [See Values](#Values)
-in   |playerName      |string-optional   |_SONOS player name_, overrules config node playere
+in   |payload         |string            | queue mode such as SHUFFLE. [See Values](#Values)
+in   |playerName      |string-optional   |_SONOS player name_, overrules config node player
 
 #### **group.set.sleeptimer**
 
@@ -368,7 +375,7 @@ Sets the new sleeptimer.
 |||||
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string            |new sleep timer in format h:mm:ss
-in   |playerName      |string-optional   |_SONOS player name_, overrules config node playere
+in   |playerName      |string-optional   |_SONOS player name_, overrules config node player
 
 #### **group.toggle.playback**
 
@@ -376,7 +383,7 @@ Toggles the current playback state - stop turns to play and play turns to stop.
 
 |||||
 :--- |:-------------- |:---------------- |:---
-in   |playerName      |string-optional   |_SONOS player name_, overrules config node playere
+in   |playerName      |string-optional   |_SONOS player name_, overrules config node player
 
 #### **group.set.volume/**
 
@@ -472,7 +479,7 @@ in   |payload         |string            |_SONOS player name_ to be checked.
 
 #### **joiner.play.notification**
 
-The player leaves the group, plays the given notification (only on that joiner - not on any other members of the group) and then rejoins the group again. The command only works on joiner not on coordinator. 
+The player leaves the group, plays the given notification (only on that joiner - not on any other members of the group) and then rejoins the group again. The command only works on joiner not on coordinator.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
@@ -556,7 +563,7 @@ Outputs the corresponding value.
 |||||
 :--- |:-------------- |:-------------------- |:---
 in   |playerName      |string-optional       |_SONOS player name_, overrules config node player
-out  |payload         |string                |volume in range 0 to 100
+out  |payload         |number                |volume in range 0 to 100
 
 #### **player.join.group player.leave.group**
 
@@ -616,7 +623,7 @@ URI                  | A Uniform Resource Identifier (URI) is a string of charac
 UUID                 | A universally unique identifier (UUID) is a 128-bit number used to identify information in computer systems such as 'RINCON_949F3EC13B9901400'
 UDN                  | Unique Device Name such as 'uuid:RINCON_949F3EC13B9901400' (uuid:\<UUID\>)
 
-## Values (selection)
+## Values
 
 Type|Valid values
 :------------------|:-----------------------------------------------------------------------------------------
