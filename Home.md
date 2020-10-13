@@ -14,9 +14,9 @@ The picture above is a prototype based on `node-red-dashboard` and `node-red-con
 
 ### Config node
 
-You can search in your local network for available SONOS players. Entering a valid, **static** ip address avoids player discovery during flow restart. That means less resources and higher stability.
+You can search in your local network for available SONOS player. Entering a valid, **static** ip address avoids player discovery during flow restart. That means less resources and higher stability.
 
-Further information: [config node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.3-Config-Node)
+Further information: [Config node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.3-Config-Node)
 
 ### Universal and My Sonos node
 
@@ -47,7 +47,7 @@ Further information about [Universal node](https://github.com/hklages/node-red-c
   - As command select 'group.play.tunein'
   - As state enter 's24896' - Done!
 
-<img src= https://user-images.githubusercontent.com/17273119/95679838-b8205b80-0bd5-11eb-94ec-c0d43b1156c7.png width="34%" height="34%"/> <img src=https://user-images.githubusercontent.com/17273119/95679843-b9518880-0bd5-11eb-9e65-cf2714d5989b.png width="45%" height="45%"/>)
+<img src= https://user-images.githubusercontent.com/17273119/95679838-b8205b80-0bd5-11eb-94ec-c0d43b1156c7.png width="34%" height="34%"/> <img src=https://user-images.githubusercontent.com/17273119/95679843-b9518880-0bd5-11eb-9e65-cf2714d5989b.png width="45%" height="45%"/>
 
 Flow export: `[{"id":"6c6411b9.0804b","type":"inject","z":"978eb95a.7e19f8","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":180,"y":120,"wires":[["b86ed224.83d2c"]]},{"id":"b86ed224.83d2c","type":"sonos-universal","z":"978eb95a.7e19f8","confignode":"88e9fa70.4a53e8","compatibilityMode":false,"command":"group.play.tunein","state":"s24896","stateType":"str","name":"","x":370,"y":120,"wires":[[]]},{"id":"88e9fa70.4a53e8","type":"sonos-config","z":"","name":"kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
 
@@ -101,7 +101,6 @@ Flow export: `[{"id":"2d329f5a.67a8f","type":"inject","z":"978eb95a.7e19f8","nam
 - Read the [SONOS Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/C.-SONOS-Concept) to understand:
   - The difference between the _SONOS-Queue_ and stations.  
   - The "My Sonos" favorites (stations, playlists, albums, songs)
-- Have a look at the [How To](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/B.-How-To-and-Examples)
 - Assign a static IP address (at your router) to your SONOS player and use that in configuration nodes.
 - Use the SONOS app and "store" your music (playlists, album, tracks, ...) in **My Sonos**. That enables you to easily use actvate and use them. It works for many Musik services (Spotify, Napster, TuneIn, Apple, ...)
 - Use the standard "catch node" to catch all errors and warning and get informed e. g. via email
@@ -109,8 +108,8 @@ Flow export: `[{"id":"2d329f5a.67a8f","type":"inject","z":"978eb95a.7e19f8","nam
 
 # Definitions & Values
 
-Text                |Meaning
-:------------------ |:------------------------------------------------------------------------------
+Special&nbsp;word   |Meaning
+:------------------ |:---------
 SONOS-Playername    |The SONOS player name being shown in the app, e. g. Küche
 SONOS-Queue         |The one and only _SONOS-Queue_. Every SONOS player has one queue
 SONOS-Playlist      |A playlist, created inside the SONOS system. Is available on all player in household
@@ -130,7 +129,7 @@ See also: [Understanding group volume](https://community.webcore.co/t/sonos-grou
 ## Values
 
 Type               |Valid values
-:------------------|:-----------------------------------------------------------------------------------------
+:------------------|:-----------
 Player with TV     |'Sonos Beam'  'Sonos Playbar'  'Sonos Playbase'  'Sonos Arc'
 Playback states    |'stopped'  'playing'  'paused'  'transitioning'  'no_media'
 Queue modes        |'NORMAL'  'REPEAT_ONE'  'REPEAT_ALL'  'SHUFFLE'  'SHUFFLE_NOREPEAT'  'SHUFFLE_REPEAT_ONE'
