@@ -8,7 +8,7 @@ There are 3 major command categories:
 
 Thats why in this package group commands are always and automatically beeing redirected to the _coordinator_.
 
-The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will mute all player in the group. Group volume is very special. [See Group Volume](#Group-Volume)
+The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will mute all player in the group. Group volume is very special. [see Definitions Volume](#Group-Volume)
 
 ![#FF0000](https://placehold.it/12/FF0000?text=+) Important: In node-red-contrib-sonos-plus **standalone player** are treated as a group (with size 1)! So you should use the group commands to control standalone player!
 
@@ -606,32 +606,3 @@ Sets the device to the paylaod value.
 :--- |:-------------- |:---------------- |:---
 in   |payload         |number/string     |value in range 0 to 100
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
-
-## Definitions
-
-Text                |Meaning
-:------------------ |:------------------------------------------------------------------------------
-SONOS-Playername    |The SONOS player name being shown in the app, e. g. Küche
-SONOS-Queue         |The one and only _SONOS-Queue_. Every SONOS player has one queue
-SONOS-Playlist      |A playlist, created inside the SONOS system. Is available on all player in household
-coordinator         |In every group (also when stand alone) there is exactly one coordinator
-joiner              |All non-coordinator in a group. There are none in a group with 1 player (stand alone player)
-stereopair          | Two players bind together - each for left/right channel. They act as one player (the other one is hidden)
-URI                 | A Uniform Resource Identifier (URI) is a string of characters that unambiguously identifies a particular resource. To guarantee uniformity, all URIs follow a predefined set of syntax rules, but also maintain extensibility through a separately defined hierarchical naming scheme (e.g. http://). <https://en.wikipedia.org/wiki/Uniform_Resource_Identifier>
-UUID                | A universally unique identifier (_UUID_) is a 128-bit number used to identify information in computer systems such as 'RINCON_949F3EC13B9901400'
-UDN                 | Unique Device Name such as 'uuid:RINCON_949F3EC13B9901400' (uuid:\<UUID\>)
-
-## Values
-
-Type               |Valid values
-:------------------|:-----------------------------------------------------------------------------------------
-Player with TV     |'Sonos Beam'  'Sonos Playbar'  'Sonos Playbase'  'Sonos Arc'
-Playback states    |'stopped'  'playing'  'paused'  'transitioning'  'no_media'
-Queue modes        |'NORMAL'  'REPEAT_ONE'  'REPEAT_ALL'  'SHUFFLE'  'SHUFFLE_NOREPEAT'  'SHUFFLE_REPEAT_ONE'
-Actions            | 'Set' 'Stop' 'Pause' 'Play' 'X_DLNA_SeekTime' 'Next' 'X_DLNA_SeekTrackNr'
-
-## Group Volume
-
-Although it is the average of all player volumes any change to it will taken in account the relation of player volumes to each others captured as a special point in time. You can create a new snapshot with group.create.snapvolume.
-
-See also: [Understanding group volume](https://community.webcore.co/t/sonos-group-volume-control/14341)

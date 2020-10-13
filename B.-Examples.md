@@ -1,4 +1,4 @@
-# Examples
+# Examples 
 
 ## Understanding the Examples
 
@@ -78,7 +78,11 @@ All items - except SONOS Playlists - have to be added manually.
 - Napster: Dust in the Wind
 - Amazon: Blowin' in the Wind
 
-## Examples
+## Examples - simple
+
+``
+
+## Examples - complex
 
 ### Example 1
 
