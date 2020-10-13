@@ -1,12 +1,12 @@
-# How To and Examples
+# Examples
 
-## Understanding the examples
+## Understanding the Examples
 
-To better understand the flows, here is some information about my current installation:
+To better understand the example flows, here is some information about my current installation:
 
 ### Players
 
-_SONOS-Playername_ | Bad                      | Wohnzimmer               | Küche
+_SONOS-Playername_| Bad                      | Wohnzimmer               | Küche
 :---------------- | :----------------------  | :----------------------  | :------------------------
 config name       | bath                     | living                   | kitchen
 ip address        | 192.168.178.35           | 192.168.178.36           | 192.168.178.37
@@ -15,33 +15,66 @@ mac address       | 00:0E:58:FE:3A:EA        | 94:9F:3E:C1:3B:99        | 5C:AA:
 _UUID_            | RINCON_000E58FE3AEA01400 | RINCON_949F3EC13B9901400 | RINCON_5CAAFD00223601400
 type              | Play:3                   | Beam                     | Play:5
 
-Usually, Küche, Wohnzimmer, Bad are grouped and coordinator is Küche. 
+Usually, Küche, Wohnzimmer, Bad are grouped and coordinator is Küche.
 
-The **music library** is hosted on a NAS system.
+### SONOS Playlists
 
-### My Sonos Playlists
+I don't use SONOS playlists - except for the snap command. The playlist automatically show up in My Sonos under category Playlists.
 
-- Spotify: Daily Mix 2, GloomySunday
+- xxxxxx
+- Yyy
+
+### Music Library
+
+The Music Library is hosted on a NAS system with address '//nas2019/Multimedia/Music/MyMusic/'. The directory structure (directory levels) is: artist - album.
+
+There are only a few playlists and about 1.000 tracks.
+
+Playlists:
+
+- MLAdele
+- ML10CC
+- MLDireStraits
+
+Album (selection - for testing search string)
+
+- 1967-1970 (Blue Alb)
+- R.E.M
+- I'm Breathless
+- Ö
+- Rise & Fall
+- Starlight Express [Dsk 2]
+- Diamond Life
+
+### My Sonos
+
+All items - except SONOS Playlists - have to be added manually.
+
+#### Playlists (selection)
+
+(Currently no suscription for Napster, Spotify - but for Amazon Prime)
+
+- Spotify: Daily Mix 2, GloomySunday, Top Tracks
 - Amazon: Best of Prime Music, Neu in Prime Music
 - Napster: 20 Jahre Napster
-- Music Library: MLAdele, ML10CC
-- Sonos: SonosDido, SonosMix
+- Music Library: MLAdele, ML10CC, MLDireStraits (imported)
+- Sonos Playlists MLAdele, ML10CC, MLDireStraits (automatically show up)
 
-### My Sonos Stations
+#### Stations (selection)
 
-- TuneIn: Radio Arabella, B5, Bayern 3, hr 3, NDR 2, NonStopOldies, SWR3
-- Amazon: Best of Lovesongs, Pop-Hits, Entspannter Pop, Gute-Laune-Pop
+- TuneIn: Radio Arabella, B5, Bayern 3, KEXP, hr 3, NDR 2, NonStopOldies, SWR3
+- Amazon: Best Of Lovesongs, Pop-Hits, Entspannter Pop, Gute-Laune-Pop
 - Radioplayer: 1A Fitness Hits
 
-### My Sonos Album
+#### Album (selection)
 
-- Spotify: Daily Mix, Adele
-- Amazon: Thriller, HERZ KRAFT WERKE
-- Music library: Diamond Life
+- Spotify: 25, x (Deluxe Edition)
+- Amazon: Thriller, 1. HERZ KRAFT WERKE
+- Music Library: Diamond Life
 
-### My Sonos Tracks
+#### Tracks
 
-- Spotify: Angi
+- Music Library: Angi
 - Napster: Dust in the Wind
 - Amazon: Blowin' in the Wind
 

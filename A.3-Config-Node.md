@@ -39,7 +39,8 @@ I consider to change the dialog and remove the serial number. Discovery will the
 Disadvantage: Everyone has to use static ip address (what makes sense)
 Advantage: Performance, reliability and easier coding.
 
-Alternative to be evaluated: Only a single config node for the household and usage (default) and only SONOS playername in the Universal/My Sonos node.
+Alternative 1-  to be evaluated: Only one single config node for each household (only ip address, or serial, maybe with backup player) and in Universal node/ My Sonos node additional field to specify the player name. For command not requiring a specific player the config player is being used.
+
 That's already now possible: create one config node (name it household) and use msg.playerName to specify the player.
 
-Alternative to be evaluated: Always do a discovery in config node (automatically find ip address)
+Alternative 2- to be evaluated: Always do a discovery in config node (automatically find ip address)

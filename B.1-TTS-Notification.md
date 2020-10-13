@@ -2,16 +2,15 @@
 
 To play TTS notification on SONOS player there exist already an excellent solution: [SonosPollytts](https://flows.nodered.org/node/node-red-contrib-sonospollytts). This package provides all components:
 
-1. converts text to speech and creates a mp3 file
-2. uses a cache to reduce the amount of aws (Amazon) requests
-3. serves the local mp3 file to enable the SONOS player to access it
-4. queues all requests to avoid mixing up notifications
-5. plays the notification on a SONOS player
+- converts text to speech and creates a mp3 file
+- uses a cache to reduce the amount of aws (Amazon) requests
+- serves the local mp3 file to enable the SONOS player to access it
+- queues all requests to avoid mixing up notifications
+- plays the notification on a SONOS player
 
-**SonosPollytts is a complete package and I recommend to use this package!**
+**SonosPollytts is a complete and reliable package and I recommend it!**
 
-For those who want to create their own solution, I wired together the following flows. These flows provide similar functionality of SonosPollytts but use node-red-contribut-sonos-plus for playing the notifications.
-I just added a Universal node to make play notification in a group much easier.  This new node could also act as an interface for other packages like SonosPollytts (play.export).
+For those who want to create their own solution, I wired together the following flows. These flows provide similar functionality but use node-red-contribut-sonos-plus for playing the notifications.
 
 ## Create your own solution
 
@@ -26,7 +25,7 @@ I just added a Universal node to make play notification in a group much easier. 
 
 4. Enter credentials for polly tts
 
-5. Update the Control Sonos player note with your player data
+5. Update the config node with your player data (best ip address)
 
 6. Update the setup change nodes (your ip address, directories) and start the flow
 Keep in mind that you need to save the globals (setting.js) or have to set up after any flow restart.
@@ -35,7 +34,7 @@ Keep in mind that you need to save the globals (setting.js) or have to set up af
 
 **CAUTION**
 In case you use Node-RED projects and publish them to the internet you should enable encryption in project settings.
-Otherwise, your amazon key may be exposed to the internet.
+Otherwise, your Amazon key may be exposed to the internet.
 
 ## The Flow
 
