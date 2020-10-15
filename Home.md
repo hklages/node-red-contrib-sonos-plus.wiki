@@ -1,24 +1,26 @@
+## Demonstrator
+
 ![Panorama](https://user-images.githubusercontent.com/17273119/95011173-15913700-062f-11eb-9ca8-039cfa59b7ce.png)
 
-# Abstract
+## Abstract
 
 **`node-red-contrib-sonos-plus`** is a set of [Node-RED](https://nodered.org/) nodes to control [SONOS](https://www.sonos.com/) player in your local network.
 
 Works well with [RedMatic!](https://github.com/rdmtc/RedMatic/blob/master/README.en.md)
 
-The picture above is a prototype based on `node-red-dashboard` and `node-red-contrib-sonos-plus`.
+The picture above is a demonstrator based on `node-red-dashboard` and `node-red-contrib-sonos-plus`.
 
-# Quickstart
+## Quickstart
 
-## Nodes, Commands, Properties
+### Nodes, Commands, Properties
 
-### Config node
+#### Config Node For Every Player
 
 You can search in your local network for available SONOS player. Entering a valid, **static** ip address avoids player discovery during flow restart. That means less resources and higher stability.
 
 Further information: [Config node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.3-Config-Node)
 
-### Universal and My Sonos node
+#### Universal and My Sonos node
 
 This packages treats stand alone player and groups in a similar way - all group commands also work on stand alone player.
 
@@ -33,7 +35,7 @@ The new **default mode** for incoming messages is:
 
 Further information about [Universal node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.1-Universal-Node) or [My Sonos node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.2-My-Sonos-Node)
 
-## Play a TuneIn Radio Station ( simple test to verify installation)
+### Play a TuneIn Radio Station ( simple test to verify installation)
 
 <img src= https://user-images.githubusercontent.com/17273119/95672270-bb98f000-0b9f-11eb-9be3-a20cae859dba.png width="45%" height="45%"/>
 
@@ -62,7 +64,7 @@ Flow export: `[{"id":"6c6411b9.0804b","type":"inject","z":"978eb95a.7e19f8","nam
 
 Flow export: `[{"id":"99c2ca9b.f70388","type":"inject","z":"978eb95a.7e19f8","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":181,"y":221,"wires":[["a4ba410a.87d84"]]},{"id":"a4ba410a.87d84","type":"sonos-universal","z":"978eb95a.7e19f8","confignode":"88e9fa70.4a53e8","compatibilityMode":false,"command":"group.play.queue","state":"s24896","stateType":"str","name":"","x":364,"y":221,"wires":[[]]},{"id":"88e9fa70.4a53e8","type":"sonos-config","z":"","name":"kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
 
-## Play any item from My Sonos
+### Play any item from My Sonos
 
 <img src= https://user-images.githubusercontent.com/17273119/95672269-bb98f000-0b9f-11eb-86b8-085d26aba723.png width="45%" height="45%"/>)
 
@@ -80,7 +82,7 @@ Use the official SONOS app and add stations, albums, playlists, songs, ... to th
 
 Flow export: `[{"id":"f367b.ef37b985","type":"inject","z":"978eb95a.7e19f8","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":180,"y":321,"wires":[["807a5104.6e8f9"]]},{"id":"182e34b.6e09dcb","type":"sonos-universal","z":"978eb95a.7e19f8","confignode":"88e9fa70.4a53e8","compatibilityMode":false,"command":"group.play.export","state":"","stateType":"str","name":"","x":570,"y":321,"wires":[[]]},{"id":"807a5104.6e8f9","type":"sonos-manage-mysonos","z":"978eb95a.7e19f8","confignode":"88e9fa70.4a53e8","compatibilityMode":false,"command":"mysonos.export.item","state":"KEXP","stateType":"str","name":"","x":360,"y":321,"wires":[["182e34b.6e09dcb"]]},{"id":"88e9fa70.4a53e8","type":"sonos-config","z":"","name":"kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
 
-## Group 2 Player
+### Group 2 Player
 
 <img src= https://user-images.githubusercontent.com/17273119/95672266-ba67c300-0b9f-11eb-989d-774ecb356810.png width="45%" height="45%"/>)
 
@@ -96,7 +98,7 @@ Assuming you own 2 SONOS player and did create 2 config nodes named 'kitchen' / 
 
 Flow export: `[{"id":"2d329f5a.67a8f","type":"inject","z":"978eb95a.7e19f8","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":181,"y":422,"wires":[["11c69f7a.0a4871"]]},{"id":"11c69f7a.0a4871","type":"sonos-universal","z":"978eb95a.7e19f8","confignode":"88e9fa70.4a53e8","compatibilityMode":false,"command":"household.create.group","state":"Küche,Wohnzimmer","stateType":"str","name":"","x":391,"y":422,"wires":[[]]},{"id":"88e9fa70.4a53e8","type":"sonos-config","z":"","name":"kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
 
-# Recommendations
+## Recommendations
 
 - Read the [SONOS Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/C.-SONOS-Concept) to understand:
   - The difference between the _SONOS-Queue_ and stations.  
@@ -106,9 +108,9 @@ Flow export: `[{"id":"2d329f5a.67a8f","type":"inject","z":"978eb95a.7e19f8","nam
 - Use the standard "catch node" to catch all errors and warning and get informed e. g. via email
 - For debugging set log level to "debug" in settings.js.
 
-# Definitions & Values
+## Definitions & Values
 
-Special&nbsp;word   |Meaning
+WordTBeExplained    |Meaning
 :------------------ |:---------
 SONOS-Playername    |The SONOS player name being shown in the app, e. g. Küche
 SONOS-Queue         |The one and only _SONOS-Queue_. Every SONOS player has one queue
@@ -120,13 +122,13 @@ URI                 | A Uniform Resource Identifier (URI) is a string of charact
 UUID                | A universally unique identifier (_UUID_) is a 128-bit number used to identify information in computer systems such as 'RINCON_949F3EC13B9901400'
 UDN                 | Unique Device Name such as 'uuid:RINCON_949F3EC13B9901400' (uuid:\<UUID\>)
 
-## Group Volume
+### Group Volume
 
 Although it is the average of all player volumes any change to it will taken in account the relation of player volumes to each others captured as a special point in time. You can create a new snapshot with group.create.snapvolume.
 
 See also: [Understanding group volume](https://community.webcore.co/t/sonos-group-volume-control/14341)
 
-## Values
+### Values
 
 Type               |Valid values
 :------------------|:-----------

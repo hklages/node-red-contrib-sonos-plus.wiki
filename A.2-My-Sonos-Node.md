@@ -1,4 +1,4 @@
-# My Sonos Node
+## Overview
 
 There are 2  command categories:
 
@@ -9,6 +9,18 @@ There are 2  command categories:
 ## Commands
 
 ### My Sonos Commands
+
+#### **mysonos.export.item**
+
+Outputs a specific item - first one matching search string. The data work together with Universal node `group.play.export`.
+
+|||||
+:--- |:-------------- |:----------------- |:---
+in   |payload         |string             |search string to identify the My Sonos item - field title
+out  |payload         |array of objects   |Each item is object (see above)
+out  |.[].uri         |string             |URI, can be used together with payload.metadata to play that item
+out  |.[].metadata    |string             |metadata, \<DIDL-Lite\>: provides additional information
+out  |.[].queue       |boolean            |is true if queue ist use
 
 #### **mysonos.get.items**
 
@@ -26,17 +38,6 @@ out  |.[].upnpClass   |string             |can be used for further processing of
 out  |.[].processingType|string           |either 'stream' or 'queue' - used for further processing of URI
 out  |.[].radioId     | string            |if item is TuneIn station: TuneIn radio id
 
-#### **mysonos.export.item**
-
-Outputs a specific item - first one matching search string. The data work together with Universal node `group.play.export`.
-
-|||||
-:--- |:-------------- |:----------------- |:---
-in   |payload         |string             |search string to identify the My Sonos item - field title
-out  |payload         |array of objects   |Each item is object (see above)
-out  |.[].uri         |string             |URI, can be used together with payload.metadata to play that item
-out  |.[].metadata    |string             |metadata, \<DIDL-Lite\>: provides additional information
-out  |.[].queue       |boolean            |is true if queue ist use
 
 #### **mysonos.stream.item** and **mysonos.queue.item**
 
@@ -44,20 +45,19 @@ both are shortcuts and play the selected item. Disadvantage is that you have to 
 
 ### Music Library Commands
 
-#### **library.get.playlists**
+#### **library.export.album**
 
-Outputs an array of all Music library playlists. Each playlist is an object.
+Outputs album object - first one matching search string. The data work together with Universal node `group.play.export`.
 
 |||||
 :--- |:-------------- |:----------------- |:---
-out  |payload         |array of objects   |Each item is an object/ playlist (see above)
-out  |.[].id          |string             |playlist id
-out  |.[].parentID    |string             |parent id - usually playlist
-out  |.[].title       |string             |playlist title
-out  |.[].artist      |string             |artist if available
-out  |.[].album       |string             |artist if available
-out  |.[].albumArtURI |string             |URI, album art - cover page, ...
-out  |.[].uri         |string             |URI, content
+in   |payload         |string             |search string to identify the album - field title
+out  |payload         |objects            | see beneath
+out  |.uri            |string             |URI, can be used together with payload.metadata to play that item
+out  |.metadata       |string             |metadata, \<DIDL-Lite\>: provides additional information
+out  |.queue          |boolean            |is true if queue ist use
+out  |.title          |string             |album title
+out  |.artist         |string             |artist
 
 #### **library.export.playlist**
 
@@ -70,6 +70,22 @@ out  |payload         |array of objects |Each item is object (see above)
 out  |.[].uri         |string           |URI, can be used together with payload.metadata to play that item
 out  |.[].metadata    |string           |metadata, \<DIDL-Lite\>: provides additional information
 out  |.[].queue       |boolean          |usually true as playlists have to be queued
+
+#### **library.get.playlists**
+
+Outputs an array of all Music library playlists. Each playlist is an object.
+
+|||||
+:--- |:-------------- |:----------------- |:---
+in   |size            |number             |size of retrieved playlists. Default is 200
+out  |payload         |array of objects   |Each item is an object/ playlist (see above)
+out  |.[].id          |string             |playlist id
+out  |.[].parentID    |string             |parent id - usually playlist
+out  |.[].title       |string             |playlist title
+out  |.[].artist      |string             |artist if available
+out  |.[].album       |string             |artist if available
+out  |.[].albumArtURI |string             |URI, album art - cover page, ...
+out  |.[].uri         |string             |URI, content
 
 #### **library.queue.item**
 

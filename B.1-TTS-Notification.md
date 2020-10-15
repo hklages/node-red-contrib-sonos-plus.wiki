@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 To play TTS notification on SONOS player there exist already an excellent solution: [SonosPollytts](https://flows.nodered.org/node/node-red-contrib-sonospollytts). This package provides all components:
 
@@ -36,7 +36,7 @@ Keep in mind that you need to save the globals (setting.js) or have to set up af
 In case you use Node-RED projects and publish them to the internet you should enable encryption in project settings.
 Otherwise, your Amazon key may be exposed to the internet.
 
-## The Flow
+### The Flow
 
 ![tts](https://user-images.githubusercontent.com/17273119/84152337-c82c0100-aa64-11ea-8812-09a5207d97a0.png)
 

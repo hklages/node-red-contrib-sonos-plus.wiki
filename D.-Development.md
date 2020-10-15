@@ -1,5 +1,3 @@
-# Development
-
 ## Player adressing
 
 Player may be identified by

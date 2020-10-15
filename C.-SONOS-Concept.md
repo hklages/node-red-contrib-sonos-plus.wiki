@@ -1,8 +1,6 @@
-# SONOS Concept
+## ![#3388FF](https://placehold.it/18/3388FF?text=+) SONOS PLAYER, MODES, SOURCES
 
 Official [user guide](https://www.sonos.com/support/en/sonos-user-guide/index.html#t=sonos-user-guide%2Fsonos-user-guide-en%2Fsonos-user-guide-en.htm)
-
-## ![#3388FF](https://placehold.it/18/3388FF?text=+) SONOS PLAYER, MODES, SOURCES
 
 **SONOS player** (Play One, Play:1, Play:3, Play:5, Playbase, Playbar, Beam, ...)  may either play  
 

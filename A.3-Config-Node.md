@@ -1,5 +1,3 @@
-# Config Node
-
 ## Create a config node
 
 The configuration node enables you to associate a label (the config node name) with a specific SONOS player in your local network. That makes it easier for you to reuse this SONOS player in Universal/My Sonos nodes.

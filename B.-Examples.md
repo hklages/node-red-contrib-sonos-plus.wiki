@@ -1,5 +1,3 @@
-# Examples 
-
 ## Understanding the Examples
 
 To better understand the example flows, here is some information about my current installation:
