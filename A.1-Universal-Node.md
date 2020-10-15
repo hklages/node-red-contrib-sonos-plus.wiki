@@ -1,16 +1,14 @@
 ## Overview
 
-Version 4.1.4 2020-10-12
+![#FF0000](https://placehold.it/12/FF0000?text=+) Important: In `node-red-contrib-sonos-plus` **standalone player** are treated as a group (with size 1)! So you should use the group commands to control standalone player!
 
 There are 3 major command categories:
 
-**Group:** Grouped player act almost in the same way as a stand alone player. The coordinator - there is exactly one per group - leads the group. The content ist played on all players in sync. Most of the commands such as playback (stop/play/ etc) are only allowed on the coordinator and ignored (throw error message) on joiner (aka all non -coordinator in a group).
+**Group:** The coordinator - there is exactly one per group - leads the group. The content ist played on all players in sync. Most of the commands such as playback (stop/play/ etc) are only allowed on the coordinator and ignored (throw error message) on joiner (aka all non -coordinator in a group).
 
-Thats why in this package group commands are always and automatically beeing redirected to the _coordinator_.
+Thats why in this package group commands are always and automatically being redirected to the _coordinator_.
 
-The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will mute all player in the group. Group volume is very special. [see Definitions Volume](#Group-Volume)
-
-![#FF0000](https://placehold.it/12/FF0000?text=+) Important: In node-red-contrib-sonos-plus **standalone player** are treated as a group (with size 1)! So you should use the group commands to control standalone player!
+The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will mute all player in the group. Group volume is very special. [see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume)
 
 **Player:** Commands are related to specific player, for instance volume, loudness, led, mute state and more. Sometimes it is required to be coordinator or a non-coodinator (= joiner) - therefore also these prefix exist.
 
@@ -41,7 +39,7 @@ in   |playerName      |string-optional   |_SONOS-Playername_, overrules config n
 
 #### **group.adjust.volume**
 
-Adjusts the group value based on the current group value. [See Group Volume](#Group-Volume)
+Adjusts the group value based on the current group value. [see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume)
 
 |||||
 :--- |:-------------- |:---------------- |:---
@@ -91,7 +89,7 @@ out  |..[].mutestate  |string            |on\|off - only if requested
 
 #### **group.create.volumesnap**
 
-Creates a new group volume snapshot. That is being used in group.adjust/set.volume. [See Group Volume](#Group-Volume)
+Creates a new group volume snapshot. That is being used in group.adjust/set.volume[see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume).
 
 |||||
 :--- |:-------------- |:---------------- |:---
@@ -105,6 +103,7 @@ Outputs available actions of the currently played content.
 :--- |:-------------- |:---------------  |:---  
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 out  |payload         |string, csv list  |such as Set, Play, .. [See Values](#Values)
+[see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values)
 
 #### **group.get.crossfade group.get.mutestate**
 
@@ -156,13 +155,13 @@ Outputs several group states and properties.
 |||||
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
-out  |.playbackstate  |string            |valid values see chapter [See Values](#Values)  
+out  |.playbackstate  |string            |valid values see chapter [see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values)  
 out  |.coordinatorName|string            |_SONOS-Playername_ of _coordinator_
 out  |.volume         |string            |group volume
 out  |.muteState      |string            |group mute state - on\|off  
 out  |.tvActivated    |boolean           |true if TV is activated  
 out  |.queueActivated |boolean           |true if _SONOS-Queue_ is activated  
-out  |.queueMode      |string            |_SONOS-Queue_ modes - [See values](#Values)
+out  |.queueMode      |string            |_SONOS-Queue_ modes - [see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values)
 out  |.id             |string            |group id
 out  |.name           |string            |group name
 out  |.size           |number            |amount of members in group
@@ -193,7 +192,7 @@ out  |.queueActivated |boolean           |true if _SONOS-Queue_ is activated
 
 #### **group.get.volume**
 
-Output the group volume. [See Group Volume](#Group-Volume)
+Output the group volume [see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume).
 
 |||||
 :--- |:-------------- |:-------------------- |:---
@@ -365,7 +364,7 @@ Sets current _SONOS-Queue_ mode.
 
 |||||
 :--- |:-------------- |:---------------- |:---
-in   |payload         |string            | queue mode such as SHUFFLE. [See Values](#Values)
+in   |payload         |string            | queue mode such as SHUFFLE [see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values).
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
 #### **group.set.sleeptimer**
@@ -387,7 +386,7 @@ in   |playerName      |string-optional   |_SONOS-Playername_, overrules config n
 
 #### **group.set.volume/**
 
-Sets group volume. [See Group Volume](#Group-Volume)
+Sets group volume [see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume).
 
 |||||
 :--- |:-------------- |:---------------- |:---

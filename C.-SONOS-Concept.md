@@ -4,7 +4,7 @@ Official [user guide](https://www.sonos.com/support/en/sonos-user-guide/index.ht
 
 **SONOS player** (Play One, Play:1, Play:3, Play:5, Playbase, Playbar, Beam, ...)  may either play  
 
-* Continuously from a **stream** usually a station (also named radio, radio station, station)
+* Continuously from a **stream** usually a station (also named radio, radio station, ...)
 * Track by track (also named songs) from the **_SONOS-Queue_** (an ordered list of tracks).
 * Content via **line-in / TV line in** at some players (Play:5, playbar, ...)
 

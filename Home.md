@@ -12,21 +12,19 @@ The picture above is a demonstrator based on `node-red-dashboard` and `node-red-
 
 ## Quickstart
 
-### Nodes, Commands, Properties
-
-#### Config Node For Every Player
+### Config Node For Every Player
 
 You can search in your local network for available SONOS player. Entering a valid, **static** ip address avoids player discovery during flow restart. That means less resources and higher stability.
 
 Further information: [Config node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.3-Config-Node)
 
-#### Universal and My Sonos node
+### Universal and My Sonos node
 
 This packages treats stand alone player and groups in a similar way - all group commands also work on stand alone player.
 
-  Commands can be selected in the node (Field Commands) or provided in the incoming msg. Commands are for instance: `group.play`, `group.play.track`, `group.get.playbackstate`, `mysonos.export.item`.
+Commands such `group.play`, `group.play.track`, `group.get.playbackstate`, `mysonos.export.item` can be selected in the node dialog (field Commands) or provided in the incoming msg.
 
-States can be entered in the node (Field State) or provided in the incoming message. State are for instance on/off, player names, ...
+States such as on, off, URI, _SONOS player name_ ... can be entered in the node dialog (field State) or provided in the incoming message.
 
 The new **default mode** for incoming messages is:
 
@@ -53,7 +51,7 @@ Further information about [Universal node](https://github.com/hklages/node-red-c
 
 Flow export: `[{"id":"6c6411b9.0804b","type":"inject","z":"978eb95a.7e19f8","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":180,"y":120,"wires":[["b86ed224.83d2c"]]},{"id":"b86ed224.83d2c","type":"sonos-universal","z":"978eb95a.7e19f8","confignode":"88e9fa70.4a53e8","compatibilityMode":false,"command":"group.play.tunein","state":"s24896","stateType":"str","name":"","x":370,"y":120,"wires":[[]]},{"id":"88e9fa70.4a53e8","type":"sonos-config","z":"","name":"kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
 
-## Start Playing Songs from the _SONOS-Queue_ (must not be empty!)
+### Start Playing Songs from the _SONOS-Queue_ (must not be empty!)
 
 <img src= https://user-images.githubusercontent.com/17273119/95672268-bb005980-0b9f-11eb-8dfe-f05fd5c319f8.png width="45%" height="45%"/>
 
@@ -110,7 +108,7 @@ Flow export: `[{"id":"2d329f5a.67a8f","type":"inject","z":"978eb95a.7e19f8","nam
 
 ## Definitions & Values
 
-WordTBeExplained    |Meaning
+WordToBeExplained    |Meaning
 :------------------ |:---------
 SONOS-Playername    |The SONOS player name being shown in the app, e. g. Küche
 SONOS-Queue         |The one and only _SONOS-Queue_. Every SONOS player has one queue

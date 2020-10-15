@@ -18,9 +18,9 @@ Outputs a specific item - first one matching search string. The data work togeth
 :--- |:-------------- |:----------------- |:---
 in   |payload         |string             |search string to identify the My Sonos item - field title
 out  |payload         |array of objects   |Each item is object (see above)
-out  |.[].uri         |string             |URI, can be used together with payload.metadata to play that item
-out  |.[].metadata    |string             |metadata, \<DIDL-Lite\>: provides additional information
-out  |.[].queue       |boolean            |is true if queue ist use
+out  |.uri         |string             |URI, can be used together with payload.metadata to play that item
+out  |.metadata    |string             |metadata, \<DIDL-Lite\>: provides additional information
+out  |.queue       |boolean            |is true if queue ist use
 
 #### **mysonos.get.items**
 
@@ -37,7 +37,6 @@ out  |.[].sid         |string             |service provider id to identify the s
 out  |.[].upnpClass   |string             |can be used for further processing of URI
 out  |.[].processingType|string           |either 'stream' or 'queue' - used for further processing of URI
 out  |.[].radioId     | string            |if item is TuneIn station: TuneIn radio id
-
 
 #### **mysonos.stream.item** and **mysonos.queue.item**
 
@@ -67,9 +66,9 @@ Outputs a Music Library playlist - first one matching search string. The data wo
 :--- |:-------------- |:--------------- |:---
 in   |payload         |string           |search string to identify the Music Library playlist - field title.
 out  |payload         |array of objects |Each item is object (see above)
-out  |.[].uri         |string           |URI, can be used together with payload.metadata to play that item
-out  |.[].metadata    |string           |metadata, \<DIDL-Lite\>: provides additional information
-out  |.[].queue       |boolean          |usually true as playlists have to be queued
+out  |.uri         |string           |URI, can be used together with payload.metadata to play that item
+out  |.metadata    |string           |metadata, \<DIDL-Lite\>: provides additional information
+out  |.queue       |boolean          |usually true as playlists have to be queued
 
 #### **library.get.playlists**
 
