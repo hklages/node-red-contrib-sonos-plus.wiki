@@ -8,7 +8,7 @@ There are 3 major command categories:
 
 Thats why in this package group commands are always and automatically being redirected to the _coordinator_.
 
-The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will mute all player in the group. Group volume is very special. [see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume)
+The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will mute all player in the group. Group volume is very special [see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume).
 
 **Player:** Commands are related to specific player, for instance volume, loudness, led, mute state and more. Sometimes it is required to be coordinator or a non-coodinator (= joiner) - therefore also these prefix exist.
 
@@ -39,7 +39,7 @@ in   |playerName      |string-optional   |_SONOS-Playername_, overrules config n
 
 #### **group.adjust.volume**
 
-Adjusts the group value based on the current group value. [see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume)
+Adjusts the group value based on the current group value [see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume).
 
 |||||
 :--- |:-------------- |:---------------- |:---
@@ -89,7 +89,7 @@ out  |..[].mutestate  |string            |on\|off - only if requested
 
 #### **group.create.volumesnap**
 
-Creates a new group volume snapshot. That is being used in group.adjust/set.volume[see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume).
+Creates a new group volume snapshot. That is being used in group.adjust/set.volume [see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume).
 
 |||||
 :--- |:-------------- |:---------------- |:---
@@ -102,8 +102,7 @@ Outputs available actions of the currently played content.
 |||||
 :--- |:-------------- |:---------------  |:---  
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
-out  |payload         |string, csv list  |such as Set, Play, .. [See Values](#Values)
-[see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values)
+out  |payload         |string, csv list  |such as Set, Play, .. [see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values)
 
 #### **group.get.crossfade group.get.mutestate**
 
