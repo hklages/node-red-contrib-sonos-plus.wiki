@@ -73,6 +73,8 @@ out  |.queue          |boolean          |usually true as playlists have to be qu
 #### **library.export.albums**
 
 Outputs array of all albums. Optionally you can specify a search string to reduce the output.
+Search is fuzzy - for example: Ö will provide the Album named Ö from Herbert Grönemeyer first but will also provide all albums in your library.
+Currently a maximum of 999 albums is provides.
 
 |||||
 :--- |:-------------- |:-----------------        |:---
