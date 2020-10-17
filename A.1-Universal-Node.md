@@ -28,7 +28,7 @@ Payload can be given in node dialog field state or as msg.payload.
 
 #### **coordinator.delegate**
 
-Delegates coordinator role to another player in that group. Both player have to be in the same group and must be diferent from each other. The delegating player must be a coordinator.
+Delegates coordinator role to another player in that group. Both player have to be in the same group and must be different from each other. The delegating player must be a coordinator.
 
 |||||
 :--- |:-------------- |:---------------- |:--
@@ -308,7 +308,7 @@ It is recommendat to use My Sonos instead.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
-in   |payload         |string                |spotifiy UIR such as spotify:album:1TSZDcvlPtAnekTaItI3qO
+in   |payload         |string                |Spotifiy UIR such as spotify:album:1TSZDcvlPtAnekTaItI3qO
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
 #### **group.remove.tracks**
@@ -332,7 +332,7 @@ in   |playerName      |string-optional       |_SONOS-Playername_, overrules conf
 
 #### **group.seek**
 
-Moves to given absolut position in current song. This is only supported by some content - see group.get.actions.
+Moves to given absolute position in current song. This is only supported by some content - see group.get.actions.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
@@ -341,7 +341,7 @@ in   |playerName      |string-optional       |_SONOS-Playername_, overrules conf
 
 #### **group.seek.delta**
 
-Moves forward/backward to given relative (ot current postion) position in current song. This is only supported by some content - see group.get.actions.
+Moves forward/backward to given relative (ot current position) position in current song. This is only supported by some content - see group.get.actions.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
@@ -598,7 +598,7 @@ in   |playerName      |string-optional   |_SONOS-Playername_, overrules config n
 
 #### player.set.volume**
 
-Sets the device to the paylaod value.
+Sets the device to the payload value.
 
 |||||
 :--- |:-------------- |:---------------- |:---

@@ -45,7 +45,7 @@ All items - except SONOS Playlists - have to be added manually.
 
 #### Playlists (selection)
 
-(Currently no suscription for Napster, Spotify - but for Amazon Prime)
+(Currently no subscription for Napster, Spotify - but for Amazon Prime)
 
 - Spotify: Daily Mix 2, GloomySunday
 - Amazon: Best of Prime Music, Blowin in the Wind

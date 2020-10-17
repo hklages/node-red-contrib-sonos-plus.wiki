@@ -1,4 +1,4 @@
-## Player adressing
+## Player addressing
 
 Player may be identified by
 
@@ -24,7 +24,8 @@ The so-called baseUrl is built from ip-address and port: <http://192.168.178.37:
 
 ## CurrentURI: Queue, streams, lines, and joined
 
-CurrntURI is usually set via SetAVTransportURI.
+CurrentURI is usually set via SetAVTransportURI.
+
 Type         | CurrentUri
 :----------  | :------------------------------
 _SONOS-Queue_| x-rincon-queue:${uuid}#0
