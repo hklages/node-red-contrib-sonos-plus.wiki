@@ -15,12 +15,12 @@ There are 2  command categories:
 Outputs a specific item - first one matching search string. The data work together with Universal node `group.play.export`.
 
 |||||
-:--- |:-------------- |:----------------- |:---
-in   |payload         |string             |search string to identify the My Sonos item - field title
-out  |payload         |array of objects   |Each item is object (see above)
-out  |.uri         |string             |URI, can be used together with payload.metadata to play that item
-out  |.metadata    |string             |metadata, \<DIDL-Lite\>: provides additional information
-out  |.queue       |boolean            |is true if queue ist use
+:--- |:----------- |:--------------- |:---
+in   |payload      |string           |search string to identify the My Sonos item - field title
+out  |payload      |array of object  |Each item is object (see above)
+out  |.uri         |string           |URI, can be used together with payload.metadata to play that item
+out  |.metadata    |string           |metadata, \<DIDL-Lite\>: provides additional information
+out  |.queue       |boolean          |is true if queue ist use
 
 #### **mysonos.get.items**
 
@@ -58,19 +58,7 @@ out  |.queue          |boolean            |is true if queue ist use
 out  |.title          |string             |album title
 out  |.artist         |string             |artist
 
-#### **library.export.playlist**
-
-Outputs a Music Library playlist - first one matching search string. The data work together with Universal node `group.play.export`.
-
-|||||
-:--- |:-------------- |:--------------- |:---
-in   |payload         |string           |search string to identify the Music Library playlist - field title.
-out  |payload         |array of objects |Each item is object (see above)
-out  |.uri            |string           |URI, can be used together with payload.metadata to play that item
-out  |.metadata       |string           |metadata, \<DIDL-Lite\>: provides additional information
-out  |.queue          |boolean          |usually true as playlists have to be queued
-
-#### **library.export.albums**
+#### **library.get.albums**
 
 Outputs array of all albums. Optionally you can specify a search string to reduce the output.
 Search is fuzzy - for example: Ö will provide the Album named Ö from Herbert Grönemeyer first but will also provide all albums in your library.
@@ -86,6 +74,18 @@ out  |.[].metadata    |string                    |metadata, \<DIDL-Lite\>: provi
 out  |.[].queue       |boolean                   |is true if queue ist use
 out  |.[].title       |string                    |album title
 out  |.[].artist      |string                    |artist
+
+#### **library.export.playlist**
+
+Outputs a Music Library playlist - first one matching search string. The data work together with Universal node `group.play.export`.
+
+|||||
+:--- |:-------------- |:--------------- |:---
+in   |payload         |string           |search string to identify the Music Library playlist - field title.
+out  |payload         |array of objects |Each item is object (see above)
+out  |.uri            |string           |URI, can be used together with payload.metadata to play that item
+out  |.metadata       |string           |metadata, \<DIDL-Lite\>: provides additional information
+out  |.queue          |boolean          |usually true as playlists have to be queued
 
 #### **library.get.playlists**
 
