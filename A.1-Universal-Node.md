@@ -304,7 +304,7 @@ in   |playerName      |string-optional       |_SONOS-Playername_, overrules conf
 #### **group.queue.urispotify**
 
 Adds the given valid Spotify URI to the end of the _SONOS-Queue_.  URI can by playlist, album, track, ...
-It is recommendat to use My Sonos instead.
+It is recommended to use My Sonos instead.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
@@ -534,7 +534,7 @@ in   |playerName      |string-optional   |_SONOS-Playername_, overrules config n
 out  |payload         |object            | see below
 out  |.playerName     | string           | _SONOS-Playername_ such 'Küche'
 out  |.uuid           | string           | player _UUID_ such as 'RINCON_949F3EC13B9901400'
-out  |.serialNum      | string           | serial numbers such as '94-9F-3E-C1-3B-99:8'
+out  |.serialNum      | string           | serial number such as '94-9F-3E-C1-3B-99:8'
 out  |.MACAddress     | string           | mac address such as '94:9F:3E:C1:3B:99'
 out  |.friendlyName   | string           | friendly name such as '192.168.178.36 - Sonos Beam'
 out  |.modelName      | string           | model name such as 'Sonos Beam
@@ -544,6 +544,10 @@ and more!
 #### **player.get.queue**
 
 Outputs array of _SONOS-Queue_ items. Each item is an object -see group.get.queue
+
+|||||
+:--- |:-------------- |:---------------- |:---
+in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
 #### **player.get.role**
 
@@ -577,6 +581,7 @@ Special command to set the AVTransport state. It can be used to switch to line i
 |||||
 :--- |:-------------- |:---------------- |:---
 in   |payload         |string            |new avTransport such as: x-rincon-stream:RINCON_5CAAFD00223601400 (last digits: mac + 0 + port)
+in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
 #### **player.set.bass player.set.subgain player.set.treble**
