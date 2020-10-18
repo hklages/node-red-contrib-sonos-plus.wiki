@@ -207,7 +207,6 @@ Start playing content. Content must exist/have been set before.
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
-in   |clearQueue      |boolean-optional      |if exist and true: clear the _SONOS-Queue_
 
 #### **group.play.export**
 
@@ -217,6 +216,9 @@ Plays the given content. Payload should be exported by node My Sonos.
 :--- |:-------------- |:-------------------- |:---
 in   |payload         |object                |content, see node My Sonos, mysonos.export.item
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
+in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
+in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
+in   |clearQueue      |boolean-optional      |if true and export.queue = true the queue is cleared. Default is true
 
 #### **group.pause group.stop group.next.track group.previous track**
 
@@ -248,7 +250,7 @@ in   |playerName      |string-optional       |_SONOS-Playername_, overrules conf
 in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 
-#### group.play.snap
+#### **group.play.snap**
 
 Plays the given content which should have been created with command group.create.snap. If volume is given, the given player will use that volume.
 
@@ -256,8 +258,6 @@ Plays the given content which should have been created with command group.create
 :--- |:-------------- |:-------------------- |:---
 in   |payload         |object                |content, the saved data - see group.create.snap
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
-in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
-in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 
 #### **group.play.streamhttp**
 
@@ -372,7 +372,7 @@ Sets the new sleeptimer.
 
 |||||
 :--- |:-------------- |:---------------- |:---
-in   |playerName      |string            |new sleep timer in format h:mm:ss
+in   |playerName      |string            |new sleep timer in format hh:mm:ss
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
 #### **group.toggle.playback**
@@ -388,9 +388,9 @@ in   |playerName      |string-optional   |_SONOS-Playername_, overrules config n
 Sets group volume [see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume).
 
 |||||
-:--- |:-------------- |:---------------- |:---
-in   |payload         |string            |new group volume in range of 0 .. 100 to given player
-in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
+:--- |:-------------- |:----------------------- |:---
+in   |payload         |string                   |new group volume in range of 0 .. 100 to given player
+in   |playerName      |number/string-optional   |_SONOS-Playername_, overrules config node player
 
 ### Household commands
 
@@ -410,7 +410,7 @@ Right player gets hidden/invisible. This command only works for specific type of
 |||||  
 :--- |:-------------- |:---------------- |:---
 in   |payload         |string            |left player name
-in   |playerNameRight |string-optional   |defines the right player name and overrules the given config node.
+in   |playerNameRight |string            |defines the right player name
 
 #### **household.get.groups**
 
@@ -426,7 +426,7 @@ out  |.[].sonosName   |string            |such as 'Küche'
 out  |.[].uuid        |string            |_UUID_ such as 'RINCON_5CAAFD00223601400'
 out  |.[].invisible   |boolean           |player is hidden, invisible
 
-#### **household.get.SONOS-Playlists**
+#### **household.get.sonosplaylists**
 
 Outputs an array of all available _SONOS-Playlist_s. Each item is an object.
 
@@ -440,7 +440,7 @@ out  |.[].upnpClass   |string            |upnp class
 out  |.[].Id          |string            |object id
 out  |.[].processingType|string          |queue or stream
 
-#### **household.remove.SONOS-Playlist**
+#### **household.remove.sonosplaylist**
 
 Removes the given _SONOS-Playlist_.
 
@@ -451,7 +451,7 @@ in   |ignoreNotExists |boolean           |if not exist: true
 
 #### **household.separate.group**
 
-All players in given group (defined by config node or msg.playerName) become standalone players.
+All players in given group (defined by config node or msg.playerName) become standalone players
 
 |||||
 :--- |:-------------- |:---------------- |:---
@@ -471,7 +471,8 @@ Tests whether a player is available. The player in config node should be differe
 
 |||||
 :--- |:-------------- |:---------------- |:---
-in   |payload         |string            |_SONOS-Playername_ to be checked.
+in   |payload         |string            |_SONOS-Playername_ to be checked
+out  |payload         |boolean           | true if available
 
 ### Joiner Commands
 
