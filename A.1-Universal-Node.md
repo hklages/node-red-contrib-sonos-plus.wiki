@@ -402,10 +402,11 @@ Creates a new group based on payload.
 :--- |:-------------- |:---------------- |:---
 in   |payload         |string, csv       |comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.
 
-#### **household.create.stereopair**
+#### household.create.stereopair
 
 Creates a new stereopair of players - one for left one for right channel. Afterwards both act as one player.
 Right player gets hidden/invisible. This command only works for specific type of SONOS players. Config node defines the right player.  
+> payload and playerNameRight are required! Config node player is always being overruled!
 
 |||||  
 :--- |:-------------- |:---------------- |:---
