@@ -18,7 +18,7 @@ mac address       | 00:0E:58:FE:3A:EA        | 94:9F:3E:C1:3B:99        | 5C:AA:
 _UUID_            | RINCON_000E58FE3AEA01400 | RINCON_949F3EC13B9901400 | RINCON_5CAAFD00223601400
 type              | Play:3                   | Beam                     | Play:5
 
-There is one more player named  "Erker" (config name Wintergarden) - but that one is usually off.
+There is one more player named  "A E.r_k-er:1" (config name Wintergarden) - but that one is usually off and for testing.
 
 The so-called baseUrl is built from ip-address and port: <http://192.168.178.37:1400>
 
