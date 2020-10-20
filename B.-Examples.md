@@ -13,7 +13,7 @@ mac address       | 00:0E:58:FE:3A:EA        | 94:9F:3E:C1:3B:99        | 5C:AA:
 _UUID_            | RINCON_000E58FE3AEA01400 | RINCON_949F3EC13B9901400 | RINCON_5CAAFD00223601400
 type              | Play:3                   | Beam                     | Play:5
 
-Usually, Küche, Wohnzimmer, Bad are grouped and coordinator is Küche.
+Usually, Küche, Wohnzimmer, Bad are grouped and coordinator is Küche. There is another player with name A E.r_k-er:1 for testing.
 
 ### SONOS Playlists
 

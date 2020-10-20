@@ -10,7 +10,7 @@ There are 2  command categories:
 
 ### My Sonos Commands
 
-#### **mysonos.export.item**
+#### mysonos.export.item
 
 Outputs a specific item - first one matching search string. The data work together with Universal node `group.play.export`.
 
@@ -22,7 +22,7 @@ out  |.uri         |string           |URI, can be used together with payload.met
 out  |.metadata    |string           |metadata, \<DIDL-Lite\>: provides additional information
 out  |.queue       |boolean          |is true if queue ist use
 
-#### **mysonos.get.items**
+#### mysonos.get.items
 
 Outputs an array of all My Sonos items. Each items is an object.
 
@@ -38,13 +38,13 @@ out  |.[].upnpClass   |string             |can be used for further processing of
 out  |.[].processingType|string           |either 'stream' or 'queue' - used for further processing of URI
 out  |.[].radioId     | string            |if item is TuneIn station: TuneIn radio id
 
-#### **mysonos.stream.item** and **mysonos.queue.item**
+#### mysonos.stream.item and mysonos.queue.item
 
 both are shortcuts and play the selected item. Disadvantage is that you have to choose the right command. Recommendation: Use **mysonos.export.item**
 
 ### Music Library Commands
 
-#### **library.export.album**
+#### library.export.album
 
 Outputs album object - first one matching search string. The data work together with Universal node `group.play.export`.
 
@@ -58,7 +58,7 @@ out  |.queue          |boolean            |is true if queue ist use
 out  |.title          |string             |album title
 out  |.artist         |string             |artist
 
-#### **library.get.albums**
+#### library.get.albums
 
 Outputs array of all albums. Optionally you can specify a search string to reduce the output.
 Search is fuzzy - for example: Ö will provide the Album named Ö from Herbert Grönemeyer first but will also provide all albums in your library.
@@ -75,7 +75,7 @@ out  |.[].queue       |boolean                   |is true if queue ist use
 out  |.[].title       |string                    |album title
 out  |.[].artist      |string                    |artist
 
-#### **library.export.playlist**
+#### library.export.playlist
 
 Outputs a Music Library playlist - first one matching search string. The data work together with Universal node `group.play.export`.
 
@@ -87,7 +87,7 @@ out  |.uri            |string           |URI, can be used together with payload.
 out  |.metadata       |string           |metadata, \<DIDL-Lite\>: provides additional information
 out  |.queue          |boolean          |usually true as playlists have to be queued
 
-#### **library.get.playlists**
+#### library.get.playlists
 
 Outputs an array of all Music library playlists. Each playlist is an object.
 
@@ -103,6 +103,6 @@ out  |.[].album       |string             |artist if available
 out  |.[].albumArtURI |string             |URI, album art - cover page, ...
 out  |.[].uri         |string             |URI, content
 
-#### **library.queue.item**
+#### library.queue.item
 
 is a shortcut and queues the selected playlist. Recommendation: Use **mysonos.export.item**

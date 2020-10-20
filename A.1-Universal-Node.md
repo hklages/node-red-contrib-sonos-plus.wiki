@@ -26,7 +26,7 @@ Payload can be given in node dialog field state or as msg.payload.
 
 ### Coordinator
 
-#### **coordinator.delegate**
+#### coordinator.delegate
 
 Delegates coordinator role to another player in that group. Both player have to be in the same group and must be different from each other. The delegating player must be a coordinator.
 
@@ -37,7 +37,7 @@ in   |playerName      |string-optional   |_SONOS-Playername_, overrules config n
 
 ### Group
 
-#### **group.adjust.volume**
+#### group.adjust.volume
 
 Adjusts the group value based on the current group value [see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume).
 
@@ -46,7 +46,7 @@ Adjusts the group value based on the current group value [see group volume](http
 in   |payload         |number/string     |volume adjustment (delta), range -100 to 100
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
-#### **group.cancel.sleeptimer**
+#### group.cancel.sleeptimer
 
 Cancels the current sleeptimer - if one exists.
 
@@ -54,7 +54,7 @@ Cancels the current sleeptimer - if one exists.
 :--- |:-------------- |:-----------------|:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player  
 
-#### **group.clear.queue**
+#### group.clear.queue
 
 Removes all entries from the _SONOS-Queue_. If the _SONOS-Queue_ was activated it stops playing.
 
@@ -62,7 +62,7 @@ Removes all entries from the _SONOS-Queue_. If the _SONOS-Queue_ was activated i
 :--- |:-------------- |:-----------------|:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player  
 
-#### **group.create.snap**
+#### group.create.snap
 
 Creates a snapshot of the given group. It includes the group playback state and for each group member additional data. That output can be directly used in group.restore.snapshot.
 
@@ -87,7 +87,7 @@ out  |..[].sonosName  |string            |such as 'Küche'
 out  |..[].volume     |string            |in range 0 to 100 - only if requested
 out  |..[].mutestate  |string            |on\|off - only if requested
 
-#### **group.create.volumesnap**
+#### group.create.volumesnap
 
 Creates a new group volume snapshot. That is being used in group.adjust/set.volume [see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume).
 
@@ -95,7 +95,7 @@ Creates a new group volume snapshot. That is being used in group.adjust/set.volu
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
-#### **group.get.actions**
+#### group.get.actions
 
 Outputs available actions of the currently played content.
 
@@ -104,7 +104,7 @@ Outputs available actions of the currently played content.
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 out  |payload         |string, csv list  |such as Set, Play, .. [see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values)
 
-#### **group.get.crossfade group.get.mutestate**
+#### group.get.crossfade group.get.mutestate
 
 Outputs crossfade / mute state.  
 
@@ -113,7 +113,7 @@ Outputs crossfade / mute state.
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 out  |payload         |string            |on\|off
 
-#### **group.get.playbackstate**
+#### group.get.playbackstate
 
 Outputs playback state.
 
@@ -122,7 +122,7 @@ Outputs playback state.
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 out  |payload         |string            |such as playing, Stopped, ... Valid values see chapter values.
 
-#### **group.get.queue**
+#### group.get.queue
 
 Outputs an array of queue items. Each item is an object.
 
@@ -138,7 +138,7 @@ out  |.[].album       | string           |album name
 out  |.[].albumArtURI | string           |URI, album Art
 out  |.[].uri         | string           |URI, content
 
-#### **group.get.sleeptimer**
+#### group.get.sleeptimer
 
 Outputs sleeptimer.
 
@@ -147,7 +147,7 @@ Outputs sleeptimer.
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 out  |payload         |string            | the time in format h:mm:ss or if not set 'no time set'
 
-#### **group.get.state**
+#### group.get.state
 
 Outputs several group states and properties.
 
@@ -172,7 +172,7 @@ out  |..[].sonosName  |string            |such as 'Küche'
 out  |..[].uuid       |string            |_UUID_ such as 'RINCON_5CAAFD00223601400'
 out  |..[].invisible  |boolean           |player is hidden, invisible
 
-#### **group.get.trackplus**
+#### group.get.trackplus
 
 Outputs data related to the currently played content.  
 
@@ -189,7 +189,7 @@ out  |.artist         |string            |current artist
 out  |.radioId        |string            |TuneIn radio id if TuneIn is playing)
 out  |.queueActivated |boolean           |true if _SONOS-Queue_ is activated
 
-#### **group.get.volume**
+#### group.get.volume
 
 Output the group volume [see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume).
 
@@ -198,7 +198,7 @@ Output the group volume [see group volume](https://github.com/hklages/node-red-c
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 out  |payload         |string                |volume in range 0 to 100
 
-#### **group.play**
+#### group.play
 
 Start playing content. Content must exist/have been set before.
 
@@ -208,7 +208,7 @@ in   |playerName      |string-optional       |_SONOS-Playername_, overrules conf
 in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 
-#### **group.play.export**
+#### group.play.export
 
 Plays the given content. Payload should be exported by node My Sonos.
 
@@ -220,7 +220,7 @@ in   |volume          |string/number-optional|if exist: new volume in range 0 to
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 in   |clearQueue      |boolean-optional      |if true and export.queue = true the queue is cleared. Default is true
 
-#### **group.pause group.stop group.next.track group.previous track**
+#### group.pause group.stop group.next.track group.previous track
 
 Executes just this action.
 
@@ -228,7 +228,7 @@ Executes just this action.
 :--- |:-------------- |:-------------------- |:---
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
-#### **group.play.notification**
+#### group.play.notification
 
 Plays the given content (means notification) and then returns to the previous content (stations, track in _SONOS-Queue_). If volume is given all players uses the new volume for the notification!!!
 
@@ -240,7 +240,7 @@ in   |sameVolume      |boolean-optional      |if exist and false: set new volume
 in   |duration        |string-optional       |if exist: overrules the internal calculation for the notification. Format hh:mm:ss
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
-#### **group.play.queue**
+#### group.play.queue
 
 Resumes playing tracks from the _SONOS-Queue_. _SONOS-Queue_ must not be empty. If volume is given, the given player will use that volume.
 
@@ -250,7 +250,7 @@ in   |playerName      |string-optional       |_SONOS-Playername_, overrules conf
 in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 
-#### **group.play.snap**
+#### group.play.snap
 
 Plays the given content which should have been created with command group.create.snap. If volume is given, the given player will use that volume.
 
@@ -259,7 +259,7 @@ Plays the given content which should have been created with command group.create
 in   |payload         |object                |content, the saved data - see group.create.snap
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
-#### **group.play.streamhttp**
+#### group.play.streamhttp
 
 Plays the given content. If volume is given, the given player will use that volume.
 
@@ -270,7 +270,7 @@ in   |playerName      |string-optional       |_SONOS-Playername_, overrules conf
 in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 
-#### **group.play.track**
+#### group.play.track
 
 Starts playing from _SONOS-Queue_ with the given track. _SONOS-Queue_ must not be empty. If volume is given, the given player will use that volume.
 
@@ -281,7 +281,7 @@ in   |playerName      |string-optional       |_SONOS-Playername_, overrules conf
 in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 
-#### **group.play.tunein**
+#### group.play.tunein
 
 Starts playing the given TuneIn radio station. If volume is given, the given player will use that volume.
 
@@ -292,7 +292,7 @@ in   |playerName      |string-optional       |_SONOS-Playername_, overrules conf
 in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 
-#### **group.queue.uri**
+#### group.queue.uri
 
 Adds the given URI to the end of the _SONOS-Queue_.
 
@@ -301,7 +301,7 @@ Adds the given URI to the end of the _SONOS-Queue_.
 in   |payload         |string                |URI, content to play
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
-#### **group.queue.urispotify**
+#### group.queue.urispotify
 
 Adds the given valid Spotify URI to the end of the _SONOS-Queue_.  URI can by playlist, album, track, ...
 It is recommended to use My Sonos instead.
@@ -311,7 +311,7 @@ It is recommended to use My Sonos instead.
 in   |payload         |string                |Spotifiy UIR such as spotify:album:1TSZDcvlPtAnekTaItI3qO
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
-#### **group.remove.tracks**
+#### group.remove.tracks
 
 Removes the given tracks from the _SONOS-Queue_.
 
@@ -321,7 +321,7 @@ in   |payload         |number/string         |start position of tracks to be rem
 in   |numberOfTracks  |number/string-optional|number of tracks, default is 1
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
-#### **group.save.queue**
+#### group.save.queue
 
 Saves the content of the _SONOS-Queue_ to a _SONOS-Playlist_.
 
@@ -330,7 +330,7 @@ Saves the content of the _SONOS-Queue_ to a _SONOS-Playlist_.
 in   |payload         |string                |new _SONOS-Playlist_ name
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
-#### **group.seek**
+#### group.seek
 
 Moves to given absolute position in current song. This is only supported by some content - see group.get.actions.
 
@@ -339,7 +339,7 @@ Moves to given absolute position in current song. This is only supported by some
 in   |payload         |string                |new position in format hh:mm:ss
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
-#### **group.seek.delta**
+#### group.seek.delta
 
 Moves forward/backward to given relative (ot current position) position in current song. This is only supported by some content - see group.get.actions.
 
@@ -348,7 +348,7 @@ Moves forward/backward to given relative (ot current position) position in curre
 in   |payload         |string                |new position in format +hh:mm:ss or -hh:mm:ss (back)
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
-#### **group.set.crossfade group.set.mutestate/**
+#### group.set.crossfade group.set.mutestate/
 
 Sets current group parameter for these items.  
 
@@ -357,7 +357,7 @@ Sets current group parameter for these items.
 in   |payload         |string                |on\|off
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
-#### **group.set.queuemode**
+#### group.set.queuemode
 
 Sets current _SONOS-Queue_ mode.
 
@@ -366,7 +366,7 @@ Sets current _SONOS-Queue_ mode.
 in   |payload         |string            | queue mode such as SHUFFLE [see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values).
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
-#### **group.set.sleeptimer**
+#### group.set.sleeptimer
 
 Sets the new sleeptimer.
 
@@ -375,7 +375,7 @@ Sets the new sleeptimer.
 in   |playerName      |string            |new sleep timer in format hh:mm:ss
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
-#### **group.toggle.playback**
+#### group.toggle.playback
 
 Toggles the current playback state - stop turns to play and play turns to stop.
 
@@ -383,7 +383,7 @@ Toggles the current playback state - stop turns to play and play turns to stop.
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
-#### **group.set.volume/**
+#### group.set.volume/
 
 Sets group volume [see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume).
 
@@ -394,7 +394,7 @@ in   |playerName      |number/string-optional   |_SONOS-Playername_, overrules c
 
 ### Household commands
 
-#### **household.create.group**
+#### household.create.group
 
 Creates a new group based on payload.
 
@@ -413,7 +413,7 @@ Right player gets hidden/invisible. This command only works for specific type of
 in   |payload         |string            |left player name
 in   |playerNameRight |string            |defines the right player name
 
-#### **household.get.groups**
+#### household.get.groups
 
 Outputs an array of all groups in household. Each group is an array of player objects. The coordinator is the first element (index 0). Invisible members are not shown.
 
@@ -427,7 +427,7 @@ out  |.[].sonosName   |string            |such as 'Küche'
 out  |.[].uuid        |string            |_UUID_ such as 'RINCON_5CAAFD00223601400'
 out  |.[].invisible   |boolean           |player is hidden, invisible
 
-#### **household.get.sonosplaylists**
+#### household.get.sonosplaylists
 
 Outputs an array of all available _SONOS-Playlist_s. Each item is an object.
 
@@ -441,7 +441,7 @@ out  |.[].upnpClass   |string            |upnp class
 out  |.[].Id          |string            |object id
 out  |.[].processingType|string          |queue or stream
 
-#### **household.remove.sonosplaylist**
+#### household.remove.sonosplaylist
 
 Removes the given _SONOS-Playlist_.
 
@@ -450,7 +450,7 @@ Removes the given _SONOS-Playlist_.
 in   |payload         |string            |_SONOS-Playlist_ name
 in   |ignoreNotExists |boolean           |if not exist: true
 
-#### **household.separate.group**
+#### household.separate.group
 
 All players in given group (defined by config node or msg.playerName) become standalone players
 
@@ -458,7 +458,7 @@ All players in given group (defined by config node or msg.playerName) become sta
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
-#### **household.seperate.stereopair**
+#### household.seperate.stereopair
 
 Separates a stereopair of players.
 
@@ -466,7 +466,7 @@ Separates a stereopair of players.
 :--- |:-------------- |:---------------- |:---
 in   |payload         |string            |SONOS player name of the left player
 
-#### **household.test.player**
+#### household.test.player
 
 Tests whether a player is available. The player in config node should be different to the checked player!
 
@@ -477,7 +477,7 @@ out  |payload         |boolean           | true if available
 
 ### Joiner Commands
 
-#### **joiner.play.notification**
+#### joiner.play.notification
 
 The player leaves the group, plays the given notification (only on that joiner - not on any other members of the group) and then rejoins the group again. The command only works on joiner not on coordinator.
 
@@ -490,7 +490,7 @@ in   |playerName      |string-optional       |_SONOS-Playername_, overrules conf
 
 ### Player Commands
 
-#### **player.adjust.volume**
+#### player.adjust.volume
 
 Adjusts volume - base is current volume.
 
@@ -499,7 +499,7 @@ Adjusts volume - base is current volume.
 in   |payload         |number/string     |corresponding value + (increase), - (decrease)
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
-#### **player.become.standalone**
+#### player.become.standalone
 
 Become standalone player and leaves any group.
 
@@ -507,7 +507,7 @@ Become standalone player and leaves any group.
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
-#### **player.get.bass player.get.subgain player.get.treble**
+#### player.get.bass player.get.subgain player.get.treble
 
 Outputs the corresponding value.
 
@@ -516,7 +516,7 @@ Outputs the corresponding value.
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 out  |payload         |number            |corresponding value, range -10 to 10
 
-#### **player.get.dialoglevel player.get.led player.get.loudness player.get.mutestate player.get.nightmode**
+#### player.get.dialoglevel player.get.led player.get.loudness player.get.mutestate player.get.nightmode
 
 Outputs the corresponding value.
 
@@ -525,7 +525,7 @@ Outputs the corresponding value.
 in   |playerName      |string-optional |_SONOS-Playername_, overrules config node player  
 out  |payload|string  |on\|off  
 
-#### **player.get.properties**
+#### player.get.properties
 
 Outputs the device properties.
 
@@ -542,7 +542,7 @@ out  |.modelName      | string           | model name such as 'Sonos Beam
 
 and more!
 
-#### **player.get.queue**
+#### player.get.queue
 
 Outputs array of _SONOS-Queue_ items. Each item is an object -see group.get.queue
 
@@ -550,7 +550,7 @@ Outputs array of _SONOS-Queue_ items. Each item is an object -see group.get.queu
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
-#### **player.get.role**
+#### player.get.role
 
 Outputs the current role.
 
@@ -560,7 +560,7 @@ in   |playerName      |string-optional   |_SONOS-Playername_, overrules config n
 out  |payload         |string            | standalone \| joiner \| coordinator  
 out  |playerName      |string            |_SONOS-Playername_
 
-#### **player.get.volume**
+#### player.get.volume
 
 Outputs the corresponding value.
 
@@ -569,13 +569,13 @@ Outputs the corresponding value.
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 out  |payload         |number                |volume in range 0 to 100
 
-#### **player.join.group player.leave.group**
+#### player.join.group player.leave.group
 
 Player joins or leaves a group.
 
 Recommendation: Use household.create.group, player.become.standalone
 
-#### **player.play.avtransport**
+#### player.play.avtransport
 
 Special command to set the AVTransport state. It can be used to switch to line in, TV, ... and even join a group.
 
@@ -585,7 +585,7 @@ in   |payload         |string            |new avTransport such as: x-rincon-stre
 in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
-#### **player.set.bass player.set.subgain player.set.treble**
+#### player.set.bass player.set.subgain player.set.treble
 
 Sets device properties to the given values.
 
@@ -594,7 +594,7 @@ Sets device properties to the given values.
 in   |payload         |number/string     |value in range -10 to 10
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
-#### **player.set.dialoglevel player.set.led player.set.loudness player.set.mutestate player.set.nightmode**
+#### player.set.dialoglevel player.set.led player.set.loudness player.set.mutestate player.set.nightmode
 
 Set the device property to given payload.
 
@@ -603,7 +603,7 @@ Set the device property to given payload.
 in   |payload         |string            |on\|off
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
-#### player.set.volume**
+#### player.set.volume
 
 Sets the device to the payload value.
 
