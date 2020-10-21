@@ -55,24 +55,23 @@ TV and line are only available on specific player.
 - Internet `x-rincon-mp3radio://http://www.fritz.de/live.m3u`
 - Internet `x-rincon-mp3radio://http://live.radioarabella.de/stream?ref=radioarabella.de`
 
-
 Caution: Part of the amazon string is masked with ***.
 
 More radio stations (are here) - you must add the x-rincon-mp3radio
-- <http://live.radioarabella.de/stream?ref=radioarabella.de>
-- <http://www.fritz.de/live.m3u>
-- <http://br-br1-obb.cast.addradio.de/br/br1/obb/mp3/128/stream.mp3>
-- <http://br-br1-schwaben.cast.addradio.de/br/br1/schwaben/mp3/128/stream.mp3>
-- <http://br-br1-nbopf.cast.addradio.de/br/br1/nbopf/mp3/128/stream.mp3>
-- <http://br-br1-franken.cast.addradio.de/br/br1/franken/mp3/128/stream.mp3>
-- <http://br-br1-mainfranken.cast.addradio.de/br/br1/mainfranken/mp3/128/stream.mp3>
-- <http://br-br2-nord.cast.addradio.de/br/br2/nord/mp3/128/stream.mp3>
-- <http://br-br2-sued.cast.addradio.de/br/br2/sued/mp3/128/stream.mp3>
-- <http://br-br3-live.cast.addradio.de/br/br3/live/mp3/128/stream.mp3>
-- <http://br-b5aktuell-live.cast.addradio.de/br/b5aktuell/live/mp3/128/stream.mp3>
-- <http://br-b5plus-live.cast.addradio.de/br/b5plus/live/mp3/128/stream.mp3>
-- <http://br-bayernplus-live.cast.addradio.de/br/bayernplus/live/mp3/128/stream.mp3>
-- <http://br-puls-live.cast.addradio.de/br/puls/live/mp3/128/stream.mp3>
+-<http://live.radioarabella.de/stream?ref=radioarabella.de>
+-<http://www.fritz.de/live.m3u>
+-<http://br-br1-obb.cast.addradio.de/br/br1/obb/mp3/128/stream.mp3>
+-<http://br-br1-schwaben.cast.addradio.de/br/br1/schwaben/mp3/128/stream.mp3>
+-<http://br-br1-nbopf.cast.addradio.de/br/br1/nbopf/mp3/128/stream.mp3>
+-<http://br-br1-franken.cast.addradio.de/br/br1/franken/mp3/128/stream.mp3>
+-<http://br-br1-mainfranken.cast.addradio.de/br/br1/mainfranken/mp3/128/stream.mp3>
+-<http://br-br2-nord.cast.addradio.de/br/br2/nord/mp3/128/stream.mp3>
+-<http://br-br2-sued.cast.addradio.de/br/br2/sued/mp3/128/stream.mp3>
+-<http://br-br3-live.cast.addradio.de/br/br3/live/mp3/128/stream.mp3>
+-<http://br-b5aktuell-live.cast.addradio.de/br/b5aktuell/live/mp3/128/stream.mp3>
+-<http://br-b5plus-live.cast.addradio.de/br/b5plus/live/mp3/128/stream.mp3>
+-<http://br-bayernplus-live.cast.addradio.de/br/bayernplus/live/mp3/128/stream.mp3>
+-<http://br-puls-live.cast.addradio.de/br/puls/live/mp3/128/stream.mp3>
 
 **CurrentURI** is of type TransportURI
 
@@ -88,8 +87,7 @@ Universal `play.tunein`  - node-sonos: `playTuneinRadio` - generating metadata a
 
 TuneIn Radio id is a string with leading digits e. g. s24896.
 
-How to get id: Either play station and use `group.get.trackplus` or add station to My Sonos 
-and use `mysonos.get.items`.
+How to get id: Either play station and use `group.get.trackplus` or add station to My Sonos
 
 ## 4. SONOS-Queue: Insert a playlist, album, song and activate/play
 
