@@ -1,76 +1,64 @@
-## Player addressing
+## 1. Player Addressing
 
 Player may be identified by
 
-- SONOS player name (aka room, zone) - you can edit it
-- ip address - you can define in your local network
+- SONOS-Playername (aka room, zone) - you can edit it in the SONOS app
+- ip address - you can define in your local network (static address)
 - serial number (build from mac address).  
 - mac address
-- _UUID_ (build from mac address and port with leading 0)
-- the packagen config name (which points to IP adress or serial number)
+- UUID (build from mac address and port with leading 0)
+- the config name (which points to IP address or serial number)
 
-SONOS player name | Bad                      | Wohnzimmer               | Küche
-:---------------- | :----------------------  | :----------------------  | :------------------------
-config nam        | bath                     | living                   | kitchen
-ip address        | 192.168.178.35           | 192.168.178.36           | 192.168.178.37
-serial number     | 00-0E-58-FE-3A-EA:5      | 94-9F-3E-C1-3B-99:8      | 5C-AA-FD-00-22-36:1
-mac address       | 00:0E:58:FE:3A:EA        | 94:9F:3E:C1:3B:99        | 5C:AA:FD:00:22:36
-_UUID_            | RINCON_000E58FE3AEA01400 | RINCON_949F3EC13B9901400 | RINCON_5CAAFD00223601400
-type              | Play:3                   | Beam                     | Play:5
+SONOS-Playername  |Bad                      |Wohnzimmer              |Küche
+:---------------- |:----------------------  |:---------------------- |:------------------------
+config name       |bath                     |living                  |kitchen
+ip address        |192.168.178.35           |192.168.178.36          |192.168.178.37
+serial number     |00-0E-58-FE-3A-EA:5      |94-9F-3E-C1-3B-99:8     |5C-AA-FD-00-22-36:1
+mac address       |00:0E:58:FE:3A:EA        |94:9F:3E:C1:3B:99       |5C:AA:FD:00:22:36
+UUID              |RINCON_000E58FE3AEA01400 |RINCON_949F3EC13B9901400|RINCON_5CAAFD00223601400
+type              |Play:3                   |Beam                    |Play:5
 
 There is one more player named  "A E.r_k-er:1" (config name Wintergarden) - but that one is usually off and for testing.
 
-The so-called baseUrl is built from ip-address and port: <http://192.168.178.37:1400>
+UUID = `RINCON_${macAddressDigitsOnly}0${port}`
 
-## CurrentURI: Queue, streams, lines, and joined
+baseUrl is is `http://${ipaddress}:${port}`
 
-CurrentURI is usually set via SetAVTransportURI.
+## 2. TransportURI
 
-Type         | CurrentUri
-:----------  | :------------------------------
-_SONOS-Queue_| x-rincon-queue:${uuid}#0
-TV           | x-sonos-htastream:${uuid}:spdif
-Line in      | x-rincon-stream:${UUID}
-stream       | x-sonosapi-radio:*
-stream       | x-sonosapi-stream:*
-stream       | x-rincon-mp3radio:*
-stream (app) | x-sonos-vli:*
-joined       | x-rincon:${UUID of coordinator}
+player.play.streamhttp - node-sonos: `setAVTransportURI`
+
+Type                  | TransportURI prefix
+:-------------------- |:------------------------------
+joiner                |x-rincon:${UUID of coordinator}
+SONOS-Queue           |x-rincon-queue:${UUID}#0
+SONOS-Playlist        |file:///jffs/settings/savedqueues.rsq#
+TV                    |x-sonos-htastream:${UUID}:spdif
+Line in               |x-rincon-stream:${UUID}
+Music Library         |x-file-cifs:*
+Music Library Album   |x-rincon-playlist:${UUID}#A:ALBUM*
+stream, Amazon station|x-sonosapi-radio:*
+stream, TuneIn        |x-sonosapi-stream:*
+stream                |x-rincon-mp3radio:*
+stream (app)          |x-sonos-vli:*
+Spotify               |x-sonos-spotify:spotify*
+Napster               |x-sonos-http:ondemand*
+Napster playlist      |x-rincon-cpcontainer:*
+Amazon album/playlist |x-rincon-cpcontainer:*
+Spotify album/playlist|x-rincon-cpcontainer:*
+Amazon track          |x-sonosapi-hls-static:*
 
 TV and line are only available on specific player.
 
-## 1. LINES: Activate Line In / TV and play
+- TuneIn `x-sonosapi-stream:s42824?sid=254&flags=8224&sn=0`
+- Amazon `x-sonosapi-radio:catalog%2fstations%2***%2f%23chunk-***?sid=201&flags=8300&sn=14`
+- Internet `x-rincon-mp3radio://http://www.fritz.de/live.m3u`
+- Internet `x-rincon-mp3radio://http://live.radioarabella.de/stream?ref=radioarabella.de`
 
-n-r-c-s-p: Control Player `activate_avtransport`
 
-node-sonos: `setAVTransportURI`
+Caution: Part of the amazon string is masked with ***.
 
-- Line In Play5: `x-rincon-stream:${uuid}`
-- TV in Beam (also working for Playbar): `x-sonos-htastream:${uuid}:spdif`
-
-## 2. STREAMS: Play a Radio Station
-
-n-r-c-s-p: Using "My Sonos" / "Universal". Works for TuneIn, AmazonPrime, Apple, Deezer, Napster, ...
-
-`play.export` uses node-sonos `setAVTransportURI`.
-
-### TuneIn id
-
-n-r-c-s-p: Universal `play.tunein`
-
-node-sonos: `playTuneinRadio` - generating metadata and using `setAVTransportURI`
-
-TuneIn Radio id is a string with leading digits e. g. s24896.
-
-How to get id: Either play station and use Get Status `get_mediainfo`, property CurrentURI or
-add station to My Sonos and use Manage Radio `get_mysonos`, property radioId.
-
-## Simple http
-
-n-r-c-s-p: Manage Radio `play_httpradio`
-
-node-sonos: `setAVTransportURI`
-
+More radio stations (are here) - you must add the x-rincon-mp3radio
 - <http://live.radioarabella.de/stream?ref=radioarabella.de>
 - <http://www.fritz.de/live.m3u>
 - <http://br-br1-obb.cast.addradio.de/br/br1/obb/mp3/128/stream.mp3>
@@ -86,23 +74,24 @@ node-sonos: `setAVTransportURI`
 - <http://br-bayernplus-live.cast.addradio.de/br/bayernplus/live/mp3/128/stream.mp3>
 - <http://br-puls-live.cast.addradio.de/br/puls/live/mp3/128/stream.mp3>
 
-## Full uri
+**CurrentURI** is of type TransportURI
 
-n-r-c-s-p: Control Player `activate_avtransport`
-node-sonos: `setAVTransportURI`
+## 3. STREAMS: Play a Radio Station
 
-- TuneIn `x-sonosapi-stream:s42824?sid=254&flags=8224&sn=0`
-- Amazon `x-sonosapi-radio:catalog%2fstations%2***%2f%23chunk-***?sid=201&flags=8300&sn=14`
-- Internet `x-rincon-mp3radio://http://www.fritz.de/live.m3u`
-- Internet `x-rincon-mp3radio://http://live.radioarabella.de/stream?ref=radioarabella.de`
+Using "My Sonos" / "Universal". Works for TuneIn, AmazonPrime, Apple, Deezer, Napster, ...
 
-Both, the first and last activates Radio Arabella.
+`play.export` uses node-sonos `setAVTransportURI`.
 
-Caution: Part of the amazon string is masked with ***.
+### TuneIn id
 
-***
+Universal `play.tunein`  - node-sonos: `playTuneinRadio` - generating metadata and using `setAVTransportURI`
 
-## 3. _SONOS-Queue_: Insert a playlist, album, song and activate/play
+TuneIn Radio id is a string with leading digits e. g. s24896.
+
+How to get id: Either play station and use `group.get.trackplus` or add station to My Sonos 
+and use `mysonos.get.items`.
+
+## 4. SONOS-Queue: Insert a playlist, album, song and activate/play
 
 ### Insert Playlist
 
@@ -112,7 +101,7 @@ Music Library and _SONOS-Playlist_ can be inserted without adding them to My Son
 
 #### Music Library (recommended to use My Sonos)
 
-n-r-c-s-p: Manage Queue `insert_musiclibrary_playlist`
+`library.export.playlist`
 
 node-sonos: `queue`
 
@@ -120,9 +109,7 @@ node-sonos: `queue`
 
 #### _SONOS-Playlist_
 
-n-r-c-s-p: Manage Queue `insert_sonos_playlist`
-
-node-sonos: `queue`
+`group.play.queue` - node-sonos: `queue`
 
 `file:///jffs/settings/savedqueues.rsq#8`
 
