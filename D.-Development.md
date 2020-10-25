@@ -28,15 +28,15 @@ baseUrl is is `http://${ipaddress}:${port}`
 
 player.play.streamhttp - node-sonos: `setAVTransportURI`
 
-Type                  | TransportURI prefix
+Type                  |TransportURI prefix
 :-------------------- |:------------------------------
 joiner                |x-rincon:${UUID of coordinator}
-SONOS-Queue           |x-rincon-queue:${UUID}#0
-SONOS-Playlist        |file:///jffs/settings/savedqueues.rsq#
+_SONOS-Queue_         |x-rincon-queue:${UUID}#0
+_SONOS-Playlist_      |file:///jffs/settings/savedqueues.rsq#
 TV                    |x-sonos-htastream:${UUID}:spdif
 Line in               |x-rincon-stream:${UUID}
-Music Library         |x-file-cifs:*
-Music Library Album   |x-rincon-playlist:${UUID}#A:ALBUM*
+_Music-Library_       |x-file-cifs:*
+_Music-Library_ Album |x-rincon-playlist:${UUID}#A:ALBUM*
 stream, Amazon station|x-sonosapi-radio:*
 stream, TuneIn        |x-sonosapi-stream:*
 stream                |x-rincon-mp3radio:*
@@ -95,9 +95,9 @@ How to get id: Either play station and use `group.get.trackplus` or add station 
 
 Using "My Sonos" - export.item and "Univeral" nodes play.export are the recommended ways to insert songs into the _SONOS-Queue_.
 
-Music Library and _SONOS-Playlist_ can be inserted without adding them to My Sonos.
+_Music-Library_ and _SONOS-Playlist_ can be inserted without adding them to My Sonos.
 
-#### Music Library (recommended to use My Sonos)
+#### Music-Library (recommended to use My Sonos)
 
 `library.export.playlist`
 
@@ -115,23 +115,18 @@ node-sonos: `queue`
 
 #### http
 
-n-r-c-s-p: Manage Queue `insert_uri`
-
 node-sonos: `queue`
 
 - song `https://archive.org/download/testmp3testfile/mpthreetest.mp3`
 
-#### Music Library
+#### Music-Library
 
-n-r-c-s-p: Manage Queue `insert_uri`
 node-sonos: `queue`
 
 - song `x-file-cifs://nas2019/Multimedia/Music/MyMusic/Rihanna/Diamonds/Rihanna%20-%20Diamonds.mp3`
 - album `x-rincon-playlist:RINCON_000E58FE3AEA01400#A:ALBUM/Diamond%20Life`
 
-### Activate Queue(must not be empty) and play first song
-
-n-r-c-s-p: Manage Queue `activate_queue`
+### Activate SONOS-Queue(must not be empty) and play first song
 
 node-sonos: `selectQueue` (-> setAVTransportURI with `x-rincon-queue:RINCON_5CAAFD00223601400#0`)
 

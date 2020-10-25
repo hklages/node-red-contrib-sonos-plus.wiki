@@ -10,7 +10,7 @@ Official [user guide](https://www.sonos.com/support/en/sonos-user-guide/index.ht
 
 Sources for the first two types are:
 
-* **Music libraries**, a collection of tracks, usually hosted on a NAS server or PC in the network. Music libraries have to be set up in the SONOS APP with "manage music libraries".
+* **Music-Library**, a collection of tracks, usually hosted on a NAS server or PC in the network. Music-Library has to be set up in the SONOS APP with "manage music libraries".
 * **Music services** like TuneIn, Amazon, Spotify, Deezer, etc. Music services have to be added to the SONOS APP except for the build-in service TuneIn and Sonos Radio.
 * Other sources like music on the smartphone.
 
@@ -24,18 +24,19 @@ A stream is typically chosen from TuneIn or Amazon, etc but you can also provide
 
 The _SONOS-Queue_ can be filled by queuing (adding/inserting) tracks from a playlist, album or even by inserting tracks step by step. Only a non-empty _SONOS-Queue_ can be activated (that starts playing). There are several operating modes, for instance, normal and shuffle. Shuffle will reorder the tracks in the queue in random order. There are commands to flush the queue, reorder the sequence, delete ranges, play a track at a specific position, save as playlist, ...
 
-## ![#3388FF](https://placehold.it/18/3388FF?text=+) Playlists
+## ![#3388FF](https://placehold.it/18/3388FF?text=+) Playlists and SONOS-Playlists
 
 There are different types of playlists:
 
 * _SONOS-Playlists_ can easily be created, modified, stored, renamed, deleted, tracks reordered or replaced with the SONOS APP (e. g. save current queue). _SONOS-Playlist_s are stored within the SONOS system. Their file name is something like `file:///jffs/settings/savedqueues.rsq#28`
 * Playlists from other music services. These can not be modified in the SONOS App. Some services provide their own tools to create and modify playlists.
-* Playlists from a music library.
+* Playlists from the _Music-Library_.
 
 Hint: Don't mix up _SONOS-Playlist_s with the _SONOS-Queue_.
-Hint: Don't mix up _SONOS-Playlist_s with My Sonos.  
 
-## ![#3388FF](https://placehold.it/18/3388FF?text=+) MY SONOS
+Hint: Don't mix up _SONOS-Playlist_s with _My-Sonos_.  
+
+## ![#3388FF](https://placehold.it/18/3388FF?text=+) MY-SONOS
 
 > My Sonos is great for those things you love listening to all the time. Adding your favorites to My Sonos makes them much more accessible, requiring just a quick tap in the bottom left of the app. Once added, there is no need to search for them or open your chosen music streaming service to find them. It works for playlists, tracks, radio stations, bands, and artists.
 

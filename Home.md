@@ -110,15 +110,17 @@ Flow export: `[{"id":"2d329f5a.67a8f","type":"inject","z":"978eb95a.7e19f8","nam
 
 WordToBeExplained    |Meaning
 :------------------ |:---------
-SONOS-Playername    |The SONOS player name being shown in the app, e. g. Küche
-SONOS-Queue         |The one and only _SONOS-Queue_. Every SONOS player has one queue
+SONOS-Playername    |The SONOS player name being shown in the app, e. g. Küche. Don't Mix it up with the SONOS config node name.
+SONOS-Queue         |The one and only (per player) SONOS queue.
 SONOS-Playlist      |A playlist, created inside the SONOS system. Is available on all player in household
+Music-Library       |The build in music library" - usually based on one or more NAS server
+My-Sonos            |The "My Sonos" favorites - see SONOS-App, tab with star shape. Has categories Recently Played, Albums, Audiobooks, Playlists, Podcasts, Shows, Songs, Stations, , ...
 coordinator         |In every group (also when stand alone) there is exactly one coordinator
 joiner              |All non-coordinator in a group. There are none in a group with 1 player (stand alone player)
-stereopair          | Two players bind together - each for left/right channel. They act as one player (the other one is hidden)
-URI                 | A Uniform Resource Identifier (URI) is a string of characters that unambiguously identifies a particular resource. To guarantee uniformity, all URIs follow a predefined set of syntax rules, but also maintain extensibility through a separately defined hierarchical naming scheme (e.g. http://). <https://en.wikipedia.org/wiki/Uniform_Resource_Identifier>
-UUID                | A universally unique identifier (_UUID_) is a 128-bit number used to identify information in computer systems such as 'RINCON_949F3EC13B9901400'
-UDN                 | Unique Device Name such as 'uuid:RINCON_949F3EC13B9901400' (uuid:\<UUID\>)
+stereopair          |Two players bind together - each for left/right channel. They act as one player (the other one is hidden)
+URI                 |A Uniform Resource Identifier (URI) is a string of characters that unambiguously identifies a particular resource. To guarantee uniformity, all URIs follow a predefined set of syntax rules, but also maintain extensibility through a separately defined hierarchical naming scheme (e.g. http://). <https://en.wikipedia.org/wiki/Uniform_Resource_Identifier>
+UUID                |A universally unique identifier (_UUID_) is a 128-bit number used to identify information in computer systems such as 'RINCON_949F3EC13B9901400'
+UDN                 |Unique Device Name such as 'uuid:RINCON_949F3EC13B9901400' (uuid:\<UUID\>)
 
 ### Group Volume
 
@@ -132,5 +134,5 @@ Type               |Valid values
 :------------------|:-----------
 Player with TV     |'Sonos Beam'  'Sonos Playbar'  'Sonos Playbase'  'Sonos Arc'
 Playback states    |'stopped'  'playing'  'paused'  'transitioning'  'no_media'
-Queue modes        |'NORMAL'  'REPEAT_ONE'  'REPEAT_ALL'  'SHUFFLE'  'SHUFFLE_NOREPEAT'  'SHUFFLE_REPEAT_ONE'
-Actions            | 'Set' 'Stop' 'Pause' 'Play' 'X_DLNA_SeekTime' 'Next' 'X_DLNA_SeekTrackNr'
+_SONOS_Queue_ modes|'NORMAL'  'REPEAT_ONE'  'REPEAT_ALL'  'SHUFFLE'  'SHUFFLE_NOREPEAT'  'SHUFFLE_REPEAT_ONE'
+Actions            |'Set' 'Stop' 'Pause' 'Play' 'X_DLNA_SeekTime' 'Next' 'X_DLNA_SeekTrackNr'

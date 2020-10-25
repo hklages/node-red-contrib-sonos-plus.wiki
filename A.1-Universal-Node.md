@@ -130,13 +130,13 @@ Outputs an array of queue items. Each item is an object.
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 out  |payload         |array of objects  |_SONOS-Queue_ items
-out  |.[].id          | string           |id  
-out  |.[].parentID    | string           |parent id
-out  |.[].title       | string           |title
-out  |.[].artist      | string           |artist name
-out  |.[].album       | string           |album name
-out  |.[].albumArtURI | string           |URI, album Art
-out  |.[].uri         | string           |URI, content
+out  |.[].id          |string           |id  
+out  |.[].parentID    |string           |parent id
+out  |.[].title       |string           |title
+out  |.[].artist      |string           |artist name
+out  |.[].album       |string           |album name
+out  |.[].albumArtURI |string           |URI, album Art
+out  |.[].uri         |string           |URI, content
 
 #### group.get.sleeptimer
 
@@ -145,7 +145,7 @@ Outputs sleeptimer.
 |||||
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
-out  |payload         |string            | the time in format h:mm:ss or if not set 'no time set'
+out  |payload         |string            |the time in format h:mm:ss or if not set 'no time set'
 
 #### group.get.state
 
@@ -363,7 +363,7 @@ Sets current _SONOS-Queue_ mode.
 
 |||||
 :--- |:-------------- |:---------------- |:---
-in   |payload         |string            | queue mode such as SHUFFLE [see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values).
+in   |payload         |string            |queue mode such as SHUFFLE [see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values).
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
 #### group.set.sleeptimer
@@ -398,7 +398,7 @@ in   |playerName      |number/string-optional   |_SONOS-Playername_, overrules c
 
 Creates a new group based on payload.
 
-|||||  
+|||||
 :--- |:-------------- |:---------------- |:---
 in   |payload         |string, csv       |comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.
 
@@ -408,16 +408,16 @@ Creates a new stereopair of players - one for left one for right channel. Afterw
 Right player gets hidden/invisible. This command only works for specific type of SONOS players. Config node defines the right player.  
 > payload and playerNameRight are required! Config node player is always being overruled!
 
-|||||  
+|||||
 :--- |:-------------- |:---------------- |:---
-in   |payload         |string            |left player name
-in   |playerNameRight |string            |defines the right player name
+in   |payload         |string            |left _SONOS_Playername
+in   |playerNameRight |string            |right _SONOS_Playername_
 
 #### household.get.groups
 
 Outputs an array of all groups in household. Each group is an array of player objects. The coordinator is the first element (index 0). Invisible members are not shown.
 
-|||||  
+|||||
 :--- |:-------------- |:---------------- |:---
 out  |payload         |array of array of objects |all groups with all members (object)
 out  |.[].urlHostname |string            |such as '192.168.178.37'
@@ -431,7 +431,7 @@ out  |.[].invisible   |boolean           |player is hidden, invisible
 
 Outputs an array of all available _SONOS-Playlist_s. Each item is an object.
 
-|||||  
+|||||
 :--- |:-------------- |:---------------- |:---
 out  |payload         |Object            |all groups with all members (object)
 out  |.[].albumArt    |string            |URI, albumArt  
@@ -464,7 +464,7 @@ Separates a stereopair of players.
 
 |||||
 :--- |:-------------- |:---------------- |:---
-in   |payload         |string            |SONOS player name of the left player
+in   |payload         |string            |_SONOS-Playername_ of the left player
 
 #### household.test.player
 
@@ -473,7 +473,7 @@ Tests whether a player is available. The player in config node should be differe
 |||||
 :--- |:-------------- |:---------------- |:---
 in   |payload         |string            |_SONOS-Playername_ to be checked
-out  |payload         |boolean           | true if available
+out  |payload         |boolean           |true if available
 
 ### Joiner Commands
 
@@ -532,13 +532,13 @@ Outputs the device properties.
 |||||
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
-out  |payload         |object            | see below
-out  |.playerName     | string           | _SONOS-Playername_ such 'Küche'
-out  |.uuid           | string           | player _UUID_ such as 'RINCON_949F3EC13B9901400'
-out  |.serialNum      | string           | serial number such as '94-9F-3E-C1-3B-99:8'
-out  |.MACAddress     | string           | mac address such as '94:9F:3E:C1:3B:99'
-out  |.friendlyName   | string           | friendly name such as '192.168.178.36 - Sonos Beam'
-out  |.modelName      | string           | model name such as 'Sonos Beam
+out  |payload         |object           |see below
+out  |.playerName     |string           |_SONOS-Playername_ such 'Küche'
+out  |.uuid           |string           |player _UUID_ such as 'RINCON_949F3EC13B9901400'
+out  |.serialNum      |string           |serial number such as '94-9F-3E-C1-3B-99:8'
+out  |.MACAddress     |string           |mac address such as '94:9F:3E:C1:3B:99'
+out  |.friendlyName   |string           |friendly name such as '192.168.178.36 - Sonos Beam'
+out  |.modelName      |string           |model name such as 'Sonos Beam
 
 and more!
 
@@ -557,7 +557,7 @@ Outputs the current role.
 |||||
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
-out  |payload         |string            | standalone \| joiner \| coordinator  
+out  |payload         |string            |standalone \|joiner \|coordinator  
 out  |playerName      |string            |_SONOS-Playername_
 
 #### player.get.volume
@@ -580,10 +580,19 @@ Recommendation: Use household.create.group, player.become.standalone
 Special command to set the AVTransport state. It can be used to switch to line in, TV, ... and even join a group.
 
 |||||
-:--- |:-------------- |:---------------- |:---
-in   |payload         |string            |new avTransport such as: x-rincon-stream:RINCON_5CAAFD00223601400 (last digits: mac + 0 + port)
+:--- |:-------------- |:-------------------- |:---
+in   |payload         |string                |new avTransport such as: x-rincon-stream:RINCON_5CAAFD00223601400 (last digits: mac + 0 + port)
 in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
-in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
+in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
+
+#### player.play.tv
+
+Activates the TV at the given player. If player belongs to group (as joiner) it will leave the group.
+
+|||||
+:--- |:-------------- |:-------------------- |:---
+in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
+in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
 #### player.set.bass player.set.subgain player.set.treble
 

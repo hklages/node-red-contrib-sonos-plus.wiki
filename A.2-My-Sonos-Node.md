@@ -4,7 +4,7 @@ There are 2  command categories:
 
 * mysonos: commands are related to My Sonos favorites (see the My Sonos tab - a star - in your SONOS app)
 
-* library: commands are related to the Music Library, usually hosted on a NAS server in you local network. It has to be made accessible with SONOS app.
+* library: commands are related to the _Music-Library_, usually hosted on a NAS server in you local network. It has to be made accessible with SONOS app.
 
 ## Commands
 
@@ -36,13 +36,13 @@ out  |.[].metadata    |string             |metadata, \<DIDL-Lite\>: provides add
 out  |.[].sid         |string             |service provider id to identify the service
 out  |.[].upnpClass   |string             |can be used for further processing of URI
 out  |.[].processingType|string           |either 'stream' or 'queue' - used for further processing of URI
-out  |.[].radioId     | string            |if item is TuneIn station: TuneIn radio id
+out  |.[].radioId     |string            |if item is TuneIn station: TuneIn radio id
 
 #### mysonos.stream.item and mysonos.queue.item
 
 both are shortcuts and play the selected item. Disadvantage is that you have to choose the right command. Recommendation: Use **mysonos.export.item**
 
-### Music Library Commands
+### Music-Library Commands
 
 #### library.export.album
 
@@ -51,7 +51,7 @@ Outputs album object - first one matching search string. The data work together 
 |||||
 :--- |:-------------- |:----------------- |:---
 in   |payload         |string             |search string to identify the album - field title
-out  |payload         |objects            | see beneath
+out  |payload         |objects            |see beneath
 out  |.uri            |string             |URI, can be used together with payload.metadata to play that item
 out  |.metadata       |string             |metadata, \<DIDL-Lite\>: provides additional information
 out  |.queue          |boolean            |is true if queue ist use
@@ -77,11 +77,11 @@ out  |.[].artist      |string                    |artist
 
 #### library.export.playlist
 
-Outputs a Music Library playlist - first one matching search string. The data work together with Universal node `group.play.export`.
+Outputs a _Music-Library_ playlist - first one matching search string. The data work together with Universal node `group.play.export`.
 
 |||||
 :--- |:-------------- |:--------------- |:---
-in   |payload         |string           |search string to identify the Music Library playlist - field title.
+in   |payload         |string           |search string to identify the _Music-Library_ playlist - field title.
 out  |payload         |array of objects |Each item is object (see above)
 out  |.uri            |string           |URI, can be used together with payload.metadata to play that item
 out  |.metadata       |string           |metadata, \<DIDL-Lite\>: provides additional information
@@ -89,7 +89,7 @@ out  |.queue          |boolean          |usually true as playlists have to be qu
 
 #### library.get.playlists
 
-Outputs an array of all Music library playlists. Each playlist is an object.
+Outputs an array of all _Music-Library_ playlists. Each playlist is an object.
 
 |||||
 :--- |:-------------- |:----------------- |:---
