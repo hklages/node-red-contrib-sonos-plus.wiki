@@ -348,9 +348,18 @@ Moves forward/backward to given relative (ot current position) position in curre
 in   |payload         |string                |new position in format +hh:mm:ss or -hh:mm:ss (back)
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
-#### group.set.crossfade group.set.mutestate/
+#### group.set.crossfade
 
-Sets current group parameter for these items.  
+Sets current group parameter crossfade state - must be supported by current playing content.
+
+|||||
+:--- |:-------------- |:-------------------- |:---
+in   |payload         |string                |on\|off
+in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
+
+#### group.set.mutestate
+
+Sets current group mute state.  
 
 |||||
 :--- |:-------------- |:-------------------- |:---
