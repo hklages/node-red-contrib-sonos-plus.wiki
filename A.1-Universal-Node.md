@@ -419,7 +419,9 @@ in   |playerName      |number/string-optional   |_SONOS-Playername_, overrules c
 
 Creates a new group based on payload.
 
-Caution: For the payload a strict REGEX check is used and will throw an error. See the following table for details. The names are SONOS-Playernames and NOT the config names!
+Caution: For the payload (csv list) a strict REGEX check is used and will throw an error. See the following table for details. The names are SONOS-Playernames and NOT the config names!
+
+In case you prefer JSON over csv, please use the Node-RED build in "csv" node to convert from JSON to csv (with default option comma).
 
 |||||
 :--- |:-------------- |:---------------- |:---
