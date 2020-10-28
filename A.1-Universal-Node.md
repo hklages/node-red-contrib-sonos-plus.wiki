@@ -349,7 +349,6 @@ in   |playerName      |string-optional       |_SONOS-Playername_, overrules conf
 
 Moves forward/backward to given relative (ot current position) position in current song. This is only supported by some content - see group.get.actions.
 
-
 Caution: For the payload a strict REGEX check is used and will throw an error. See the following table for details.
 
 |||||
