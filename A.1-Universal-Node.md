@@ -232,12 +232,14 @@ in   |playerName      |string-optional       |_SONOS-Playername_, overrules conf
 
 Plays the given content (means notification) and then returns to the previous content (stations, track in _SONOS-Queue_). If volume is given all players uses the new volume for the notification!!!
 
+Caution: For the payload a strict REGEX check is used and will throw an error. See the following table for details.
+
 |||||
 :--- |:-------------- |:-------------------- |:---
 in   |payload         |string                |URI, content being played as notification  
 in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
 in   |sameVolume      |boolean-optional      |if exist and false: set new volume only on coordinator
-in   |duration        |string-optional       |if exist: overrules the internal calculation for the notification. Format hh:mm:ss
+in   |duration        |string-optional       |REGEX check. if exist: overrules the internal calculation for the notification. Format hh:mm:ss. Don't add additional blanks or whitespace.
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
 #### group.play.queue
@@ -285,9 +287,11 @@ in   |sameVolume      |boolean-optional      |if exist and true: set volume on a
 
 Starts playing the given TuneIn radio station. If volume is given, the given player will use that volume.
 
+Caution: For the payload a strict REGEX check is used and will throw an error. See the following table for details.
+
 |||||
 :--- |:-------------- |:-------------------- |:---
-in   |payload         |string                |the TuneIn radio station id such as 's97033'
+in   |payload         |string                |REGEX check. the TuneIn radio station id such as 's97033'. Don't add additional blanks or whitespace.
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
@@ -334,18 +338,23 @@ in   |playerName      |string-optional       |_SONOS-Playername_, overrules conf
 
 Moves to given absolute position in current song. This is only supported by some content - see group.get.actions.
 
+Caution: For the payload a strict REGEX check is used and will throw an error. See the following table for details.
+
 |||||
 :--- |:-------------- |:-------------------- |:---
-in   |payload         |string                |new position in format hh:mm:ss
+in   |payload         |string                |REGEX check: new position in format hh:mm:ss. Don't add additional blanks or whitespace.
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
 #### group.seek.delta
 
 Moves forward/backward to given relative (ot current position) position in current song. This is only supported by some content - see group.get.actions.
 
+
+Caution: For the payload a strict REGEX check is used and will throw an error. See the following table for details.
+
 |||||
 :--- |:-------------- |:-------------------- |:---
-in   |payload         |string                |new position in format +hh:mm:ss or -hh:mm:ss (back)
+in   |payload         |string                |REGEX check: new position in format +hh:mm:ss or -hh:mm:ss (back). Don't add additional blanks or whitespace.
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
 #### group.set.crossfade
@@ -370,18 +379,22 @@ in   |playerName      |string-optional       |_SONOS-Playername_, overrules conf
 
 Sets current _SONOS-Queue_ mode.
 
+Caution: For the payload a strict REGEX check is used and will throw an error. See the following table for details.
+
 |||||
 :--- |:-------------- |:---------------- |:---
-in   |payload         |string            |queue mode such as SHUFFLE [see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values).
+in   |payload         |string            |REGEX check: queue mode such as SHUFFLE. Mixed case is allowed. [see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values).
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
 #### group.set.sleeptimer
 
 Sets the new sleeptimer.
 
+Caution: For the payload a strict REGEX check is used and will throw an error. See the following table for details.
+
 |||||
 :--- |:-------------- |:---------------- |:---
-in   |playerName      |string            |new sleep timer in format hh:mm:ss
+in   |playerName      |string            |REGEX check. new sleep timer in format hh:mm:ss. Don't add additional blanks or whitespace.
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
 #### group.toggle.playback
@@ -407,9 +420,11 @@ in   |playerName      |number/string-optional   |_SONOS-Playername_, overrules c
 
 Creates a new group based on payload.
 
+Caution: For the payload a strict REGEX check is used and will throw an error. See the following table for details. The names are SONOS-Playernames and NOT the config names!
+
 |||||
 :--- |:-------------- |:---------------- |:---
-in   |payload         |string, csv       |comma separated list of _SONOS player names_. First player will become _coordinator_ in that group.
+in   |payload         |string, csv       |REGEX check: comma separated list of _SONOS-Playernames_. First player will become _coordinator_ in that group. Don't add any additional blank or whitespace - just the _SONOS-Playernames_, separated by comma. _SONOS-Playernames_ must start with character or digit followed by blank ",:.-\_" character, digit. Only a few international characters are allowed ÄÖÜäöü. Let me know if you have a special _SONOS-Playername_.
 
 #### household.create.stereopair
 
@@ -467,7 +482,7 @@ All players in given group (defined by config node or msg.playerName) become sta
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
-#### household.seperate.stereopair
+#### household.separate.stereopair
 
 Separates a stereopair of players.
 
@@ -490,11 +505,13 @@ out  |payload         |boolean           |true if available
 
 The player leaves the group, plays the given notification (only on that joiner - not on any other members of the group) and then rejoins the group again. The command only works on joiner not on coordinator.
 
+Caution: For the property duration a strict REGEX check is used and will throw an error. See the following table for details.
+
 |||||
 :--- |:-------------- |:-------------------- |:---
 in   |payload         |object                |URI, content being played as notification  
 in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
-in   |duration        |string-optional       |if exist: overrules the internal calculation for the notification. Format hh:mm:ss
+in   |duration        |string-optional       |REGEX check. if exist: overrules the internal calculation for the notification. Format hh:mm:ss. Don't add additional blanks or whitespace.
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
 ### Player Commands
