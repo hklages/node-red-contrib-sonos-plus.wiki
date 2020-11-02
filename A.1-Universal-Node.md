@@ -205,7 +205,7 @@ Start playing content. Content must exist/have been set before.
 |||||
 :--- |:-------------- |:-------------------- |:---
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
-in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
+in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 
 #### group.play.export
@@ -216,7 +216,7 @@ Plays the given content. Payload should be exported by node My Sonos.
 :--- |:-------------- |:-------------------- |:---
 in   |payload         |object                |content, see node My Sonos, mysonos.export.item
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
-in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
+in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 in   |clearQueue      |boolean-optional      |if true and export.queue = true the queue is cleared. Default is true
 
@@ -232,12 +232,12 @@ in   |playerName      |string-optional       |_SONOS-Playername_, overrules conf
 
 Plays the given content (means notification) and then returns to the previous content (stations, track in _SONOS-Queue_). If volume is given all players uses the new volume for the notification!!!
 
-Caution: For the payload a strict REGEX check is used and will throw an error. See the following table for details.
+Caution: For msg.duration and msg.volume (if string) a strict REGEX check is used and will throw an error.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
 in   |payload         |string                |URI, content being played as notification  
-in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
+in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 in   |sameVolume      |boolean-optional      |if exist and false: set new volume only on coordinator
 in   |duration        |string-optional       |REGEX check. if exist: overrules the internal calculation for the notification. Format hh:mm:ss. Don't add additional blanks or whitespace.
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
@@ -249,7 +249,7 @@ Resumes playing tracks from the _SONOS-Queue_. _SONOS-Queue_ must not be empty. 
 |||||
 :--- |:-------------- |:-------------------- |:---
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
-in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
+in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 
 #### group.play.snap
@@ -280,7 +280,7 @@ Starts playing from _SONOS-Queue_ with the given track. _SONOS-Queue_ must not b
 :--- |:-------------- |:-------------------- |:---
 in   |payload         |string                |position in _SONOS-Queue_ - 1 to _SONOS-Queue_ length
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
-in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
+in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 
 #### group.play.tunein
@@ -293,7 +293,7 @@ Caution: For the payload a strict REGEX check is used and will throw an error. S
 :--- |:-------------- |:-------------------- |:---
 in   |payload         |string                |REGEX check. the TuneIn radio station id such as 's97033'. Don't add additional blanks or whitespace.
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
-in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
+in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 
 #### group.queue.uri
@@ -321,8 +321,8 @@ Removes the given tracks from the _SONOS-Queue_.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
-in   |payload         |number/string         |start position of tracks to be removed - 1 to end of _SONOS-Queue_
-in   |numberOfTracks  |number/string-optional|number of tracks, default is 1
+in   |payload         |string/number         |start position of tracks to be removed - 1 to end of _SONOS-Queue_. If string then REGEX check!
+in   |numberOfTracks  |string/number-optional|number of tracks, default is 1. If string then REGEX check!
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
 #### group.save.queue
@@ -411,7 +411,7 @@ Sets group volume [see group volume](https://github.com/hklages/node-red-contrib
 |||||
 :--- |:-------------- |:----------------------- |:---
 in   |payload         |string                   |new group volume in range of 0 .. 100 to given player
-in   |playerName      |number/string-optional   |_SONOS-Playername_, overrules config node player
+in   |playerName      |string/number-optional   |_SONOS-Playername_, overrules config node player. If string then REGEX check!
 
 ### Household commands
 
@@ -506,12 +506,12 @@ out  |payload         |boolean           |true if available
 
 The player leaves the group, plays the given notification (only on that joiner - not on any other members of the group) and then rejoins the group again. The command only works on joiner not on coordinator.
 
-Caution: For the property duration a strict REGEX check is used and will throw an error. See the following table for details.
+Caution: For msg.duration and msg.volume (if string) a strict REGEX check is done and will throw an error.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
 in   |payload         |object                |URI, content being played as notification  
-in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
+in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 in   |duration        |string-optional       |REGEX check. if exist: overrules the internal calculation for the notification. Format hh:mm:ss. Don't add additional blanks or whitespace.
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
@@ -523,7 +523,7 @@ Adjusts volume - base is current volume.
 
 |||||
 :--- |:-------------- |:---------------- |:---
-in   |payload         |number/string     |corresponding value + (increase), - (decrease)
+in   |payload         |string/number     |corresponding value + (increase), - (decrease). If string then REGEX check!
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
 #### player.become.standalone
@@ -609,7 +609,7 @@ Special command to set the AVTransport state. It can be used to switch to line i
 |||||
 :--- |:-------------- |:-------------------- |:---
 in   |payload         |string                |new avTransport such as: x-rincon-stream:RINCON_5CAAFD00223601400 (last digits: mac + 0 + port)
-in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
+in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
 #### player.play.tv
@@ -618,7 +618,7 @@ Activates the TV at the given player. If player belongs to group (as joiner) it 
 
 |||||
 :--- |:-------------- |:-------------------- |:---
-in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
+in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
 #### player.set.bass player.set.subgain player.set.treble
@@ -627,7 +627,7 @@ Sets device properties to the given values.
 
 |||||
 :--- |:-------------- |:---------------- |:---
-in   |payload         |number/string     |value in range -10 to 10
+in   |payload         |string/number     |value in range -10 to 10. If string then REGEX check!
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
 #### player.set.dialoglevel player.set.led player.set.loudness player.set.mutestate player.set.nightmode
@@ -645,5 +645,5 @@ Sets the device to the payload value.
 
 |||||
 :--- |:-------------- |:---------------- |:---
-in   |payload         |number/string     |value in range 0 to 100
+in   |payload         |string/string     |value in range 0 to 100. If string then REGEX check!
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
