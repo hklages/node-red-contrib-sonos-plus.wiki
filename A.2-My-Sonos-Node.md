@@ -27,16 +27,17 @@ out  |.queue       |boolean          |is true if queue ist use
 Outputs an array of all My Sonos items. Each items is an object.
 
 |||||
-:--- |:-------------- |:----------------- |:---
-out  |payload         |array of objects   |Each item is object (see above)
-out  |.[].title       |string             |item title
-out  |.[].albumArt    |string             |URI, album art - cover page, station logo, ...
-out  |.[].uri         |string             |URI, content
-out  |.[].metadata    |string             |metadata, \<DIDL-Lite\>: provides additional information
-out  |.[].sid         |string             |service provider id to identify the service
-out  |.[].upnpClass   |string             |can be used for further processing of URI
-out  |.[].processingType|string           |either 'stream' or 'queue' - used for further processing of URI
-out  |.[].radioId     |string            |if item is TuneIn station: TuneIn radio id
+:--- |:---------------- |:----------------- |:---
+out  |payload           |array of objects   |Each item is object (see above)
+out  |.[].title         |string             |item title
+out  |.[].artUri        |string             |URI, album art - cover page, station logo, ...
+out  |.[].uri           |string             |URI, content
+out  |.[].metadata      |string             |metadata, \<DIDL-Lite\>: provides additional information
+out  |.[].sid           |string             |Music service provider id to identify the service
+out  |.[].serviceName   |string             |Music service provider name
+out  |.[].upnpClass     |string             |can be used for further processing of URI
+out  |.[].processingType|string             |either 'stream' or 'queue' - used for further processing of URI
+out  |.[].radioId       |string             |if item is TuneIn station: TuneIn radio id
 
 #### mysonos.stream.item and mysonos.queue.item
 
@@ -55,8 +56,6 @@ out  |payload         |objects            |see beneath
 out  |.uri            |string             |URI, can be used together with payload.metadata to play that item
 out  |.metadata       |string             |metadata, \<DIDL-Lite\>: provides additional information
 out  |.queue          |boolean            |is true if queue ist use
-out  |.title          |string             |album title
-out  |.artist         |string             |artist
 
 #### library.get.albums
 
@@ -65,15 +64,17 @@ Search is fuzzy - for example: Ö will provide the Album named Ö from Herbert G
 Currently a maximum of 999 albums is provides.
 
 |||||
-:--- |:-------------- |:-----------------        |:---
-in   |searchTitle     |string - optional         |search string to identify the albums - field title
-in   |requestedCount  |string, number - optional |maximum number of albums being provided, default is 100
-out  |payload         |array of objects          |see beneath
-out  |.[].uri         |string                    |URI, can be used together with payload.metadata to play that item
-out  |.[].metadata    |string                    |metadata, \<DIDL-Lite\>: provides additional information
-out  |.[].queue       |boolean                   |is true if queue ist use
-out  |.[].title       |string                    |album title
-out  |.[].artist      |string                    |artist
+:--- |:---------------- |:-----------------        |:---
+in   |searchTitle       |string - optional         |search string to identify the albums - field title
+in   |requestedCount    |string, number - optional |maximum number of albums being provided, default is 100
+out  |payload           |array of objects          |see beneath
+out  |.[].uri           |string                    |URI, can be used together with payload.metadata to play that item
+out  |.[].metadata      |string                    |metadata, \<DIDL-Lite\>: provides additional information
+out  |.[].queue         |boolean                   |is true if queue ist use
+out  |.[].title         |string                    |album title
+out  |.[].artist        |string                    |artist
+out  |.[].artUri        |string                    |art uri
+out  |.[].processingType|string                    |processing type queue
 
 #### library.export.playlist
 
@@ -100,7 +101,7 @@ out  |.[].parentID    |string             |parent id - usually playlist
 out  |.[].title       |string             |playlist title
 out  |.[].artist      |string             |artist if available
 out  |.[].album       |string             |artist if available
-out  |.[].albumArtURI |string             |URI, album art - cover page, ...
+out  |.[].artUri      |string             |URI, album art - cover page, ...
 out  |.[].uri         |string             |URI, content
 
 #### library.queue.item

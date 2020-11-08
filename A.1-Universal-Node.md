@@ -127,16 +127,19 @@ out  |payload         |string            |such as playing, Stopped, ... Valid va
 Outputs an array of queue items. Each item is an object.
 
 |||||
-:--- |:-------------- |:---------------- |:---
-in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
-out  |payload         |array of objects  |_SONOS-Queue_ items
-out  |.[].id          |string           |id  
-out  |.[].parentID    |string           |parent id
-out  |.[].title       |string           |title
-out  |.[].artist      |string           |artist name
-out  |.[].album       |string           |album name
-out  |.[].albumArtURI |string           |URI, album Art
-out  |.[].uri         |string           |URI, content
+:--- |:---------------- |:--------------- |:---
+in   |playerName        |string-optional  |_SONOS-Playername_, overrules config node player
+out  |payload           |array of objects |_SONOS-Queue_ items
+out  |.[].id            |string           |id  
+out  |.[].title         |string           |title
+out  |.[].artist        |string           |artist name
+out  |.[].metadata      |string           |DIDL-Lite
+out  |.[].album         |string           |album name
+out  |.[].artUri        |string           |URI, album Art
+out  |.[].sid           |string           |Music service id
+out  |.[].upnpClass     |string           |UPnP Class
+out  |.[].processingType|string           | queue
+out  |.[].uri           |string           |URI, content
 
 #### group.get.sleeptimer
 
@@ -183,10 +186,13 @@ out  |payload         |object            |
 out  |.trackData      |object            |data related to the track: title, album, ...  
 out  |.mediaData      |object            |data related to media: CurrentURI, CurrentURIMetaData, ...
 out  |.positionData   |object            |additional data: TrackURI, TrackDuration, RelTime, ...  
-out  |.albumArtURL    |string            |URI, albumArt  
+out  |.artUri         |string            |URI, albumArt  
 out  |.title          |string            |current title
 out  |.artist         |string            |current artist
-out  |.radioId        |string            |TuneIn radio id if TuneIn is playing)
+out  |.radioId        |string            |TuneIn radio id if TuneIn is playing
+out  |.serviceId      |string            |Music service id
+out  |.serviceName    |string            |Music service name such as Spotify
+out  |.stationArtUri  |string            |Station art (if available)
 out  |.queueActivated |boolean           |true if _SONOS-Queue_ is activated
 
 #### group.get.volume
@@ -459,7 +465,7 @@ Outputs an array of all available _SONOS-Playlist_s. Each item is an object.
 |||||
 :--- |:-------------- |:---------------- |:---
 out  |payload         |Object            |all groups with all members (object)
-out  |.[].albumArt    |string            |URI, albumArt  
+out  |.[].artUri      |string            |URI, albumArt  
 out  |.[].title       |string            |_SONOS-Playlist_ title
 out  |.[].uri         |string            |URI
 out  |.[].upnpClass   |string            |upnp class
