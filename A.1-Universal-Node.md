@@ -238,6 +238,8 @@ in   |playerName      |string-optional       |_SONOS-Playername_, overrules conf
 
 Plays the given content (means notification) and then returns to the previous content (stations, track in _SONOS-Queue_). If volume is given all players uses the new volume for the notification!!!
 
+Depending on the required changes this command may take some seconds to complete. During this time there should not be any other commands as they might interfere (solution: queue commands)
+
 Caution: For msg.duration and msg.volume (if string) a strict REGEX check is used and will throw an error.
 
 |||||
@@ -427,6 +429,8 @@ Creates a new group based on payload.
 
 Caution: For the payload (csv list) a strict REGEX check is used and will throw an error. See the following table for details. The names are SONOS-Playernames and NOT the config names!
 
+Depending on the required changes this command may take some seconds to complete. During this time there should not be any other commands as they might interfere (solution: queue commands)
+
 In case you prefer JSON over csv, please use the Node-RED build in "csv" node to convert from JSON to csv (with default option comma).
 
 |||||
@@ -511,6 +515,8 @@ out  |payload         |boolean           |true if available
 #### joiner.play.notification
 
 The player leaves the group, plays the given notification (only on that joiner - not on any other members of the group) and then rejoins the group again. The command only works on joiner not on coordinator.
+
+Depending on the required changes this command may take some seconds to complete. During this time there should not be any other commands as they might interfere (solution: queue commands)
 
 Caution: For msg.duration and msg.volume (if string) a strict REGEX check is done and will throw an error.
 
