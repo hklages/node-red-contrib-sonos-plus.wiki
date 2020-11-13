@@ -45,6 +45,7 @@ Adjusts the group value based on the current group value [see group volume](http
 :--- |:-------------- |:---------------- |:---
 in   |payload         |number/string     |volume adjustment (delta), range -100 to 100
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
+out  |newVolume       |string            | new volume after adjustment
 
 #### group.cancel.sleeptimer
 
@@ -112,6 +113,20 @@ Outputs crossfade / mute state.
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 out  |payload         |string            |on\|off
+
+#### group.get.members
+
+Outputs an array with all members of curren group. Coordinator is first in array.  
+
+|||||
+:--- |:-------------- |:---------------- |:---
+in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
+out  |.[].urlHostname |string            |such as '192.168.178.37'
+out  |.[].port        |string            |such as '1400' (default)
+out  |.[].baseUrl     |string            |base urls such as <http://192.168.178.37:1400>
+out  |.[].sonosName   |string            |such as 'Küche'
+out  |.[].uuid        |string            |_UUID_ such as 'RINCON_5CAAFD00223601400'
+out  |.[].invisible   |boolean           |player is hidden, invisible
 
 #### group.get.playbackstate
 
@@ -271,7 +286,7 @@ in   |playerName      |string-optional       |_SONOS-Playername_, overrules conf
 
 #### group.play.streamhttp
 
-Plays the given content. If volume is given, the given player will use that volume.
+Plays the given http/https stream. If volume is given, the given player will use that volume.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
