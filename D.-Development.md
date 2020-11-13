@@ -11,7 +11,7 @@ Player may be identified by
 
 SONOS-Playername  |Bad                      |Wohnzimmer              |Küche
 :---------------- |:----------------------  |:---------------------- |:------------------------
-config name       |bath                     |living                  |kitchen
+configName        |bath                     |living                  |kitchen
 ip address        |192.168.178.35           |192.168.178.36          |192.168.178.37
 serial number     |00-0E-58-FE-3A-EA:5      |94-9F-3E-C1-3B-99:8     |5C-AA-FD-00-22-36:1
 mac address       |00:0E:58:FE:3A:EA        |94:9F:3E:C1:3B:99       |5C:AA:FD:00:22:36
@@ -22,7 +22,7 @@ There is one more player named  "A E.r_k-er:1" (config name Wintergarden) - but 
 
 UUID = `RINCON_${macAddressDigitsOnly}0${port}`
 
-baseUrl is is `http://${ipaddress}:${port}`
+baseUrl is is `http://${ipaddress}:${port}` such as "http://192.168.178.35:1400"
 
 ## 2. TransportURI
 
@@ -80,11 +80,9 @@ More radio stations (are here) - you must add the x-rincon-mp3radio
 
 Using "My Sonos" / "Universal". Works for TuneIn, AmazonPrime, Apple, Deezer, Napster, ...
 
-`play.export` uses node-sonos `setAVTransportURI`.
-
 ### TuneIn id
 
-Universal `play.tunein`  - node-sonos: `playTuneinRadio` - generating metadata and using `setAVTransportURI`
+Universal `group.play.tunein`
 
 TuneIn Radio id is a string with leading digits e. g. s24896.
 
@@ -102,13 +100,9 @@ _Music-Library_ and _SONOS-Playlist_ can be inserted without adding them to My S
 
 `library.export.playlist`
 
-node-sonos: `queue`
-
 `x-file-cifs://nas2019/Multimedia/Music/MyMusic/Playlists/ML10CC.wpl`
 
 #### _SONOS-Playlist_
-
-`group.play.queue` - node-sonos: `queue`
 
 `file:///jffs/settings/savedqueues.rsq#8`
 
@@ -116,22 +110,17 @@ node-sonos: `queue`
 
 #### http
 
-node-sonos: `queue`
-
 - song `https://archive.org/download/testmp3testfile/mpthreetest.mp3`
 
 #### Music-Library
 
-node-sonos: `queue`
-
 - song `x-file-cifs://nas2019/Multimedia/Music/MyMusic/Rihanna/Diamonds/Rihanna%20-%20Diamonds.mp3`
+
 - album `x-rincon-playlist:RINCON_000E58FE3AEA01400#A:ALBUM/Diamond%20Life`
 
 ### Activate SONOS-Queue(must not be empty) and play first song
 
 node-sonos: `selectQueue` (-> setAVTransportURI with `x-rincon-queue:RINCON_5CAAFD00223601400#0`)
-
-> Hint: the digit sequence is built from mac address and port 01400
 
 ## 5. Further information
 
