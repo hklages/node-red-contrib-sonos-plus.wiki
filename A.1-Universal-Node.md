@@ -335,7 +335,11 @@ It is recommended to use My Sonos instead.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
-in   |payload         |string                |Spotifiy UIR such as spotify:album:1TSZDcvlPtAnekTaItI3qO
+in   |payload         |string                |Spotifiy URI such as
+||||spotify:track:5AdoS3gS47x40nBNlNmPQ8
+||||spotify:album:1TSZDcvlPtAnekTaItI3qO
+||||     spotify:artistTopTracks:1dfeR4HaWDbWqFHLkxsg1d
+||||spotify:user:spotify:playlist:37i9dQZEVXbMDoHDwVN2tF'
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
 #### group.remove.tracks
