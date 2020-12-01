@@ -458,14 +458,14 @@ in   |payload         |string, csv       |REGEX check: comma separated list of _
 
 #### household.create.stereopair
 
-Creates a new stereopair of players - one for left one for right channel. Afterwards both act as one player.
-Right player gets hidden/invisible. This command only works for specific type of SONOS players. Config node defines the right player.  
+Creates a new stereopair of players - one for left, one for right channel. Afterwards both act as one player.
+Right player gets hidden/invisible. This command only works for specific type of SONOS players.
 > payload and playerNameRight are required! Config node player is always being overruled!
 
 |||||
 :--- |:-------------- |:---------------- |:---
-in   |payload         |string            |left _SONOS_Playername
-in   |playerNameRight |string            |right _SONOS_Playername_
+in   |payload         |string            |left _SONOS-Playername_
+in   |playerNameRight |string            |right _SONOS-Playername_
 
 #### household.get.groups
 
