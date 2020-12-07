@@ -119,14 +119,14 @@ out  |payload         |string            |on\|off
 Outputs an array with all members of curren group. Coordinator is first in array.  
 
 |||||
-:--- |:-------------- |:---------------- |:---
-in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
-out  |.[].urlHostname |string            |such as '192.168.178.37'
-out  |.[].port        |string            |such as '1400' (default)
-out  |.[].baseUrl     |string            |base urls such as <http://192.168.178.37:1400>
-out  |.[].sonosName   |string            |such as 'Küche'
-out  |.[].uuid        |string            |_UUID_ such as 'RINCON_5CAAFD00223601400'
-out  |.[].invisible   |boolean           |player is hidden, invisible
+:--- |:-------------- |:--------------- |:---
+in   |playerName      |string-optional  |_SONOS-Playername_, overrules config node player
+out  |.[].url         |string           |such as 'http://192.168.178.37:1400'
+out  |.[].sonosName   |string           |such as 'Küche'
+out  |.[].uuid        |string           |_UUID_ such as 'RINCON_5CAAFD00223601400'
+out  |.[].invisible   |boolean          |player is hidden, invisible
+out  |.[].channelMapSet|string          |channel Map - indicator for paired
+out  |.[].groupId     |string           |group id
 
 #### group.get.playbackstate
 
@@ -163,32 +163,31 @@ Outputs sleeptimer.
 |||||
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
-out  |payload         |string            |the time in format h:mm:ss or if not set 'no time set'
+out  |payload         |string            |the time in format h:mm:ss or if not set 'none'
 
 #### group.get.state
 
 Outputs several group states and properties.
 
 |||||
-:--- |:-------------- |:---------------- |:---
-in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
-out  |.playbackstate  |string            |valid values see chapter [see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values)  
-out  |.coordinatorName|string            |_SONOS-Playername_ of _coordinator_
-out  |.volume         |string            |group volume
-out  |.muteState      |string            |group mute state - on\|off  
-out  |.tvActivated    |boolean           |true if TV is activated  
-out  |.queueActivated |boolean           |true if _SONOS-Queue_ is activated  
-out  |.queueMode      |string            |_SONOS-Queue_ modes - [see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values)
-out  |.id             |string            |group id
-out  |.name           |string            |group name
-out  |.size           |number            |amount of members in group
-out  |.members        |array of object   |all members in _SONOS-Queue_, coordinator is first
-out  |..[].urlHostname|string            |such as '192.168.178.37'
-out  |..[].port       |string            |such as '1400' (default)
-out  |..[].baseUrl    |string            |base urls such as <http://192.168.178.37:1400>
-out  |..[].sonosName  |string            |such as 'Küche'
-out  |..[].uuid       |string            |_UUID_ such as 'RINCON_5CAAFD00223601400'
-out  |..[].invisible  |boolean           |player is hidden, invisible
+:--- |:-------------- |:--------------- |:---
+in   |playerName      |string-optional  |_SONOS-Playername_, overrules config node player
+out  |.playbackstate  |string           |valid values see chapter [see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values)  
+out  |.coordinatorName|string           |_SONOS-Playername_ of _coordinator_
+out  |.volume         |string           |group volume
+out  |.muteState      |string           |group mute state - on\|off  
+out  |.tvActivated    |boolean          |true if TV is activated  
+out  |.queueActivated |boolean          |true if _SONOS-Queue_ is activated  
+out  |.queueMode      |string           |_SONOS-Queue_ modes - [see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values)
+out  |.id             |string           |group id
+out  |.size           |number           |amount of members in group
+out  |.members        |array of object  |all members in _SONOS-Queue_, coordinator is first
+out  |.[].url         |string           |such as 'http://192.168.178.37:1400'
+out  |.[].sonosName   |string           |such as 'Küche'
+out  |.[].uuid        |string           |_UUID_ such as 'RINCON_5CAAFD00223601400'
+out  |.[].invisible   |boolean          |player is hidden, invisible
+out  |.[].channelMapSet|string          |channel Map - indicator for paired
+out  |.[].groupId     |string           |group id
 
 #### group.get.trackplus
 
@@ -474,12 +473,12 @@ Outputs an array of all groups in household. Each group is an array of player ob
 |||||
 :--- |:-------------- |:---------------- |:---
 out  |payload         |array of array of objects |all groups with all members (object)
-out  |.[].urlHostname |string            |such as '192.168.178.37'
-out  |.[].port        |string            |such as '1400' (default)
-out  |.[].baseUrl     |string            |base urls such as <http://192.168.178.37:1400>
+out  |.[].url         |string            |such as 'http://192.168.178.37:1400'
 out  |.[].sonosName   |string            |such as 'Küche'
 out  |.[].uuid        |string            |_UUID_ such as 'RINCON_5CAAFD00223601400'
 out  |.[].invisible   |boolean           |player is hidden, invisible
+out  |.[].channelMapSet|string           |channel Map - indicator for paired
+out  |.[].groupId     |string            |group id
 
 #### household.get.sonosplaylists
 

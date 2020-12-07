@@ -94,7 +94,7 @@ Outputs an array of all _Music-Library_ playlists. Each playlist is an object.
 
 |||||
 :--- |:-------------- |:----------------- |:---
-in   |size            |number             |size of retrieved playlists. Default is 200
+in   |requestedCount  |number             |size of retrieved playlists. Default is 200
 out  |payload         |array of objects   |Each item is an object/ playlist (see above)
 out  |.[].id          |string             |playlist id
 out  |.[].parentID    |string             |parent id - usually playlist
