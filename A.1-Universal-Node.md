@@ -65,7 +65,7 @@ in   |playerName      |string-optional   |_SONOS-Playername_, overrules config n
 
 #### group.create.snap
 
-Creates a snapshot of the given group. It includes the group playback state and for each group member additional data. That output can be directly used in group.restore.snapshot.
+Creates a snapshot of the given group. It includes the group playback state and for each group member additional data. That output can be directly used in group.restore.snapshot. The  queue state (shuffle, ...) is not captured.
 
 |||||
 :--- |:-------------- |:---------------- |:---
@@ -81,10 +81,9 @@ out  |.NrTracks       |string            |number of tracks
 out  |.Track          |number            |position in _SONOS-Queue_
 out  |.TrackDuration  |string            |duration of current track in format hh:mm:ss
 out  |.RelTime        |string            |position in track in format hh:mm:ss
-out  |.members        |array of object   |each member data, first member is coordinator in group
-out  |..[].urlHostname|string            |such as 192.168.178.37
-out  |..[].port       |string            |such as 1400 (default)
-out  |..[].sonosName  |string            |such as 'Küche'
+out  |.membersData    |array of object   |each member data, first member is coordinator in group
+out  |..[].urlOrigin  |string            |such as "http://192.168.178.37:1400"
+out  |..[].playerName |string            |such as 'Küche'
 out  |..[].volume     |string            |in range 0 to 100 - only if requested
 out  |..[].mutestate  |string            |on\|off - only if requested
 
@@ -122,7 +121,7 @@ Outputs an array with all members of curren group. Coordinator is first in array
 :--- |:-------------- |:--------------- |:---
 in   |playerName      |string-optional  |_SONOS-Playername_, overrules config node player
 out  |.[].url         |string           |such as 'http://192.168.178.37:1400'
-out  |.[].sonosName   |string           |such as 'Küche'
+out  |.[].playerName  |string           |such as 'Küche'
 out  |.[].uuid        |string           |_UUID_ such as 'RINCON_5CAAFD00223601400'
 out  |.[].invisible   |boolean          |player is hidden, invisible
 out  |.[].channelMapSet|string          |channel Map - indicator for paired
@@ -172,6 +171,7 @@ Outputs several group states and properties.
 |||||
 :--- |:-------------- |:--------------- |:---
 in   |playerName      |string-optional  |_SONOS-Playername_, overrules config node player
+out  |payload         |object           |
 out  |.playbackstate  |string           |valid values see chapter [see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values)  
 out  |.coordinatorName|string           |_SONOS-Playername_ of _coordinator_
 out  |.volume         |string           |group volume
@@ -183,7 +183,7 @@ out  |.id             |string           |group id
 out  |.size           |number           |amount of members in group
 out  |.members        |array of object  |all members in _SONOS-Queue_, coordinator is first
 out  |.[].url         |string           |such as 'http://192.168.178.37:1400'
-out  |.[].sonosName   |string           |such as 'Küche'
+out  |.[].playerName  |string           |such as 'Küche'
 out  |.[].uuid        |string           |_UUID_ such as 'RINCON_5CAAFD00223601400'
 out  |.[].invisible   |boolean          |player is hidden, invisible
 out  |.[].channelMapSet|string          |channel Map - indicator for paired
@@ -276,7 +276,7 @@ in   |sameVolume      |boolean-optional      |if exist and true: set volume on a
 
 #### group.play.snap
 
-Plays the given content which should have been created with command group.create.snap. If volume is given, the given player will use that volume.
+Plays the given content which should have been created with command group.create.snap. If volume is given, the given player will use that volume. The queue state (normal, shuffle, ...) and the group topology should not have changed!
 
 |||||
 :--- |:-------------- |:-------------------- |:---
@@ -474,7 +474,7 @@ Outputs an array of all groups in household. Each group is an array of player ob
 :--- |:-------------- |:---------------- |:---
 out  |payload         |array of array of objects |all groups with all members (object)
 out  |.[].url         |string            |such as 'http://192.168.178.37:1400'
-out  |.[].sonosName   |string            |such as 'Küche'
+out  |.[].playerName  |string            |such as 'Küche'
 out  |.[].uuid        |string            |_UUID_ such as 'RINCON_5CAAFD00223601400'
 out  |.[].invisible   |boolean           |player is hidden, invisible
 out  |.[].channelMapSet|string           |channel Map - indicator for paired
