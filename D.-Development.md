@@ -129,6 +129,6 @@ node-sonos:
 - `setAVTransportURI` uses `avTransportService().SetAVTransportURI` with generated metadata
 - `queue` uses uses `avTransportService().AddURIToQueue` with generated metadata
 
-## 6. Architecture
+## 6. Components (Free style :-)
 
 ![Components](https://user-images.githubusercontent.com/17273119/103280688-4b954b80-49d1-11eb-8128-5fb5496f4d39.png)
