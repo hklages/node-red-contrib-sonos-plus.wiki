@@ -131,4 +131,4 @@ node-sonos:
 
 ## 6. Architecture
 
-![Components](https://user-images.githubusercontent.com/17273119/103279646-85b11e00-49ce-11eb-9dbe-5b096d6da581.png)
+![Components](https://user-images.githubusercontent.com/17273119/103280176-06bce500-49d0-11eb-950c-5ccaca6d53cb.png)
