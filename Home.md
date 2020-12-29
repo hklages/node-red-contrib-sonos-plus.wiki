@@ -8,13 +8,19 @@
 
 Works well with [RedMatic!](https://github.com/rdmtc/RedMatic/blob/master/README.en.md)
 
-The picture above is a demonstrator based on `node-red-dashboard` and `node-red-contrib-sonos-plus`.
+The picture above is a demonstrator based on [dashboard](https://flows.nodered.org/node/node-red-dashboard) and [sonos-plus](https://flows.nodered.org/node/node-red-contrib-sonos-plus).
+
+Add your playlist, album, station from Spotify, Napster, Amazon, ... to "My Sonos" using the original SONOS app. Play any of these items by using the "My Sonos" node (command mysonos.export.item) in combination with "Universal node" (command group.play.export).
+
+Music-Library, SONOS-Playlists, TuneIn Radio stations are supported.
+
+Group players by using their SONOS-Playernames- change many properties such as trebble, bass, ...
 
 ## Quickstart
 
 ### Config Node For Every Player
 
-You can search in your local network for available SONOS player. Entering a valid, **static** ip address avoids player discovery during flow restart. That means less resources and higher stability.
+You can search in your local network for available SONOS player (ports should be open). Entering a valid, **static** ip address avoids player discovery during flow restart. That means less resources and higher stability.
 
 Further information: [Config node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.3-Config-Node)
 
@@ -134,5 +140,5 @@ Type               |Valid values
 :------------------|:-----------
 Player with TV     |'Sonos Beam'  'Sonos Playbar'  'Sonos Playbase'  'Sonos Arc'
 Playback states    |'stopped'  'playing'  'paused'  'transitioning'  'no_media'
-_SONOS_Queue_ modes|'NORMAL'  'REPEAT_ONE'  'REPEAT_ALL'  'SHUFFLE'  'SHUFFLE_NOREPEAT'  'SHUFFLE_REPEAT_ONE'
+SONOS queue modes|'NORMAL' 'REPEAT_ONE' 'REPEAT_ALL'  'SHUFFLE'  'SHUFFLE_NOREPEAT'  'SHUFFLE_REPEAT_ONE'
 Actions            |'Set' 'Stop' 'Pause' 'Play' 'X_DLNA_SeekTime' 'Next' 'X_DLNA_SeekTrackNr'
