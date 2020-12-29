@@ -8,13 +8,16 @@
 
 Works well with [RedMatic!](https://github.com/rdmtc/RedMatic/blob/master/README.en.md)
 
+
+Highlighs
+
+- Add your playlist, album, station from Spotify, Napster, Amazon, ... to "My Sonos" using the original SONOS app. Play any of these items by using the "My Sonos" node (command mysonos.export.item) in combination with "Universal node" (command group.play.export).
+
+- Music-Library, SONOS-Playlists, TuneIn Radio stations are supported.
+
+- Group players by using their SONOS-Playernames- change many properties such as trebble, bass, ...
+
 The picture above is a demonstrator based on [dashboard](https://flows.nodered.org/node/node-red-dashboard) and [sonos-plus](https://flows.nodered.org/node/node-red-contrib-sonos-plus).
-
-Add your playlist, album, station from Spotify, Napster, Amazon, ... to "My Sonos" using the original SONOS app. Play any of these items by using the "My Sonos" node (command mysonos.export.item) in combination with "Universal node" (command group.play.export).
-
-Music-Library, SONOS-Playlists, TuneIn Radio stations are supported.
-
-Group players by using their SONOS-Playernames- change many properties such as trebble, bass, ...
 
 ## Quickstart
 
