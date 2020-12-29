@@ -8,10 +8,9 @@
 
 Works well with [RedMatic!](https://github.com/rdmtc/RedMatic/blob/master/README.en.md)
 
-
 Highlighs
 
-- Add your playlist, album, station from Spotify, Napster, Amazon, ... to "My Sonos" using the original SONOS app. Play any of these items by using the "My Sonos" node (command mysonos.export.item) in combination with "Universal node" (command group.play.export).
+- Add your playlist, album, station from Spotify, Napster, Amazon, Deezer,... to "My Sonos" using the original SONOS app. Play any of these items by using the "My Sonos" node (command mysonos.export.item) in combination with "Universal node" (command group.play.export).
 
 - Music-Library, SONOS-Playlists, TuneIn Radio stations are supported.
 
