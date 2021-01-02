@@ -22,5 +22,7 @@ There are three categories of events and for each there is a node type:
 
 ![event categories](https://user-images.githubusercontent.com/17273119/103462283-6d216a80-4d24-11eb-8bcf-3abbd0aa7511.png)
 
+## Quickstart
 
+## Examples
 
