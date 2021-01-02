@@ -8,6 +8,9 @@ I just started work on a new package [node-red-contrib-sonos-events](https://git
 Release 0.0.10 is available at npm. 
 
 # Documentation
+
+## Concept
+
 There are three categories of events and for each there is a node type:
 
 - household for all events related to the topology (aka group), alarm clock and content directory
