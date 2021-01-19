@@ -4,9 +4,7 @@ Download at: [node-red-contrib-sonos-events](https://github.com/hklages/node-red
 > Subscribe to a growing list of event types to get notifications about changes related to tracks, playback state, volume, mute state, group volume, group mute state, topology and more.<br><br>
 > Reduce traffic and load by subscribing only to specific players and groups.
 
-# Documentation
-
-## Concept
+# Concept
 
 There are three categories of events
 
@@ -25,7 +23,7 @@ At the bottom you find a page showing the different categories.
 
 For each event, there is a one or more trigger (after that, new data will show up) and the data structure (what information is available) being provided.
 
-## Quickstart
+# Quickstart
 
 - Select the "Sonos events" node.
 - in the property dialog
@@ -37,15 +35,15 @@ For each event, there is a one or more trigger (after that, new data will show u
 
 `[{"id":"76f9f90.911aa08","type":"sonosevents-selection","z":"af7c69f0.7efe08","confignode":"43bd12ff.8ccaec","playerHostname":"192.168.178.35","events":[{"fullName":"ZoneGroupTopologyService.allGroups"}],"outputs":1,"x":950,"y":280,"wires":[["b49dfae8.105e08"]]},{"id":"b49dfae8.105e08","type":"debug","z":"af7c69f0.7efe08","name":"","active":true,"tosidebar":true,"console":false,"tostatus":false,"complete":"false","statusVal":"","statusType":"auto","x":1220,"y":280,"wires":[]},{"id":"43bd12ff.8ccaec","type":"sonosevents-config","name":"household","listenerHostname":"","listenerPort":""}]`
 
-### Example Track changes
+## Example Track changes
 
-### Example Group Volume
+## Example Group Volume
 
-### Example Playbackstate
+## Example Playbackstate
 
-## Events Details
+# Events Details
 
-### AudioIn playing
+## AudioIn playing
 
 Usage: Audio in line is active and playing
 
@@ -55,7 +53,7 @@ property             | type      | Additional information
 -------------------- |:----------|:----------------------
 playing              | boolean   |
 
-### AVTransport basics
+## AVTransport basics
 
 Usage: Changes in transportation satte (stream, queues, line in, joining a group, tv on/off)
 
@@ -71,7 +69,7 @@ validPlayModes          | string[]  | such as SHUFFLE, NORMAL, ...
 playMode                | string    | such as SHUFFLE, NORMAL
 processingUnit          | string    | such as queue, stream, joiner, lineIn, tv, app
 
-### AVTransport content
+## AVTransport content
 
 Usage: Changes in tracks being played: title, artist, art and more.
 
@@ -86,7 +84,7 @@ artist               | string    |
 title                | string    |
 playbackstate        | string    | playing, stopped, ..
 
-### AVTransport playbackstate
+## AVTransport playbackstate
 
 Usage: Changes in playbackstate. Keep in mind that transitioning takes place.
 
@@ -98,7 +96,7 @@ property             | type      | Additional information
 -------------------- |:----------|:----------------------
 playbackstate        | string    | playing, stopped, transitioning
 
-### DeviceProperties micEnabled
+## DeviceProperties micEnabled
 
 Usage: Some devices (Amazon/Google enabled) have a microphone.
 
@@ -108,7 +106,7 @@ property             | type      | Additional information
 -------------------- |:----------|:----------------------
 micEnabled           | boolean   | microphone enabled
 
-### GroupRenderingData groupMuteState
+## GroupRenderingData groupMuteState
 
 Usage: Changes in group mute state
 
@@ -118,7 +116,7 @@ property             | type      | Additional information
 -------------------- |:----------|:----------------------
 groupMutestate       | string    | on|off
 
-### GroupRenderingData groupVolume
+## GroupRenderingData groupVolume
 
 Usage: Changes in group volume
 
@@ -128,7 +126,7 @@ property             | type      | Additional information
 -------------------- |:----------|:----------------------
 groupVolume          | string    | range from 0 to 100
 
-### RenderingControl mutestate
+## RenderingControl mutestate
 
 Usage: Changes in mutestate
 
@@ -138,7 +136,7 @@ property             | type      | Additional information
 -------------------- |:----------|:----------------------
 mutestate              | string    | in range 0 to 100
 
-### RenderingControl volume
+## RenderingControl volume
 
 Usage: Changes in volume
 
@@ -148,7 +146,7 @@ property             | type      | Additional information
 -------------------- |:----------|:----------------------
 volume              | string    | in range 0 to 100
 
-### ZoneGroupState allgroups
+## ZoneGroupState allgroups
 
 Usage: Changes in group topology in any group: different members, get standalone, new coordinator and more
 
