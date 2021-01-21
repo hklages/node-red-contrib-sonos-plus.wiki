@@ -25,51 +25,52 @@ For each event, there is a one or more trigger (after that, new data will show u
 
 # Quickstart
 
-- Select the "Sonos events" node.
-- in the property dialog
+- Select "Sonos events" node.
+- In dialog
   - config node field: use the edit button to get in config node edit dialog but leave everything and do update
-  - player name: use the search button an select a player
+  - player name: use the search button and select a player
   - events: add ZoneGroupTopology allGroups
 - close the node
 - Connect all outputs with a debug node and deploy
+- You should receive the initial event and more in case of changes
 
 `[{"id":"76f9f90.911aa08","type":"sonosevents-selection","z":"af7c69f0.7efe08","confignode":"43bd12ff.8ccaec","playerHostname":"192.168.178.35","events":[{"fullName":"ZoneGroupTopologyService.allGroups"}],"outputs":1,"x":950,"y":280,"wires":[["b49dfae8.105e08"]]},{"id":"b49dfae8.105e08","type":"debug","z":"af7c69f0.7efe08","name":"","active":true,"tosidebar":true,"console":false,"tostatus":false,"complete":"false","statusVal":"","statusType":"auto","x":1220,"y":280,"wires":[]},{"id":"43bd12ff.8ccaec","type":"sonosevents-config","name":"household","listenerHostname":"","listenerPort":""}]`
 
-## Example Track changes
+# Examples
 
-## Example Group Volume
+Track changes, display group volume, plabackstate mute, art - act on new player - act  tv on
 
-## Example Playbackstate
+# Events
 
-# Events Details
+## Event description
 
-## AudioIn playing
+### AVTransport basics
+
+Usage: Changes in AVTransportation state (stream, queues, line in, joining a group, tv on/off). processingUnit is calculated from uri.
+
+Target: Coordinator!
+
+Trigger: AVTransportURI, CurrentValidPlayModes, CurrentTransportActions, CurrentValidPlayModes, CurrentPlayMode.
+
+property                |type      |Additional information
+----------------------- |:----------|:----------------------
+uri                     |string    |AVTransportURI - can be used to determine source
+validActions            |string[]  |such as Stop, Next, and more
+validPlayModes          |string[]  |such as SHUFFLE, NORMAL, ...
+playMode                |string    |current play mode (for stream always NORMAL)
+processingUnit          |string    |such as queue, stream, joiner, lineIn, tv, app
+
+### AudioIn playing
 
 Usage: Audio in line is active and playing
 
 Trigger: Any of the properties listed
 
-property             | type      | Additional information
+property             |type      |Additional information
 -------------------- |:----------|:----------------------
-playing              | boolean   |
+playbackstate        |boolean   |such as playing, stop, transitioning and more
 
-## AVTransport basics
-
-Usage: Changes in transportation satte (stream, queues, line in, joining a group, tv on/off)
-
-Target: Coordinator!
-
-Trigger: AVTransportURI, CurrentValidPlayModes, CurrentTransportActions, CurrentValidPlayModes, CurrentPlayMode
-
-property                | type      | Additional information
------------------------ |:----------|:----------------------
-uri                     | string    |
-actions                 | string[]  | such as Stop, Next, and more
-validPlayModes          | string[]  | such as SHUFFLE, NORMAL, ...
-playMode                | string    | such as SHUFFLE, NORMAL
-processingUnit          | string    | such as queue, stream, joiner, lineIn, tv, app
-
-## AVTransport content
+### AVTransport content
 
 Usage: Changes in tracks being played: title, artist, art and more.
 
@@ -77,14 +78,17 @@ Target: Coordinator!
 
 Trigger: EnqueuedTransportURIMetaData.UpnpClass, EnqueuedTransportURIMetaData.Title, CurrentTrackMetaData.Title, CurrentTrackMetaData.Artist, CurrentTrackMetaData.Album, CurrentTrackMetaData.AlbumArtUri but not the playbackstate!
 
-property             | type      | Additional information
+property             |type      |Additional information
 -------------------- |:----------|:----------------------
-album                | string    |
-artist               | string    |
-title                | string    |
-playbackstate        | string    | playing, stopped, ..
+album                |string    |track album
+artist               |string    |track artist
+title                |string    |track title
+artUri               |string    |art uri to retrieve the cover art
+playbackstate        |string    |playing, stopped, .. - 
+enqueuedUpnp         |string    |UPnP class - to identify stream/queue
+enqueuedTitle        |string    |title - good to retrieve station information
 
-## AVTransport playbackstate
+### AVTransport playbackstate
 
 Usage: Changes in playbackstate. Keep in mind that transitioning takes place.
 
@@ -92,73 +96,123 @@ Target: Coordinator!
 
 Trigger: Any of the properties listed
 
-property             | type      | Additional information
+property             |type      |Additional information
 -------------------- |:----------|:----------------------
-playbackstate        | string    | playing, stopped, transitioning
+playbackstate        |string    |playing, stopped, transitioning
 
-## DeviceProperties micEnabled
+### ContentDirectory mySonosUpdateId
+
+Usage: Changes to My Sonos (add, delete items).
+
+Target: Any player (all provide the same result)
+
+Trigger: Any of the properties listed
+
+property             |type      |Additional information
+-------------------- |:----------|:----------------------
+mySonosUpdateId      |string    |id for the new My Sonos version
+
+### DeviceProperties micEnabled
 
 Usage: Some devices (Amazon/Google enabled) have a microphone.
 
 Trigger: Any of the properties listed
 
-property             | type      | Additional information
+property             |type      |Additional information
 -------------------- |:----------|:----------------------
-micEnabled           | boolean   | microphone enabled
+micEnabled           |boolean   |microphone enabled
 
-## GroupRenderingData groupMuteState
+### DeviceProperties invisible
+
+Usage: Use as trigger for split/create stereo pairs.
+BUG- currently not working.
+
+Trigger: Any of the properties listed
+
+property             |type      |Additional information
+-------------------- |:----------|:----------------------
+invisible            |boolean   |speaker changes state invisible = true/false
+
+### GroupManagement localGroupUuid
+
+Usage: Changes in group uuid of the provided player
+
+Trigger: Any of the properties listed
+
+property             |type      |Additional information
+-------------------- |:----------|:----------------------
+localGroupUuid       |string    |group uuid of this player
+
+### GroupRenderingData groupMuteState
 
 Usage: Changes in group mute state
 
+Target: Coordinator in group - otherwise wrong results
+
 Trigger: Any of the properties listed
 
-property             | type      | Additional information
+property             |type      |Additional information
 -------------------- |:----------|:----------------------
-groupMutestate       | string    | on|off
+groupMutestate       |string    |on|off
 
-## GroupRenderingData groupVolume
+### GroupRenderingData groupVolume
 
 Usage: Changes in group volume
 
+Target: Coordinator in group - otherwise wrong results
+
 Trigger: Any of the properties listed
 
-property             | type      | Additional information
+property             |type      |Additional information
 -------------------- |:----------|:----------------------
-groupVolume          | string    | range from 0 to 100
+groupVolume          |string    |range from 0 to 100
 
-## RenderingControl mutestate
+### Queue updateId
+
+Usage: Changes regarding the SONOS queue - adding, removing tracks
+
+Target: Coordinator in group - otherwise wrong results
+
+Trigger: Any of the properties listed
+
+property             |type      |Additional information
+-------------------- |:----------|:----------------------
+updateId             |string    |id of the change
+
+### RenderingControl mutestate
 
 Usage: Changes in mutestate
 
 Trigger: Any of the properties listed
 
-property             | type      | Additional information
+property             |type      |Additional information
 -------------------- |:----------|:----------------------
-mutestate              | string    | in range 0 to 100
+mutestate            |string    |in range 0 to 100
 
-## RenderingControl volume
+### RenderingControl volume
 
 Usage: Changes in volume
 
 Trigger: Any of the properties listed
 
-property             | type      | Additional information
--------------------- |:----------|:----------------------
-volume              | string    | in range 0 to 100
+property             |type     |Additional information
+-------------------- |:---------|:----------------------
+volume               |string    |in range 0 to 100
 
-## ZoneGroupState allgroups
+### ZoneGroupState allGroups
 
 Usage: Changes in group topology in any group: different members, get standalone, new coordinator and more
 
-Target: Any player - Do not subscribe to multiple player, instead use a link node
+Target: Any player - Do not subscribe to multiple player,
 
 Trigger: Any of the properties listed
 
-property             | type                            | Additional information
--------------------- |:------------------------------- |:----------------------
-allGroups           | Array of Group Object            |
-. name
-. coordinator
-. members
-
-![event categories](https://user-images.githubusercontent.com/17273119/103462283-6d216a80-4d24-11eb-8bcf-3abbd0aa7511.png
+property             |type             |Additional information
+-------------------- |:---------------- |:----------------------
+allGroups            |Array of member[] |Coordinator always in position 0
+member.playerName    |string            |SONOS-Playername
+member.url           |string            |url such as http://192.178.178.35:1400
+member.uuid          |string            |uudi
+member.invisible     |boolean           |useful if paired, bounded
+member.channelMapSet |string            |useful if paired or bounded
+member.groupName     |string            |
