@@ -1,25 +1,21 @@
 Download at: [node-red-contrib-sonos-events](https://github.com/hklages/node-red-contrib-sonos-events)
 
-> A single [Node-RED](https://nodered.org/) node to receive events from any [SONOS](https://www.sonos.com/) player in your local network.<br><br>
-> Subscribe to a growing list of event types to get notifications about changes related to tracks, playback state, volume, mute state, group volume, group mute state, topology and more.<br><br>
-> Reduce traffic and load by subscribing only to specific players and groups.
+A single [Node-RED](https://nodered.org/) node to receive events from any [SONOS](https://www.sonos.com/) player in your local network.
+
+You can act on many kind of changes such as new tracks, tv on, playbackstate, volume, mute, group member changes or just use it to show the current state.
 
 # Concept
 
 There are three categories of events
 
-> household - covering events related to changes in group, alarms, My Sonos, Music library updates and more.
+- household - covering events related to changes in group, alarms, My Sonos, Music library updates and more.
+You can subscribe to any player to receive the household events. Best is to define only one node and to use a link node.
 
-You can subscribe to any player to receive the household events. Best is only one node and to use a link node.
+- group - covering events related to changes in content being played, playback state, group volume/mutestate, and more. To receive group events you MUST subscribe to the coordinator. Any other player in that group might publish none or wrong data!
 
-> group - covering events related to changes in content being played, playback state, group volume/mutestate, and more.
+- player - covering events related to changes in player volume/mutestate, device properties, audio line in and more. To receive events of a specific player, you must subscribe to this player :-).
 
-To receive group events you MUST subscribe to the coordinator. Any other player in that group might publish none or wrong data!
-
-> player - covering events related to changes in player volume/mutestate, device properties, audio line in and more
-To receive events of a specific player, you must subscribe to this player :-).
-
-At the bottom you find a page showing the different categories.
+In the appendix you find a page showing the different categories.
 
 For each event, there is a one or more trigger (after that, new data will show up) and the data structure (what information is available) being provided.
 
@@ -38,7 +34,11 @@ For each event, there is a one or more trigger (after that, new data will show u
 
 # Examples
 
-Track changes, display group volume, plabackstate mute, art - act on new player - act  tv on
+Track changes, display group volume, playbackstate mute, art - act on new player - act  tv on
+
+In Node-RED use "Import", "Examples" and select the one you would like to use/explore.
+
+![Examples](https://user-images.githubusercontent.com/17273119/105467625-3ccf4b00-5c96-11eb-8166-40efb2cebb0b.png)
 
 # Events
 
@@ -216,3 +216,7 @@ member.uuid          |string            |uudi
 member.invisible     |boolean           |useful if paired, bounded
 member.channelMapSet |string            |useful if paired or bounded
 member.groupName     |string            |
+
+# Appendix
+
+![events](https://user-images.githubusercontent.com/17273119/105468199-02b27900-5c97-11eb-8a78-7c7d39bf5062.png)
