@@ -11,6 +11,7 @@ There are three categories of events
 - household - covering events related to changes in group, alarms, My Sonos, Music library updates and more.
 You can subscribe to any player to receive the household events. Best is to define only one node and to use a link node.
 
+
 - group - covering events related to changes in content being played, playback state, group volume/mutestate, and more. To receive group events you MUST subscribe to the coordinator. Any other player in that group might publish none or wrong data!
 
 - player - covering events related to changes in player volume/mutestate, device properties, audio line in and more. To receive events of a specific player, you must subscribe to this player :-).
