@@ -22,7 +22,12 @@ The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will m
 
 ## List of Commands
 
-Payload can be given in node dialog field state or as msg.payload.
+Payload can be given in node dialog field state or as msg.payload. It holds the state such a on/off. 
+Topic can be given in node dialog field or as msg.topic. It holds the command.
+
+msg.nrcspCmd is being created and holds the used commands (from msg.topic or dialog).
+
+msg.payload gets modified, if you use the dialog or if the command outputs data. 
 
 ### Coordinator
 
