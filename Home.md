@@ -142,5 +142,6 @@ Type               |Valid values
 :------------------|:-----------
 Player with TV     |'Sonos Beam'  'Sonos Playbar'  'Sonos Playbase'  'Sonos Arc'
 Playback states    |'stopped'  'playing'  'paused'  'transitioning'  'no_media'
-SONOS queue modes|'NORMAL' 'REPEAT_ONE' 'REPEAT_ALL'  'SHUFFLE'  'SHUFFLE_NOREPEAT'  'SHUFFLE_REPEAT_ONE'
-Actions            |'Set' 'Stop' 'Pause' 'Play' 'X_DLNA_SeekTime' 'Next' 'X_DLNA_SeekTrackNr'
+SONOS queue modes  |'NORMAL' 'REPEAT_ONE' 'REPEAT_ALL'  'SHUFFLE'  'SHUFFLE_NOREPEAT'  'SHUFFLE_REPEAT_ONE'
+Actions            | 'Set' 'Stop' 'Pause' 'Play' 'X_DLNA_SeekTime' 'Next' 'Previous' 'X_DLNA_SeekTrackNr'
+
