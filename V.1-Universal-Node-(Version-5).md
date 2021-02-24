@@ -4,13 +4,15 @@
 
 There are 3 major command categories:
 
-**Group:** The coordinator - there is exactly one per group - leads the group. The content ist played on all players in sync. Most of the commands such as playback (stop/play/ etc) are only allowed on the coordinator and ignored (throw error message) on joiner (aka all non -coordinator in a group).
+### Group
+The coordinator - there is exactly one per group - leads the group. The content ist played on all players in sync. Most of the commands such as playback (stop/play/ etc) are only allowed on the coordinator and ignored (throw error message) on joiner (aka all non -coordinator in a group).
 
 Thats why in this package group commands are always and automatically being redirected to the _coordinator_.
 
 The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will mute all player in the group. Group volume is very special [see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume).
 
-**Player:** Commands are related to specific player, for instance volume, loudness, led, mute state and more. Sometimes it is required to be coordinator or a non-coodinator (= joiner) - therefore also these prefix exist.
+### Player
+Commands are related to specific player, for instance volume, loudness, led, mute state and more. Sometimes it is required to be coordinator or a non-coodinator (= joiner) - therefore also these prefix exist.
 
 ![#FF0000](https://placehold.it/12/FF0000?text=+) Important: For all group and player commands there are 2 options to specify the group/player:
 
@@ -18,7 +20,8 @@ The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will m
 
 2. Using msg.playerName with _SONOS-Playername_  such as 'Küche'. This overrules 1.
 
-**Household:** Commands handle grouping/binding and the _SONOS-Playlist_s (available on all player)
+### Household
+Commands handle grouping/binding and the _SONOS-Playlist_s (available on all player)
 
 ## List of Commands
 
