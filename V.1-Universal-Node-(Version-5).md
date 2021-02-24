@@ -123,12 +123,13 @@ out  |payload         |string            |on\|off
 
 #### group.get.members
 
-Outputs an array with all members of curren group. Coordinator is first in array.  
+Outputs an array with all members of current group. Coordinator is first in array.
+Hidden player are not shown!  
 
 |||||
 :--- |:-------------- |:--------------- |:---
 in   |playerName      |string-optional  |_SONOS-Playername_, overrules config node player
-out  |.[].url         |string           |such as 'http://192.168.178.37:1400'
+out  |.[].urlObject   |string           |such as 'http://192.168.178.37:1400'
 out  |.[].playerName  |string           |such as 'Küche'
 out  |.[].uuid        |string           |_UUID_ such as 'RINCON_5CAAFD00223601400'
 out  |.[].invisible   |boolean          |player is hidden, invisible
