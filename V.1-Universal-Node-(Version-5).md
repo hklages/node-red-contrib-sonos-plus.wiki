@@ -25,8 +25,8 @@ Commands handle grouping/binding and the _SONOS-Playlist_s (available on all pla
 
 ## List of Commands
 
-Payload can be given in node dialog field state or as msg.payload. It holds the state such a on/off. 
-Topic can be given in node dialog field or as msg.topic. It holds the command.
+The state (**payload**) can be given in node dialog field payload or as msg.payload. 
+The command (**topic**) can be given in node dialog field topic or as msg.topic. 
 
 msg.nrcspCmd is being created and holds the used commands (from msg.topic or dialog).
 
@@ -90,10 +90,10 @@ out  |.Track          |number            |position in _SONOS-Queue_
 out  |.TrackDuration  |string            |duration of current track in format hh:mm:ss
 out  |.RelTime        |string            |position in track in format hh:mm:ss
 out  |.membersData    |array of object   |each member data, first member is coordinator in group
-out  |..[].urlOrigin  |string            |such as "http://192.168.178.37:1400"
+out  |..[].urlSchemeAuthority  |string            |such as "http://192.168.178.37:1400"
 out  |..[].playerName |string            |such as 'Küche'
-out  |..[].volume     |string            |in range 0 to 100 - only if requested
-out  |..[].mutestate  |string            |on\|off - only if requested
+out  |..[].volume     |string            |in range 0 to 100 - only if requested othwerise -1
+out  |..[].mutestate  |string            |on\|off - only if requested otherwise null
 
 #### group.create.volumesnap
 
