@@ -143,7 +143,7 @@ Outputs playback state.
 |||||
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
-out  |payload         |string            |such as playing, Stopped, ... Valid values see chapter values.
+out  |payload         |string            |such as playing, stopped, ... Valid values see chapter values.
 
 #### group.get.queue
 
