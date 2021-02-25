@@ -193,7 +193,7 @@ out  |.queueMode      |string           |_SONOS-Queue_ modes - [see values](http
 out  |.id             |string           |group id
 out  |.size           |number           |amount of members in group
 out  |.members        |array of object  |all members in _SONOS-Queue_, coordinator is first
-out  |.[].url         |string           |such as 'http://192.168.178.37:1400'
+out  |.[].urlObject   |string           |such as 'http://192.168.178.37:1400'
 out  |.[].playerName  |string           |such as 'Küche'
 out  |.[].uuid        |string           |_UUID_ such as 'RINCON_5CAAFD00223601400'
 out  |.[].invisible   |boolean          |player is hidden, invisible
