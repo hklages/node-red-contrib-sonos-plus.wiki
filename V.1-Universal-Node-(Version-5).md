@@ -156,13 +156,15 @@ out  |payload           |array of objects |_SONOS-Queue_ items
 out  |.[].id            |string           |id  
 out  |.[].title         |string           |title
 out  |.[].artist        |string           |artist name
-out  |.[].metadata      |string           |DIDL-Lite
 out  |.[].album         |string           |album name
+out  |.[].uri           |string           |URI, content
+out  |.[].metadata      |string           |DIDL-Lite
 out  |.[].artUri        |string           |URI, album Art
 out  |.[].sid           |string           |Music service id
+out  |.[].serviceName   |string           |Music serice name
 out  |.[].upnpClass     |string           |UPnP Class
 out  |.[].processingType|string           | queue
-out  |.[].uri           |string           |URI, content
+
 
 #### group.get.sleeptimer
 
