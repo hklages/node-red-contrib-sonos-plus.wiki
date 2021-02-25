@@ -208,15 +208,16 @@ Outputs data related to the currently played content.
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 out  |payload         |object            |
-out  |.trackData      |object            |data related to the track: title, album, ...  
 out  |.mediaData      |object            |data related to media: CurrentURI, CurrentURIMetaData, ...
 out  |.positionData   |object            |additional data: TrackURI, TrackDuration, RelTime, ...  
-out  |.artUri         |string            |URI, albumArt  
+out  |..trackData     |object            |data related to the track: title, album, ...  
 out  |.title          |string            |current title
 out  |.artist         |string            |current artist
+out  |.album          |string            |current album
 out  |.radioId        |string            |TuneIn radio id if TuneIn is playing
 out  |.serviceId      |string            |Music service id
 out  |.serviceName    |string            |Music service name such as Spotify
+out  |.artUri         |string            |URI, albumArt  
 out  |.stationArtUri  |string            |Station art (if available)
 out  |.queueActivated |boolean           |true if _SONOS-Queue_ is activated
 
