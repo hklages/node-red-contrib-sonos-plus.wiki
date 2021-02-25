@@ -485,7 +485,7 @@ Outputs an array of all groups in household. Each group is an array of player ob
 |||||
 :--- |:-------------- |:---------------- |:---
 out  |payload         |array of array of objects |all groups with all members (object)
-out  |.[].url         |string            |such as 'http://192.168.178.37:1400'
+out  |.[].urlObject   |string            |such as 'http://192.168.178.37:1400'
 out  |.[].playerName  |string            |such as 'Küche'
 out  |.[].uuid        |string            |_UUID_ such as 'RINCON_5CAAFD00223601400'
 out  |.[].invisible   |boolean           |player is hidden, invisible
