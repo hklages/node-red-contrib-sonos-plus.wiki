@@ -638,11 +638,25 @@ Outputs the corresponding value.
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 out  |payload         |number                |volume in range 0 to 100
 
-#### player.join.group player.leave.group
+#### player.join.group 
 
-Player joins or leaves a group.
+Player (given in config node or msg.playerName) joins the group given by Sonos-Playername in payload.
 
 Recommendation: Use household.create.group, player.become.standalone
+
+|||||
+:--- |:-------------- |:-------------------- |:---
+in   |payload         |string                |_SONOS-Playername_ of any player in group to be joined
+in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
+
+#### player.leave.group 
+Player (given in config node or msg.playerName) will leave any group.
+
+Recommendation: Use household.create.group, player.become.standalone
+
+|||||
+:--- |:-------------- |:-------------------- |:---
+in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
 #### player.play.avtransport
 
