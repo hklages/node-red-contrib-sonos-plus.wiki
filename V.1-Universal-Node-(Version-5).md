@@ -671,7 +671,7 @@ in   |playerName      |string-optional       |_SONOS-Playername_, overrules conf
 #### player.play.avtransport
 
 This command is depreciated as in many cases a uri is not sufficient and metadata is needed. 
-Please use player.play.queue, player.play.tv, player.playlinein, player.play.tunein, player.play.httpstream instead. 
+Please use group.play.queue, player.play.tv, player.playlinein, group.play.tunein, group.play.httpstream instead.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
