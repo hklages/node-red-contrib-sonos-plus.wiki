@@ -4,12 +4,9 @@ The configuration node enables you to associate a label (the config node name) w
 
 * Enter a name - such as 'kitchen' for this config node (must field)
 * Push the search icon to get a list of all available SONOS player in your network
-* Select your player - the serial number will be taken over
-* Recommendation is to fill in the IP Address of that player. IP Address overrules the serial number.
+* Select your player - the ip number will be automatically entered into the field
 
-Specifying the IP address improves performance (during deployment) because it avoids the discovery process (searching in the network for a SONOS player with given serial number). The more nodes you create the more important that is.
-
->Recommendation: Define a config node for only one player (the one which is always connected to power and network) and use msg.playerName to select a specify player.
+>Recommendation: Define a config node for only one player (the one which is always connected to power and network) and use msg.playerName to select a specific player.
 
 ![config](https://user-images.githubusercontent.com/17273119/109421899-891a5300-79d9-11eb-8469-0bdec99ee629.png)
 
