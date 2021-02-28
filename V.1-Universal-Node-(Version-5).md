@@ -658,9 +658,20 @@ Recommendation: Use household.create.group, player.become.standalone
 :--- |:-------------- |:-------------------- |:---
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
+#### player.play.linein
+
+Activates the line in at the given player. If player belongs to group (as joiner) it will leave the group.
+
+|||||
+:--- |:-------------- |:-------------------- |:---
+in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
+in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
+
+
 #### player.play.avtransport
 
-Special command to set the AVTransport state. It can be used to switch to line in, TV, ... and even join a group.
+This command is depreciated as in many cases a uri is not sufficient and metadata is needed. 
+Please use player.play.queue, player.play.tv, player.playlinein, player.play.tunein, player.play.httpstream instead. 
 
 |||||
 :--- |:-------------- |:-------------------- |:---
