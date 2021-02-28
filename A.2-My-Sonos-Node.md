@@ -58,7 +58,7 @@ in   |payload         |string             |search string to identify the album -
 out  |payload         |objects            |see beneath
 out  |.uri            |string             |URI, can be used together with payload.metadata to play that item
 out  |.metadata       |string             |metadata, \<DIDL-Lite\>: provides additional information
-out  |.queue          |boolean            |is true if queue ist use
+out  |.queue          |boolean            |true means SONOS-Queue ist being used
 
 #### library.get.albums
 
@@ -71,13 +71,16 @@ Currently a maximum of 999 albums is provides.
 in   |searchTitle       |string - optional         |search string to identify the albums - field title
 in   |requestedCount    |string, number - optional |maximum number of albums being provided, default is 100
 out  |payload           |array of objects          |see beneath
+out  |.[].id            |string                    |object id
 out  |.[].uri           |string                    |URI, can be used together with payload.metadata to play that item
 out  |.[].metadata      |string                    |metadata, \<DIDL-Lite\>: provides additional information
 out  |.[].queue         |boolean                   |is true if queue ist use
 out  |.[].title         |string                    |album title
 out  |.[].artist        |string                    |artist
+out  |.[].sid           |string                    |Music service provider id to identify the service
+out  |.[].serviceName   |string                    |Music service provider name
 out  |.[].artUri        |string                    |art uri
-out  |.[].processingType|string                    |processing type queue
+out  |.[].processingType|string                    |either 'stream' or 'queue' - used for further processing of URI
 
 #### library.get.playlists
 
@@ -88,12 +91,15 @@ Outputs an array of all _Music-Library_ playlists. Each playlist is an object.
 in   |requestedCount  |number             |size of retrieved playlists. Default is 200
 out  |payload         |array of objects   |Each item is an object/ playlist (see above)
 out  |.[].id          |string             |playlist id
-out  |.[].parentID    |string             |parent id - usually playlist
 out  |.[].title       |string             |playlist title
 out  |.[].artist      |string             |artist if available
 out  |.[].album       |string             |artist if available
 out  |.[].artUri      |string             |URI, album art - cover page, ...
 out  |.[].uri         |string             |URI, content
+out  |.[].sid           |string             |Music service provider id to identify the service
+out  |.[].serviceName   |string             |Music service provider name
+out  |.[].metadata    |string             |metadata, \<DIDL-Lite\>: provides additional information
+out  |.[].processingType|string           |either 'stream' or 'queue' - used for further processing of URI
 
 #### library.queue.item
 
