@@ -79,18 +79,6 @@ out  |.[].artist        |string                    |artist
 out  |.[].artUri        |string                    |art uri
 out  |.[].processingType|string                    |processing type queue
 
-#### library.export.playlist
-
-Outputs a _Music-Library_ playlist - first one matching search string. The data work together with Universal node `group.play.export`.
-
-|||||
-:--- |:-------------- |:--------------- |:---
-in   |payload         |string           |search string to identify the _Music-Library_ playlist - field title.
-out  |payload         |array of objects |Each item is object (see above)
-out  |.uri            |string           |URI, can be used together with payload.metadata to play that item
-out  |.metadata       |string           |metadata, \<DIDL-Lite\>: provides additional information
-out  |.queue          |boolean          |usually true as playlists have to be queued
-
 #### library.get.playlists
 
 Outputs an array of all _Music-Library_ playlists. Each playlist is an object.
