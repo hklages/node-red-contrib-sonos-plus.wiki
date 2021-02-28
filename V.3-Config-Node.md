@@ -8,7 +8,7 @@ The configuration node enables you to associate a label (the config node name) w
 
 >Recommendation: Define a config node for only one player (the one which is always connected to power and network) and use msg.playerName to select a specific player.
 
-![config](https://user-images.githubusercontent.com/17273119/109421899-891a5300-79d9-11eb-8469-0bdec99ee629.png = 250x250)
+![config](https://user-images.githubusercontent.com/17273119/109421899-891a5300-79d9-11eb-8469-0bdec99ee629.png){:height="36px" width="36px"}
 
 ## Q&A
 
