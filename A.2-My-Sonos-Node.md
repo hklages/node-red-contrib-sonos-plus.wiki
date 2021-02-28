@@ -29,9 +29,12 @@ Outputs an array of all My Sonos items. Each items is an object.
 |||||
 :--- |:---------------- |:----------------- |:---
 out  |payload           |array of objects   |Each item is object (see above)
+out  |.[].id            |string             |object id
 out  |.[].title         |string             |item title
-out  |.[].artUri        |string             |URI, album art - cover page, station logo, ...
+out  |.[].artist        |string             |item artist (if available)
+out  |.[].album         |string             |item album (if available)
 out  |.[].uri           |string             |URI, content
+out  |.[].artUri        |string             |URI, album art - cover page, station logo, ...
 out  |.[].metadata      |string             |metadata, \<DIDL-Lite\>: provides additional information
 out  |.[].sid           |string             |Music service provider id to identify the service
 out  |.[].serviceName   |string             |Music service provider name
