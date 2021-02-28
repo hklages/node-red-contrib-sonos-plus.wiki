@@ -20,7 +20,7 @@ in   |payload      |string           |search string to identify the My Sonos ite
 out  |payload      |array of object  |Each item is object (see above)
 out  |.uri         |string           |URI, can be used together with payload.metadata to play that item
 out  |.metadata    |string           |metadata, \<DIDL-Lite\>: provides additional information
-out  |.queue       |boolean          |is true if queue ist use
+out  |.queue       |boolean          |true means SONOS-Queue ist being used
 
 #### mysonos.get.items
 
