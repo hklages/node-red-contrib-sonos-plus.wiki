@@ -11,7 +11,7 @@ Specifying the IP address improves performance (during deployment) because it av
 
 >Recommendation: Define a config node for only one player (the one which is always connected to power and network) and use msg.playerName to select a specify player.
 
-<img src= https://user-images.githubusercontent.com/17273119/95673797-3ff17000-0bac-11eb-9d51-05b3d976f868.png width="45%" height="45%"/>
+![confignode](https://user-images.githubusercontent.com/17273119/109421816-33de4180-79d9-11eb-9861-8bd96a32aca2.png)
 
 ## Q&A
 
