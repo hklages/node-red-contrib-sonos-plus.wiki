@@ -8,7 +8,7 @@ The configuration node enables you to associate a label (the config node name) w
 
 >Recommendation: Define a config node for only one player (the one which is always connected to power and network) and use msg.playerName to select a specific player.
 
-![config](https://user-images.githubusercontent.com/17273119/109421899-891a5300-79d9-11eb-8469-0bdec99ee629.png){:height="36px" width="36px"}
+<img src= https://user-images.githubusercontent.com/17273119/109421899-891a5300-79d9-11eb-8469-0bdec99ee629.png width="45%" height="45%"/>
 
 ## Q&A
 
@@ -20,22 +20,7 @@ Q: Why don't you use player discovery at the Universal node / My Sonos when mess
 
 A: Discovery takes time and decreases performance.
 
-Q: Why do you discover serial number and not ip address?
-
-A: Historical. See planned changes.
-
 Q: Why don't you use a config node at all? Wouldn't it be better to enter the ip address in any node?
 
-A: That would coding much easier but in case of change (new ip address) you have to edit all nodes.
+A: In case of change (new ip address) you have to edit all nodes.
 
-## Planned changes
-
-I consider to change the dialog and remove the serial number. Discovery will then provide the ip address.
-Disadvantage: Everyone has to use static ip address (what makes sense)
-Advantage: Performance, reliability and easier coding.
-
-Alternative 1-  to be evaluated: Only one single config node for each household (only ip address, or serial, maybe with backup player) and in Universal node/ My Sonos node additional field to specify the player name. For command not requiring a specific player the config player is being used.
-
-That's already now possible: create one config node (name it household) and use msg.playerName to specify the player.
-
-Alternative 2- to be evaluated: Always do a discovery in config node (automatically find ip address)
