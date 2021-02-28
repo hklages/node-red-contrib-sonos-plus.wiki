@@ -48,9 +48,9 @@ both are shortcuts and play the selected item. Disadvantage is that you have to 
 
 ### Music-Library Commands
 
-#### library.export.album
+#### library.export.album, library.export.playlist, library.export.track, 
 
-Outputs album object - first one matching search string. The data work together with Universal node `group.play.export`.
+Outputs album/playlist/track object - first one matching search string. The data work together with Universal node `group.play.export`.
 
 |||||
 :--- |:-------------- |:----------------- |:---
