@@ -16,15 +16,15 @@ Sources for the first two types are:
 
 ### STREAMS (STATIONS, RADIOS)
 
-A stream is typically chosen from TuneIn or Amazon, etc but you can also provide the http address.  When chosen it starts to play.
+A stream is typically chosen from TuneIn or Amazon, etc but you can also provide the http address. When chosen it starts to play.
 
 **TuneIn radio id** is the radio identifier. It usually looks like "s24896" - leading "s" and digits.
 
 ### THE _SONOS-Queue_
 
-The _SONOS-Queue_ can be filled by queuing (adding/inserting) tracks from a playlist, album or even by inserting tracks step by step. Only a non-empty _SONOS-Queue_ can be activated (that starts playing). There are several operating modes, for instance, normal and shuffle. Shuffle will reorder the tracks in the queue in random order. There are commands to flush the queue, reorder the sequence, delete ranges, play a track at a specific position, save as playlist, ...
+The _SONOS-Queue_ can be filled by queuing (adding/inserting) tracks from a playlist, album or even by inserting tracks step by step. Only a non-empty _SONOS-Queue_ can be activated (that starts playing). There are several operating modes such as NORMAL, SHUFFLE. Shuffle will reorder the tracks in the queue in random order. There are commands to flush the queue, reorder the sequence, delete ranges, play a track at a specific position, save as playlist, ...
 
-## ![#3388FF](https://placehold.it/18/3388FF?text=+) Playlists and SONOS-Playlists
+## ![#3388FF](https://placehold.it/18/3388FF?text=+) SONOS-Playlists and Playlists
 
 There are different types of playlists:
 
@@ -44,6 +44,7 @@ Hint: Don't mix up _SONOS-Playlist_s with _My-Sonos_.
 * Playlists: _SONOS-Playlist_, created by yourself but also predefined from music services, libraries
 * Album: From music services or music libraries
 * Tracks: From music services or music libraries
+* My Radio Shows/Podcast: this category currently can not be played
 * My Radio Stations from TuneIn - this category can not be accessed so far (no uri). It is recommended to add a TuneIn Radio Station to "Stations" (see the second item) instead.
 
 ## ![#3388FF](https://placehold.it/18/3388FF?text=+) GROUPS and ZONES

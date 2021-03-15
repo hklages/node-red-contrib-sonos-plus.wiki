@@ -126,7 +126,6 @@ micEnabled           |boolean   |microphone enabled
 ### DeviceProperties invisible
 
 Usage: Use as trigger for split/create stereo pairs.
-BUG- currently not working.
 
 Trigger: Any of the properties listed
 

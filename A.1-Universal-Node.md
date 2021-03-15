@@ -4,13 +4,17 @@
 
 There are 3 major command categories:
 
-**Group:** The coordinator - there is exactly one per group - leads the group. The content ist played on all players in sync. Most of the commands such as playback (stop/play/ etc) are only allowed on the coordinator and ignored (throw error message) on joiner (aka all non -coordinator in a group).
+### Group
+
+The coordinator - there is exactly one per group - leads the group. The content ist played on all players in sync. Most of the commands such as playback (stop/play/ etc) are only allowed on the coordinator and ignored (throw error message) on joiner (aka all non -coordinator in a group).
 
 Thats why in this package group commands are always and automatically being redirected to the _coordinator_.
 
 The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will mute all player in the group. Group volume is very special [see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume).
 
-**Player:** Commands are related to specific player, for instance volume, loudness, led, mute state and more. Sometimes it is required to be coordinator or a non-coodinator (= joiner) - therefore also these prefix exist.
+### Player
+
+Commands are related to specific player, for instance volume, loudness, led, mute state and more. Sometimes it is required to be coordinator or a non-coodinator (= joiner) - therefore also these prefix exist.
 
 ![#FF0000](https://placehold.it/12/FF0000?text=+) Important: For all group and player commands there are 2 options to specify the group/player:
 
@@ -18,11 +22,18 @@ The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will m
 
 2. Using msg.playerName with _SONOS-Playername_  such as 'Küche'. This overrules 1.
 
-**Household:** Commands handle grouping/binding and the _SONOS-Playlist_s (available on all player)
+### Household
+
+Commands handle grouping/binding and the _SONOS-Playlist_s (available on all player)
 
 ## List of Commands
 
-Payload can be given in node dialog field state or as msg.payload.
+The state (**payload**) can be given in node dialog field payload or as msg.payload.
+The command (**topic**) can be given in node dialog field topic or as msg.topic.
+
+msg.nrcspCmd is being created and holds the used commands (from msg.topic or dialog).
+
+msg.payload gets modified, if you use the dialog or if the command outputs data.
 
 ### Coordinator
 
@@ -82,10 +93,10 @@ out  |.Track          |number            |position in _SONOS-Queue_
 out  |.TrackDuration  |string            |duration of current track in format hh:mm:ss
 out  |.RelTime        |string            |position in track in format hh:mm:ss
 out  |.membersData    |array of object   |each member data, first member is coordinator in group
-out  |..[].urlOrigin  |string            |such as "http://192.168.178.37:1400"
+out  |..[].urlSchemeAuthority  |string            |such as "http://192.168.178.37:1400"
 out  |..[].playerName |string            |such as 'Küche'
-out  |..[].volume     |string            |in range 0 to 100 - only if requested
-out  |..[].mutestate  |string            |on\|off - only if requested
+out  |..[].volume     |string            |in range 0 to 100 - only if requested othwerise -1
+out  |..[].mutestate  |string            |on\|off - only if requested otherwise null
 
 #### group.create.volumesnap
 
@@ -115,12 +126,13 @@ out  |payload         |string            |on\|off
 
 #### group.get.members
 
-Outputs an array with all members of curren group. Coordinator is first in array.  
+Outputs an array with all members of current group. Coordinator is first in array.
+Hidden player are not shown!  
 
 |||||
 :--- |:-------------- |:--------------- |:---
 in   |playerName      |string-optional  |_SONOS-Playername_, overrules config node player
-out  |.[].url         |string           |such as 'http://192.168.178.37:1400'
+out  |.[].urlObject   |string           |such as 'http://192.168.178.37:1400'
 out  |.[].playerName  |string           |such as 'Küche'
 out  |.[].uuid        |string           |_UUID_ such as 'RINCON_5CAAFD00223601400'
 out  |.[].invisible   |boolean          |player is hidden, invisible
@@ -134,7 +146,7 @@ Outputs playback state.
 |||||
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
-out  |payload         |string            |such as playing, Stopped, ... Valid values see chapter values.
+out  |payload         |string            |such as playing, stopped, ... Valid values see chapter values.
 
 #### group.get.queue
 
@@ -147,13 +159,14 @@ out  |payload           |array of objects |_SONOS-Queue_ items
 out  |.[].id            |string           |id  
 out  |.[].title         |string           |title
 out  |.[].artist        |string           |artist name
-out  |.[].metadata      |string           |DIDL-Lite
 out  |.[].album         |string           |album name
+out  |.[].uri           |string           |URI, content
+out  |.[].metadata      |string           |DIDL-Lite
 out  |.[].artUri        |string           |URI, album Art
 out  |.[].sid           |string           |Music service id
+out  |.[].serviceName   |string           |Music serice name
 out  |.[].upnpClass     |string           |UPnP Class
 out  |.[].processingType|string           | queue
-out  |.[].uri           |string           |URI, content
 
 #### group.get.sleeptimer
 
@@ -182,7 +195,7 @@ out  |.queueMode      |string           |_SONOS-Queue_ modes - [see values](http
 out  |.id             |string           |group id
 out  |.size           |number           |amount of members in group
 out  |.members        |array of object  |all members in _SONOS-Queue_, coordinator is first
-out  |.[].url         |string           |such as 'http://192.168.178.37:1400'
+out  |.[].urlObject   |string           |such as 'http://192.168.178.37:1400'
 out  |.[].playerName  |string           |such as 'Küche'
 out  |.[].uuid        |string           |_UUID_ such as 'RINCON_5CAAFD00223601400'
 out  |.[].invisible   |boolean          |player is hidden, invisible
@@ -197,15 +210,16 @@ Outputs data related to the currently played content.
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 out  |payload         |object            |
-out  |.trackData      |object            |data related to the track: title, album, ...  
 out  |.mediaData      |object            |data related to media: CurrentURI, CurrentURIMetaData, ...
 out  |.positionData   |object            |additional data: TrackURI, TrackDuration, RelTime, ...  
-out  |.artUri         |string            |URI, albumArt  
+out  |..trackData     |object            |data related to the track: title, album, ...  
 out  |.title          |string            |current title
 out  |.artist         |string            |current artist
+out  |.album          |string            |current album
 out  |.radioId        |string            |TuneIn radio id if TuneIn is playing
 out  |.serviceId      |string            |Music service id
 out  |.serviceName    |string            |Music service name such as Spotify
+out  |.artUri         |string            |URI, albumArt  
 out  |.stationArtUri  |string            |Station art (if available)
 out  |.queueActivated |boolean           |true if _SONOS-Queue_ is activated
 
@@ -473,7 +487,7 @@ Outputs an array of all groups in household. Each group is an array of player ob
 |||||
 :--- |:-------------- |:---------------- |:---
 out  |payload         |array of array of objects |all groups with all members (object)
-out  |.[].url         |string            |such as 'http://192.168.178.37:1400'
+out  |.[].urlObject   |string            |such as 'http://192.168.178.37:1400'
 out  |.[].playerName  |string            |such as 'Küche'
 out  |.[].uuid        |string            |_UUID_ such as 'RINCON_5CAAFD00223601400'
 out  |.[].invisible   |boolean           |player is hidden, invisible
@@ -626,15 +640,40 @@ Outputs the corresponding value.
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 out  |payload         |number                |volume in range 0 to 100
 
-#### player.join.group player.leave.group
+#### player.join.group
 
-Player joins or leaves a group.
+Player (given in config node or msg.playerName) joins the group given by Sonos-Playername in payload.
 
 Recommendation: Use household.create.group, player.become.standalone
 
+|||||
+:--- |:-------------- |:-------------------- |:---
+in   |payload         |string                |_SONOS-Playername_ of any player in group to be joined
+in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
+
+#### player.leave.group
+
+Player (given in config node or msg.playerName) will leave any group.
+
+Recommendation: Use household.create.group, player.become.standalone
+
+|||||
+:--- |:-------------- |:-------------------- |:---
+in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
+
+#### player.play.linein
+
+Activates the line in at the given player. If player belongs to group (as joiner) it will leave the group.
+
+|||||
+:--- |:-------------- |:-------------------- |:---
+in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
+in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
+
 #### player.play.avtransport
 
-Special command to set the AVTransport state. It can be used to switch to line in, TV, ... and even join a group.
+This command is depreciated as in many cases a uri is not sufficient and metadata is needed.
+Please use group.play.queue, player.play.tv, player.playlinein, group.play.tunein, group.play.httpstream instead.
 
 |||||
 :--- |:-------------- |:-------------------- |:---

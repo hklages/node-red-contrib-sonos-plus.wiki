@@ -5,22 +5,25 @@
 ## Abstract
 
 **`node-red-contrib-sonos-plus`** is a set of [Node-RED](https://nodered.org/) nodes to control [SONOS](https://www.sonos.com/) player in your local network.
+Works well with [RedMatic!](https://github.com/rdmtc/RedMatic/blob/master/README.en.md).
 
-Works well with [RedMatic!](https://github.com/rdmtc/RedMatic/blob/master/README.en.md). This package is in no way connected to or supported by Sonos Incorporation.
+> This package is in no way connected to or supported by Sonos Incorporation.
 
 Highlighs
 
-- Add your playlist, album, station from Spotify, Napster, Amazon, Deezer,... to "My Sonos" using the original SONOS app. Play any of these items by using the "My Sonos" node (command mysonos.export.item) in combination with "Universal node" (command group.play.export).
+- Play your track, album, playlist, station from Spotify, Napster, Amazon, Deezer and more. My Sonos, Music-Library, SONOS-Playlists and SONOS-Queue are supported.
 
-- Music-Library, SONOS-Playlists, TuneIn Radio stations are supported.
+- Control your player: play, stop, pause - modify the SONOS queue.
 
-- Group players by using their SONOS-Playernames- change many properties such as trebble, bass, ...
+- Change player setting such as volume, mute state, loudness, treble, bass, the LED and more.
+
+- Group players by using their SONOS-Playernames
 
 The picture above is a demonstrator based on [dashboard](https://flows.nodered.org/node/node-red-dashboard) and [sonos-plus](https://flows.nodered.org/node/node-red-contrib-sonos-plus).
 
 ## Quickstart
 
-### Config Node For Every Player
+### Config Node For Each Player
 
 You can search in your local network for available SONOS player (ports should be open). Entering a valid, **static** ip address avoids player discovery during flow restart. That means less resources and higher stability.
 
@@ -34,7 +37,7 @@ Commands such `group.play`, `group.play.track`, `group.get.playbackstate`, `myso
 
 States such as on, off, URI, _SONOS player name_ ... can be entered in the node dialog (field State) or provided in the incoming message.
 
-The new **default mode** for incoming messages is:
+The **default mode** for incoming messages is:
 
 - `msg.topic` holds the command
 - `msg.payload` holds the "state/message" like on/off, uri, ...
@@ -48,16 +51,13 @@ Further information about [Universal node](https://github.com/hklages/node-red-c
 - Wire an inject node together with universal node.
 - Open the universal node and
   - edit field config node
-    - Push the search button, wait and select your player
-    - Recommended: enter the corresponding ip address in the ip field
-    - Give a speaking name to the config node - here 'kitchen'
+    - Name: Give a speaking name to the config node - here 'kitchen'
+    - IP address: Push the search button, wait and select your player
     - Add the config node (Add button)
-  - As command select 'group.play.tunein'
-  - As state enter 's24896' - Done!
+  - As Topic select 'group.play.tunein'
+  - As payload enter 's24896' - Done!
 
-<img src= https://user-images.githubusercontent.com/17273119/95679838-b8205b80-0bd5-11eb-94ec-c0d43b1156c7.png width="34%" height="34%"/> <img src=https://user-images.githubusercontent.com/17273119/95679843-b9518880-0bd5-11eb-9e65-cf2714d5989b.png width="45%" height="45%"/>
-
-Flow export: `[{"id":"6c6411b9.0804b","type":"inject","z":"978eb95a.7e19f8","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":180,"y":120,"wires":[["b86ed224.83d2c"]]},{"id":"b86ed224.83d2c","type":"sonos-universal","z":"978eb95a.7e19f8","confignode":"88e9fa70.4a53e8","compatibilityMode":false,"command":"group.play.tunein","state":"s24896","stateType":"str","name":"","x":370,"y":120,"wires":[[]]},{"id":"88e9fa70.4a53e8","type":"sonos-config","z":"","name":"kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
+Flow export: see examples in import.
 
 ### Start Playing Songs from the _SONOS-Queue_ (must not be empty!)
 
@@ -66,9 +66,9 @@ Flow export: `[{"id":"6c6411b9.0804b","type":"inject","z":"978eb95a.7e19f8","nam
 - Wire an inject node together with universal node.
 - Open the universal node and
   - Reuse the config node 'kitchen' from above
-  - As command select 'group.play.queue'
+  - As topic select 'group.play.queue'
 
-Flow export: `[{"id":"99c2ca9b.f70388","type":"inject","z":"978eb95a.7e19f8","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":181,"y":221,"wires":[["a4ba410a.87d84"]]},{"id":"a4ba410a.87d84","type":"sonos-universal","z":"978eb95a.7e19f8","confignode":"88e9fa70.4a53e8","compatibilityMode":false,"command":"group.play.queue","state":"s24896","stateType":"str","name":"","x":364,"y":221,"wires":[[]]},{"id":"88e9fa70.4a53e8","type":"sonos-config","z":"","name":"kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
+Flow export: see examples in import.
 
 ### Play any item from My Sonos
 
@@ -78,31 +78,29 @@ Use the official SONOS app and add stations, albums, playlists, songs, ... to th
 
 - Wire an inject node together with my sonos and with universal node.
 - Open the universal node and reuse the config node 'kitchen' from above
-  - As command select group.play.export
+  - As topic select group.play.export
 - Open the mysonos node and
   - Reuse the config node 'kitchen' from above
-  - As command select mysonos.export.item
-  - As state use 'KEXP' - the name of the My Sonos item, could be part of it
+  - As topic select mysonos.export.item
+  - As payload use 'KEXP' - the name of the My Sonos item, could be part of it
 
-<img src= https://user-images.githubusercontent.com/17273119/95679839-b8b8f200-0bd5-11eb-8d78-9043f57524a2.png width="40%" height="40%"/>  <img src=https://user-images.githubusercontent.com/17273119/95679840-b8b8f200-0bd5-11eb-8a7b-ceb3bfbd793f.png width="45%" height="45%"/>
-
-Flow export: `[{"id":"f367b.ef37b985","type":"inject","z":"978eb95a.7e19f8","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":180,"y":321,"wires":[["807a5104.6e8f9"]]},{"id":"182e34b.6e09dcb","type":"sonos-universal","z":"978eb95a.7e19f8","confignode":"88e9fa70.4a53e8","compatibilityMode":false,"command":"group.play.export","state":"","stateType":"str","name":"","x":570,"y":321,"wires":[[]]},{"id":"807a5104.6e8f9","type":"sonos-manage-mysonos","z":"978eb95a.7e19f8","confignode":"88e9fa70.4a53e8","compatibilityMode":false,"command":"mysonos.export.item","state":"KEXP","stateType":"str","name":"","x":360,"y":321,"wires":[["182e34b.6e09dcb"]]},{"id":"88e9fa70.4a53e8","type":"sonos-config","z":"","name":"kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
+Flow export: see examples in import.
 
 ### Group 2 Player
 
 <img src= https://user-images.githubusercontent.com/17273119/95672266-ba67c300-0b9f-11eb-989d-774ecb356810.png width="45%" height="45%"/>)
 
-Assuming you own 2 SONOS player and did create 2 config nodes named 'kitchen' / 'living' and the SONOS player names (see SONOS app) are 'Küche', 'Wohnenzimmer'.
+Assuming you own 2 SONOS player and did create 2 config nodes named 'kitchen' / 'living' and the SONOS player names (see SONOS app) are 'Küche', 'Wohnzimmer'.
 
 - Wire an inject node together with universal node.
 - Open the universal node and
   - Reuse the config node 'kitchen' from above
-  - As command select household.create.group
-  - As state use 'Küche,Wohnen'
+  - As topic select household.create.group
+  - As payload use 'Küche,Wohnen'
 
-<img src= https://user-images.githubusercontent.com/17273119/95679842-b8b8f200-0bd5-11eb-8545-27929b7e44b5.png width="45%" height="45%"/>)
+Please notice: There is no blank after the comma!
 
-Flow export: `[{"id":"2d329f5a.67a8f","type":"inject","z":"978eb95a.7e19f8","name":"","props":[{"p":"payload"},{"p":"topic","vt":"str"}],"repeat":"","crontab":"","once":false,"onceDelay":0.1,"topic":"","payload":"","payloadType":"date","x":181,"y":422,"wires":[["11c69f7a.0a4871"]]},{"id":"11c69f7a.0a4871","type":"sonos-universal","z":"978eb95a.7e19f8","confignode":"88e9fa70.4a53e8","compatibilityMode":false,"command":"household.create.group","state":"Küche,Wohnzimmer","stateType":"str","name":"","x":391,"y":422,"wires":[[]]},{"id":"88e9fa70.4a53e8","type":"sonos-config","z":"","name":"kitchen","serialnum":"5C-AA-FD-00-22-36:1","ipaddress":"192.168.178.37"}]`
+Flow export: see examples in import.
 
 ## Recommendations
 
@@ -144,4 +142,3 @@ Player with TV     |'Sonos Beam'  'Sonos Playbar'  'Sonos Playbase'  'Sonos Arc'
 Playback states    |'stopped'  'playing'  'paused_playback'  'transitioning'  'no_media_present'
 SONOS queue modes  |'NORMAL' 'REPEAT_ONE' 'REPEAT_ALL'  'SHUFFLE'  'SHUFFLE_NOREPEAT'  'SHUFFLE_REPEAT_ONE'
 Actions            | 'Set' 'Stop' 'Pause' 'Play' 'X_DLNA_SeekTime' 'Next' 'Previous' 'X_DLNA_SeekTrackNr'
-
