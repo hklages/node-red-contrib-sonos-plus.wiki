@@ -596,9 +596,9 @@ Outputs the corresponding value.
 in   |playerName      |string-optional |_SONOS-Playername_, overrules config node player  
 out  |payload|string  |on\|off  
 
-#### player.get.lockbuttonstate
+#### player.get.buttonlockstate
 
-Outputs the lockbutton state.
+Outputs the button lock state.
 
 |||||
 :--- |:-------------- |:---------------- |:---
@@ -719,9 +719,9 @@ Set the device property to given payload.
 in   |payload         |string            |on\|off
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
-#### player.set.lockbuttonstate
+#### player.set.buttonlockstate
 
-Sets lock button state.
+Sets button lock state.
 
 |||||
 :--- |:-------------- |:---------------- |:---
