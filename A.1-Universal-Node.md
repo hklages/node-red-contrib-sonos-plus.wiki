@@ -596,6 +596,15 @@ Outputs the corresponding value.
 in   |playerName      |string-optional |_SONOS-Playername_, overrules config node player  
 out  |payload|string  |on\|off  
 
+#### player.get.lockbuttonstate
+
+Outputs the lockbutton state.
+
+|||||
+:--- |:-------------- |:---------------- |:---
+in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
+out  |payload         |string            | on \| off
+
 #### player.get.properties
 
 Outputs the device properties.
@@ -679,6 +688,8 @@ Please use group.play.queue, player.play.tv, player.playlinein, group.play.tunei
 :--- |:-------------- |:-------------------- |:---
 in   |payload         |string                |new avTransport such as: x-rincon-stream:RINCON_5CAAFD00223601400 (last digits: mac + 0 + port)
 in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
+in   |info            |string                | info being shown as station title
+in   |artUri          |string                | uri to art/cover
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 
 #### player.play.tv
@@ -706,6 +717,15 @@ Set the device property to given payload.
 |||||
 :--- |:-------------- |:---------------- |:---
 in   |payload         |string            |on\|off
+in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
+
+#### player.set.lockbuttonstate
+
+Sets lock button state.
+
+|||||
+:--- |:-------------- |:---------------- |:---
+in   |payload         |string            | on \| off
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 
 #### player.set.volume
