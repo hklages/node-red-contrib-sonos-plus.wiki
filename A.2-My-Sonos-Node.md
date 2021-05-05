@@ -12,6 +12,8 @@ There are 2  command categories:
 
 #### mysonos.export.item
 
+Please use instead universal node: group.play.mysonos!
+
 Outputs a specific item - first one matching search string. The data work together with Universal node `group.play.export`.
 
 |||||
@@ -48,7 +50,9 @@ both are shortcuts and play the selected item. Disadvantage is that you have to 
 
 ### Music-Library Commands
 
-#### library.export.album, library.export.playlist, library.export.track, 
+#### library.export.album, library.export.playlist, library.export.track
+
+Please use instead universal node: group.play.library.album|playlist|track!
 
 Outputs album/playlist/track object - first one matching search string. The data work together with Universal node `group.play.export`.
 

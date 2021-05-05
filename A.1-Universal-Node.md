@@ -254,6 +254,30 @@ in   |volume          |string/number-optional|if exist: new volume in range 0 to
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 in   |clearQueue      |boolean-optional      |if true and export.queue = true the queue is cleared. Default is true
 
+#### group.play.library.album\|playlist\|track
+
+Plays the given Music Library album\|playlist\|track (first one matching) on that group.
+
+|||||
+:--- |:-------------- |:-------------------- |:---
+in   |payload         |string                | search string to identify the Music Library (album\|playlist\|track) - field title
+in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
+in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
+in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
+in   |clearQueue      |boolean-optional      |if true and export.queue = true the queue is cleared. Default is true
+
+#### group.play.mysonos
+
+Plays the given My Sonos title (first one matching) on that group.
+
+|||||
+:--- |:-------------- |:-------------------- |:---
+in   |payload         |string                | search string to identify the My Sonos item - field title
+in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
+in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
+in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
+in   |clearQueue      |boolean-optional      |if true and export.queue = true the queue is cleared. Default is true
+
 #### group.pause group.stop group.next.track group.previous track
 
 Executes just this action.
@@ -479,6 +503,35 @@ Right player gets hidden/invisible. This command only works for specific type of
 :--- |:-------------- |:---------------- |:---
 in   |payload         |string            |left _SONOS-Playername_
 in   |playerNameRight |string            |right _SONOS-Playername_
+
+#### household.disable\|enable.alarm
+
+Enables/disables the given alarm.
+
+|||||
+:--- |:-------------- |:---------------- |:---
+in   |payload         |string            | alarm ID
+
+#### household.get.alarms
+
+Outputs an array of all alarms and the current alarm list identifier.
+
+|||||
+:--- |:-------------- |:---------------- |:---
+out  |payload         |object
+out  |currentAlarmListVersion|string  |current alarm list version
+out  |array of alarm objects
+out  |.[].ID         |string          |such as 21, 40, ...
+out  |.[].StartTime  |string          |such as 07:00:00
+out  |.[].Duration   |string          |such as 02:00:00
+out  |.[].Recurrence |string          |such as DAILY
+out  |.[].Enabled    |string          |0 for disabled \| 1 for enabled
+out  |.[].RoomUUID   |string          |such as RINCON_B8E9375831C001400
+out  |.[].ProgramURI |string          |x-rincon-buzzer:0
+out  |.[].ProgramMetaData     |string |
+out  |.[].PlayMode   |string          |such as SHUFFLE
+out  |.[].Volume     |string          |0 ... 100
+out  |.[].IncludeLinkedZones |string  |0 for single \| 1 for group
 
 #### household.get.groups
 
