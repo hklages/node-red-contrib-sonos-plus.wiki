@@ -244,6 +244,8 @@ in   |sameVolume      |boolean-optional      |if exist and true: set volume on a
 
 #### group.play.export
 
+Please consider to use group.play.mysonos or group.play.library.* instead.
+
 Plays the given content. Payload should be exported by node My Sonos.
 
 |||||
