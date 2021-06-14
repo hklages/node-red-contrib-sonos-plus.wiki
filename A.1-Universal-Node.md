@@ -76,7 +76,7 @@ in   |playerName      |string-optional   |_SONOS-Playername_, overrules config n
 
 #### group.create.snap
 
-Creates a snapshot of the given group. It includes the group playback state and for each group member additional data. That output can be directly used in group.restore.snapshot. The  queue state (shuffle, ...) is not captured.
+Creates a snapshot of the given group. It includes the group playback state and for each group member additional data. That output can be directly used in group.play.snap. The  queue state (shuffle, ...) is not captured.
 
 |||||
 :--- |:-------------- |:---------------- |:---
