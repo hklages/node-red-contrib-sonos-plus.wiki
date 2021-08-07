@@ -256,9 +256,9 @@ in   |volume          |string/number-optional|if exist: new volume in range 0 to
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 in   |clearQueue      |boolean-optional      |if true and export.queue = true the queue is cleared. Default is true
 
-#### group.play.library.album\|playlist\|track
+#### group.play.library.album \| group.play.library.artist \| group.play.library.playlist \| group.play.library.track
 
-Plays the given Music Library album\|playlist\|track (first one matching) on that group.
+Plays the given Music Library album \| artist \| playlist \| track (first one matching) on that group.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
@@ -357,6 +357,17 @@ in   |payload         |string                |REGEX check. the TuneIn radio stat
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
+
+#### group.queue.library.album \| group.queue.library.artist \| group.queue.library.playlist \| group.queue.library.track
+
+Plays the given Music Library album \| artist \| playlist \| track (first one matching) on that group.
+
+|||||
+:--- |:-------------- |:-------------------- |:---
+in   |payload         |string                | search string to identify the Music Library (album\|playlist\|track) - field title
+in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
+in   |clearQueue      |boolean-optional      |if true and export.queue = true the queue is cleared. Default is true
+
 
 #### group.queue.uri
 
