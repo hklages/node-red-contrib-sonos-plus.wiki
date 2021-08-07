@@ -24,4 +24,3 @@ A: Discovery takes time and decreases performance.
 Q: Why don't you use a config node at all? Wouldn't it be better to enter the ip address in any node?
 
 A: In case of change (new ip address) you have to edit all nodes.
-

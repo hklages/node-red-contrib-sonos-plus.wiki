@@ -5,9 +5,10 @@
 ## Abstract
 
 **`node-red-contrib-sonos-plus`** is a set of [Node-RED](https://nodered.org/) nodes to control [SONOS](https://www.sonos.com/) player in your local network.
-Works well with [RedMatic!](https://github.com/rdmtc/RedMatic/blob/master/README.en.md).
 
-> This package is in no way connected to or supported by Sonos Incorporation.
+Works well with [Home Assistant](https://www.home-assistant.io/).
+
+> This package is in no way connected to or supported by [Sonos Inc.](https://www.sonos.com/de-de/impressum)
 
 Highlighs
 
@@ -37,7 +38,7 @@ Commands such `group.play`, `group.play.track`, `group.get.playbackstate`, `myso
 
 States such as on, off, URI, _SONOS player name_ ... can be entered in the node dialog (field State) or provided in the incoming message.
 
-The **default mode** for incoming messages is:
+For incoming messages:
 
 - `msg.topic` holds the command
 - `msg.payload` holds the "state/message" like on/off, uri, ...

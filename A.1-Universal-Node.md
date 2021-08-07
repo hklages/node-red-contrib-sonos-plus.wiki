@@ -634,6 +634,7 @@ Adjusts volume - base is current volume.
 :--- |:-------------- |:---------------- |:---
 in   |payload         |string/number     |corresponding value + (increase), - (decrease). If string then REGEX check!
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
+out  |newVolume       |number            | the new volume
 
 #### player.become.standalone
 
