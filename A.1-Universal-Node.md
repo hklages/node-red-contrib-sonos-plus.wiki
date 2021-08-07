@@ -368,7 +368,6 @@ in   |payload         |string                | search string to identify the Mus
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 in   |clearQueue      |boolean-optional      |if true and export.queue = true the queue is cleared. Default is true
 
-
 #### group.queue.uri
 
 Adds the given URI to the end of the _SONOS-Queue_.
