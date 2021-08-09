@@ -6,7 +6,7 @@ To better understand the example flows, here is some information about my curren
 
 _SONOS-Playername_|Bad                      |Wohnzimmer               |Küche
 :---------------- |:----------------------  |:----------------------  |:------------------------
-config name       |bath                     |living                   |kitchen
+config name       |bath                     |living, yourTVplayer     |kitchen, yourplayer
 ip address        |192.168.178.35           |192.168.178.36           |192.168.178.37
 serial number     |00-0E-58-FE-3A-EA:5      |94-9F-3E-C1-3B-99:8      |5C-AA-FD-00-22-36:1
 mac address       |00:0E:58:FE:3A:EA        |94:9F:3E:C1:3B:99        |5C:AA:FD:00:22:36
@@ -17,27 +17,33 @@ Usually, Küche, Wohnzimmer, Bad are grouped and coordinator is Küche. There is
 
 ### SONOS Playlists
 
-I don't use SONOS playlists - except for the snap command. The playlist automatically show up in My Sonos under category Playlists.
+I don't use SONOS playlists - except for the snap command and testing. The playlist automatically show up in My Sonos under category Playlists.
 
-- SonosMix
+- TestSonosPl
+- Backup
 
 ### Music-Library
 
-The _Music-Library_ is hosted on a NAS system with address '//nas2019/Multimedia/Music/MyMusic/'. The directory structure (directory levels) is: artist - album.
+The _Music-Library_ is hosted on a NAS system with address '//hkNas/Multimedia/Music/MyMusic/'. The directory structure (directory levels) is: artist - album - track
 
-There are only a few playlists and about 1.000 tracks.
+There are only a few playlists and about 2.500 tracks.
 
 Playlists:
 
 - MLAdele
 - ML10CC
 - MLDireStraits
+- BestEver
+- MLMyBestOf
 
-Album (selection - for testing search string)
+Albums (selection - for testing search string)
 
 - 19
 - A Girl Like Me
 - Genesis 1976-1982
+
+Artists
+- Beatles
 
 ### My Sonos
 
@@ -55,8 +61,8 @@ All items - except SONOS Playlists - have to be added manually.
 
 #### Stations (selection)
 
-- TuneIn: Radio Arabella, B5, Bayern 3, KEXP, hr 3, NDR 2, NonStopOldies, SWR3
-- Amazon: Best Of Lovesongs, Pop-Hits, Entspannter Pop, Gute-Laune-Pop
+- TuneIn: Radio Arabella, B5, Bayern 3, KEXP, hr 3, NDR 2
+- Amazon: Best Of Lovesongs, Pop-Hits, Entspannter Pop, Gute-Laune-Pop, Best of Charts
 - Radioplayer: 1A Fitness Hits
 
 #### Album (selection)
@@ -75,19 +81,19 @@ All items - except SONOS Playlists - have to be added manually.
 
 ### Universal Node - General
 
-![universal-general](https://user-images.githubusercontent.com/17273119/111652859-b5223a80-8807-11eb-916c-a85570466d2b.png)
+![universal-general](https://user-images.githubusercontent.com/17273119/128664146-d748b259-10da-4db9-8587-f7eff20a5aeb.png)
 
 Can be imported in Node-RED, Import, Examples, universal-general.
 
 ### Universal Node - Queue
 
-![universal-queue](https://user-images.githubusercontent.com/17273119/111652939-c3705680-8807-11eb-874c-8bf2de6fea40.png)
+![universal-queue](https://user-images.githubusercontent.com/17273119/128664189-a0430135-2a32-4e17-b55a-0935337fa60f.png)
 
 Can be imported in Node-RED, Import, Examples, universal-queue.
 
 ### My Sonos Node
 
-![mysonos](https://user-images.githubusercontent.com/17273119/111652993-d125dc00-8807-11eb-8fd1-6fbf3677ea91.png)
+![mysonos](https://user-images.githubusercontent.com/17273119/128664214-fc54851b-f2aa-4be4-9ef1-70df892539a1.png)
 
 Can be imported in Node-RED, Import, Examples, mysonos.
 
@@ -95,37 +101,17 @@ Can be imported in Node-RED, Import, Examples, mysonos.
 
 Can be imported in Node-RED, Import, Examples, complex.
 
-### Example 1
+- Example 00 Quickstart Examples
+- Example 01  Play a (Music-Library, Amazon) playlist using My-Sonos
+- Example 02A: Home Assistant Integration Commands
+- Example 02B: Home Assistant Integration - Events
+- Example 03: Replace SONOS-Queue without playing
+- Example 04: Line in Play:5 / TV Beam or Playbar
+- Example 05: Play Playlist from Music-Library in My Sonos
+- Example 06: Set a morning station but dont play right now
 
-Play a radio station output the title, artist. The station is selected from My Sonos via a search string in msg.topic.
+- Example 08: Group snapshot with save queue
+- Example 09 Household snapshot and grouping
+- Example 10 Create one single group with all players
 
-### Example 2
-
-Play a playlist. The playlist is selected from My Sonos via a search string in msg.topic.
-
-### Example 3
-
-The queue is being flushed, a new playlist is added. The _SONOS-Queue_ is being activated.
-
-### Example 4
-
-Activate Line in on specific players.
-
-### Example 5
-
-Flushes the queue, selects a_Music-Library_playlist by a search string, queues these songs and activates the _SONOS-Queue_.
-
-### Example 6
-
-Set quietly a station to be played in the morning via players' buttons.
-
-### Example 7
-
-Starts playing a radio station on the coordinator and adds another player to that group.
-
-### Example 8
-
-Saves the current queue, creates a snapshot and stops playing. You can now play podcast, notification.
-The second flow restores the previous state (content, queue, playing, ...).
-
-![complex](https://user-images.githubusercontent.com/17273119/111653057-e0a52500-8807-11eb-9468-b575200e090e.png)
+![complex-examples](https://user-images.githubusercontent.com/17273119/128664916-a287b33e-b747-48dd-ab91-0c77e107d16d.png)

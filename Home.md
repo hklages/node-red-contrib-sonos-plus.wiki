@@ -26,13 +26,13 @@ The picture above is a demonstrator based on [dashboard](https://flows.nodered.o
 
 ### Config Node For Each Player
 
-You can search in your local network for available SONOS player (ports should be open). Entering a valid, **static** ip address avoids player discovery during flow restart. That means less resources and higher stability.
+You can search in your local network for available SONOS player (ports should be open). Entering a valid, **static** ip address avoids player discovery during flow restart. That means less resources, faster and higher stability.
 
 Further information: [Config node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.3-Config-Node)
 
 ### Universal and My Sonos node
 
-This packages treats stand alone player and groups in a similar way - all group commands also work on stand alone player.
+This packages treats stand alone player and groups in a similar way - all group commands work on groups AND stand alone player.
 
 Commands such `group.play`, `group.play.track`, `group.get.playbackstate`, `mysonos.export.item` can be selected in the node dialog (field Commands) or provided in the incoming msg.
 
@@ -45,63 +45,55 @@ For incoming messages:
 
 Further information about [Universal node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.1-Universal-Node) or [My Sonos node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.2-My-Sonos-Node)
 
-### Play a TuneIn Radio Station ( simple test to verify installation)
+> ALL THE EXAMPLES ARE AVAILABLE IN NODERED, MENU IMPORT, EXAMPLES, SONOS-PLUS 00 QUICKSTART**
 
-<img src= https://user-images.githubusercontent.com/17273119/95672270-bb98f000-0b9f-11eb-9be3-a20cae859dba.png width="45%" height="45%"/>
+### Get a list of all detected players in your household (simple test)
+
+<img src= https://user-images.githubusercontent.com/17273119/128665622-715f5d59-12b6-4db1-98b7-e56a9e90bdd8.png width="70%" height="70%"/>
+
+- Wire an inject node together with universal node and a debug node.
+- Open the universal node and
+  - edit field config node
+    - Name: Give a speaking name to the config node - here 'yourplayer'
+    - IP address: Push the search button, wait and select your player
+    - Add the config node (Add button)
+  - As Topic select 'household.get.groups
+
+### Play a TuneIn Radio Station
+
+<img src= https://user-images.githubusercontent.com/17273119/128666149-ef9a4ee3-d7ea-479c-8076-cf145c8351ec.png width="45%" height="45%"/>
 
 - Wire an inject node together with universal node.
 - Open the universal node and
   - edit field config node
-    - Name: Give a speaking name to the config node - here 'kitchen'
+    - Name: Give a speaking name to the config node - here 'yourplayer'
     - IP address: Push the search button, wait and select your player
     - Add the config node (Add button)
   - As Topic select 'group.play.tunein'
   - As payload enter 's24896' - Done!
 
-Flow export: see examples in import.
-
 ### Start Playing Songs from the _SONOS-Queue_ (must not be empty!)
 
-<img src= https://user-images.githubusercontent.com/17273119/95672268-bb005980-0b9f-11eb-8dfe-f05fd5c319f8.png width="45%" height="45%"/>
+<img src= https://user-images.githubusercontent.com/17273119/128666352-9c70874b-7ebf-4d31-9e08-b5f55ae4ee6d.png width="45%" height="45%"/>
 
 - Wire an inject node together with universal node.
 - Open the universal node and
-  - Reuse the config node 'kitchen' from above
+  - Reuse the config node 'youplayer' from above
   - As topic select 'group.play.queue'
-
-Flow export: see examples in import.
-
-### Play any item from My Sonos
-
-<img src= https://user-images.githubusercontent.com/17273119/95672269-bb98f000-0b9f-11eb-86b8-085d26aba723.png width="45%" height="45%"/>)
-
-Use the official SONOS app and add stations, albums, playlists, songs, ... to the My Sonos tab (the one with the star). You can then use this node to select and play the  item - selection is by part of the title. Assuming that you added the station "KEXP" to My Sonos.
-
-- Wire an inject node together with my sonos and with universal node.
-- Open the universal node and reuse the config node 'kitchen' from above
-  - As topic select group.play.export
-- Open the mysonos node and
-  - Reuse the config node 'kitchen' from above
-  - As topic select mysonos.export.item
-  - As payload use 'KEXP' - the name of the My Sonos item, could be part of it
-
-Flow export: see examples in import.
 
 ### Group 2 Player
 
-<img src= https://user-images.githubusercontent.com/17273119/95672266-ba67c300-0b9f-11eb-989d-774ecb356810.png width="45%" height="45%"/>)
+<img src= https://user-images.githubusercontent.com/17273119/128666643-19b2208f-b824-4836-a6eb-fd5913a8ad34.png width="45%" height="45%"/>)
 
 Assuming you own 2 SONOS player and did create 2 config nodes named 'kitchen' / 'living' and the SONOS player names (see SONOS app) are 'Küche', 'Wohnzimmer'.
 
 - Wire an inject node together with universal node.
 - Open the universal node and
-  - Reuse the config node 'kitchen' from above
+  - Reuse the config node 'youplayer' from above
   - As topic select household.create.group
   - As payload use 'Küche,Wohnen'
 
 Please notice: There is no blank after the comma!
-
-Flow export: see examples in import.
 
 ## Recommendations
 
