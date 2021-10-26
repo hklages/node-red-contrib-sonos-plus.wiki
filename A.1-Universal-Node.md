@@ -164,9 +164,18 @@ out  |.[].uri           |string           |URI, content
 out  |.[].metadata      |string           |DIDL-Lite
 out  |.[].artUri        |string           |URI, album Art
 out  |.[].sid           |string           |Music service id
-out  |.[].serviceName   |string           |Music serice name
+out  |.[].serviceName   |string           |Music service name
 out  |.[].upnpClass     |string           |UPnP Class
 out  |.[].processingType|string           | queue
+
+#### group.get.queue.length
+
+Outputs the current length of the _SONOS-Queue_.
+
+|||||
+:--- |:---------------- |:--------------- |:---
+in   |playerName        |string-optional  |_SONOS-Playername_, overrules config node player
+out  |payload           |integer          |_SONOS-Queue_ items
 
 #### group.get.sleeptimer
 
@@ -360,26 +369,32 @@ in   |sameVolume      |boolean-optional      |if exist and true: set volume on a
 
 #### group.queue.library.album \| group.queue.library.artist \| group.queue.library.playlist \| group.queue.library.track
 
-Plays the given Music Library album \| artist \| playlist \| track (first one matching) on that group.
+Plays the given Music Library album \| artist \| playlist \| track (first one matching) on that group. If queue is in SHUFFLE mode, the queued song will play next.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
 in   |payload         |string                | search string to identify the Music Library (album\|playlist\|track) - field title
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 in   |clearQueue      |boolean-optional      |if true and export.queue = true the queue is cleared. Default is true
+out  |newQueueLength  |integer               |New _SONOS-Queue_ length
+out  |firstTrackNumberEnqueued |integer      |Position, where new song is inserted
 
 #### group.queue.uri
 
-Adds the given URI to the end of the _SONOS-Queue_.
+Adds the given URI to the end of the _SONOS-Queue_. If queue is in SHUFFLE mode, the queued song will play next.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
 in   |payload         |string                |URI, content to play
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
+out  |newQueueLength  |integer               |New _SONOS-Queue_ length
+out  |firstTrackNumberEnqueued |integer      |Position, where new song is inserted
 
 #### group.queue.urispotify
 
-Adds the given valid Spotify URI to the end of the _SONOS-Queue_.  URI can by playlist, album, track, ...
+Adds the given valid Spotify URI to the end of the _SONOS-Queue_.  URI can by playlist, album, track and more.
+If queue is in SHUFFLE mode, the queued song will play next.
+
 It is recommended to use My Sonos instead.
 
 |||||
@@ -390,6 +405,8 @@ in   |payload         |string                |Spotifiy URI such as
 ||||     spotify:artistTopTracks:1dfeR4HaWDbWqFHLkxsg1d
 ||||spotify:user:spotify:playlist:37i9dQZEVXbMDoHDwVN2tF'
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
+out  |newQueueLength  |integer               |New _SONOS-Queue_ length
+out  |firstTrackNumberEnqueued |integer      |Position, where new song is inserted
 
 #### group.remove.tracks
 
@@ -670,6 +687,15 @@ Outputs the button lock state.
 :--- |:-------------- |:---------------- |:---
 in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 out  |payload         |string            | on \| off
+
+#### player.get.batterylevel
+
+Outputs the battery level (only if supported by device)
+
+|||||
+:--- |:-------------- |:---------------- |:---
+in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
+out  |payload         |integer           | Battery level, range 0 to 100
 
 #### player.get.properties
 
