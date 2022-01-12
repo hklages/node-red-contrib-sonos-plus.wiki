@@ -12,17 +12,18 @@ Player may be identified by
 SONOS-Playername  |Bad                      |Wohnzimmer              |Küche
 :---------------- |:----------------------  |:---------------------- |:------------------------
 configName        |bath                     |living                  |kitchen
-ip address        |192.168.178.35           |192.168.178.36          |192.168.178.37
+DNS name          |sonosplay3.fritz.box     |sonosbeam.fritz.box     |sonosplay5.fritz.box
+ip address        |192.168.178.52           |192.168.178.53          |192.168.178.51
 serial number     |00-0E-58-FE-3A-EA:5      |94-9F-3E-C1-3B-99:8     |5C-AA-FD-00-22-36:1
 mac address       |00:0E:58:FE:3A:EA        |94:9F:3E:C1:3B:99       |5C:AA:FD:00:22:36
 UUID              |RINCON_000E58FE3AEA01400 |RINCON_949F3EC13B9901400|RINCON_5CAAFD00223601400
 type              |Play:3                   |Beam                    |Play:5
 
-There is one more player named  "A E.r_k-er:1" (config name Wintergarden) - but that one is usually off and for testing.
+There is one more player named  "wintergarden" (config name Wintergarden) - but that one is usually off and for testing.
 
 UUID = `RINCON_${macAddressDigitsOnly}0${port}`
 
-baseUrl is is `http://${ipaddress}:${port}` such as "http://192.168.178.35:1400"
+baseUrl is is `http://${ipaddress or dns}:${port}` such as "http://192.168.178.51:1400"
 
 ## 2. TransportURI
 
