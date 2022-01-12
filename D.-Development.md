@@ -23,7 +23,8 @@ There is one more player named  "wintergarden" (config name Wintergarden) - but 
 
 UUID = `RINCON_${macAddressDigitsOnly}0${port}`
 
-baseUrl is is `http://${ipaddress or dns}:${port}` such as "http://192.168.178.51:1400"
+baseUrl is is `http://${ipaddress or dns}:${port}` such as "http://192.168.178.51:1400" 
+Caution: for direct access SONOS rejects DNS names - it needs the pure ipv4 address!
 
 ## 2. TransportURI
 
