@@ -11,7 +11,7 @@ Player may be identified by
 
 SONOS-Playername  |Bad                      |Wohnzimmer              |Küche
 :---------------- |:----------------------  |:---------------------- |:------------------------
-configName        |bath                     |living                  |kitchen
+configName        |bath DNS                 |yourTVplayer DNS        |Your player DNS
 DNS name          |sonosplay3.fritz.box     |sonosbeam.fritz.box     |sonosplay5.fritz.box
 ip address        |192.168.178.52           |192.168.178.53          |192.168.178.51
 serial number     |00-0E-58-FE-3A-EA:5      |94-9F-3E-C1-3B-99:8     |5C-AA-FD-00-22-36:1
