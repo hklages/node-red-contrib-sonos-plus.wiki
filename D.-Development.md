@@ -3,7 +3,7 @@
 Player may be identified by
 
 - SONOS-Playername (aka room, zone) - you can edit it in the SONOS app
-- ip address - you can define in your local network (static address)
+- DNS name (or ip address) - you can define in your local network (static address)
 - serial number (build from mac address).  
 - mac address
 - UUID (build from mac address and port with leading 0)
