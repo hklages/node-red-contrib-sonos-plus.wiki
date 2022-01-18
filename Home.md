@@ -4,7 +4,7 @@
 
 ## Abstract
 
-**`node-red-contrib-sonos-plus`** is a set of [Node-RED](https://nodered.org/) nodes to control [SONOS](https://www.sonos.com/) player in your local network.
+**`node-red-contrib-sonos-plus`** is a set of [Node-RED](https://nodered.org/) nodes to control [SONOS-Player](https://www.sonos.com/) in your local network.
 
 Works well with [Home Assistant](https://www.home-assistant.io/).
 
