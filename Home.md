@@ -51,7 +51,7 @@ For incoming messages:
 
 Further information about [Universal node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.1-Universal-Node) or [My Sonos node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.2-My-Sonos-Node)
 
-### Get a list of players in your household (simple test)
+### Get a List of Players
 
 <img src= https://user-images.githubusercontent.com/17273119/128665622-715f5d59-12b6-4db1-98b7-e56a9e90bdd8.png width="70%" height="70%"/>
 
@@ -63,7 +63,7 @@ Further information about [Universal node](https://github.com/hklages/node-red-c
     - Add the config node (Add button)
   - As Topic select 'household.get.groups
 
-### Play a TuneIn Radio Station
+### Play TuneIn Station
 
 <img src= https://user-images.githubusercontent.com/17273119/128666149-ef9a4ee3-d7ea-479c-8076-cf145c8351ec.png width="45%" height="45%"/>
 
@@ -73,7 +73,7 @@ Further information about [Universal node](https://github.com/hklages/node-red-c
   - As Topic select 'group.play.tunein'
   - As payload enter 's24896' - Done!
 
-### Start Playing Songs from the _SONOS-Queue_ (must not be empty!)
+### Play _SONOS-Queue_
 
 <img src= https://user-images.githubusercontent.com/17273119/149895343-89be21e4-cc7f-48cd-b45d-6cf6de4c9ce8.jpg width="45%" height="45%"/>
 
@@ -127,7 +127,7 @@ WordToBeExplained    |Meaning
 SONOS-Playername    |The SONOS player name being shown in the app, e. g. Küche. Don't Mix it up with the SONOS config node name.
 SONOS-Queue         |The one and only (per player) SONOS queue.
 SONOS-Playlist      |A playlist, created inside the SONOS system. Is available on all player in household
-Music-Library       |The build in music library" - usually based on one or more NAS server
+Music-Library       |The build in music library" - usually located on one or more NAS server
 My-Sonos            |The "My Sonos" favorites - see SONOS-App, tab with star shape. Has categories Recently Played, Albums, Audiobooks, Playlists, Podcasts, Shows, Songs, Stations, , ...
 coordinator         |In every group (also when stand alone) there is exactly one coordinator
 joiner              |All non-coordinator in a group. There are none in a group with 1 player (stand alone player)
