@@ -14,7 +14,7 @@ Highlights
 
 - Play your track, album, playlist, station from Spotify, Napster, Amazon, Deezer and other music content provider.
 
-- My Sonos, Music-Library (NAS shares), SONOS-Playlists and _SONOS-Queue_ are supported.
+- My Sonos, Music Library (NAS shares), SONOS-Playlists and _SONOS-Queue_ are supported.
 
 - Control your player: play, stop, pause - modify the SONOS queue.
 

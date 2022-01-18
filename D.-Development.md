@@ -98,7 +98,7 @@ Using "My Sonos" - export.item and "Univeral" nodes play.export are the recommen
 
 _Music-Library_ and _SONOS-Playlist_ can be inserted without adding them to My Sonos.
 
-#### Music-Library (recommended to use My Sonos)
+#### Music Library (recommended to use My Sonos)
 
 `library.export.playlist`
 
@@ -114,7 +114,7 @@ _Music-Library_ and _SONOS-Playlist_ can be inserted without adding them to My S
 
 - song `https://archive.org/download/testmp3testfile/mpthreetest.mp3`
 
-#### Music-Library
+#### Music Library
 
 - song `x-file-cifs://nas2019/Multimedia/Music/MyMusic/Rihanna/Diamonds/Rihanna%20-%20Diamonds.mp3`
 

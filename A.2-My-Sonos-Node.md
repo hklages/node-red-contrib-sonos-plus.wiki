@@ -7,7 +7,7 @@ There are 2 command categories:
 
 ## Commands
 
-### Music-Library Commands
+### Music Library Commands
 
 #### library.export.album \| library.export.artist \| library.export.playlist \| library.export.track
 

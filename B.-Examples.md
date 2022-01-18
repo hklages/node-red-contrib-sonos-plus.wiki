@@ -22,7 +22,7 @@ I don't use SONOS playlists - except for the snap command and testing. The playl
 - TestSonosPl
 - Backup
 
-### Music-Library
+### Music Library
 
 The _Music-Library_ is hosted on a NAS system with address '//hkNas/Multimedia/Music/MyMusic/'. The directory structure (directory levels) is: artist - album - track
 
@@ -102,12 +102,12 @@ Can be imported in Node-RED, Import, Examples, mysonos.
 Can be imported in Node-RED, Import, Examples, complex.
 
 - Example 00 Quickstart Examples
-- Example 01  Play a (Music-Library, Amazon) playlist using My Sonos
+- Example 01  Play a (Music Library, Amazon) playlist using My Sonos
 - Example 02A: Home Assistant Integration Commands
 - Example 02B: Home Assistant Integration - Events
 - Example 03: Replace _SONOS-Queue_ without playing
 - Example 04: Line in Play:5 / TV Beam or Playbar
-- Example 05: Play Playlist from Music-Library in My Sonos
+- Example 05: Play Playlist from Music Library in My Sonos
 - Example 06: Set a morning station but dont play right now
 
 - Example 08: Group snapshot with save queue
