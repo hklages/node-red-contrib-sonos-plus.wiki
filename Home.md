@@ -12,27 +12,33 @@ Works well with [Home Assistant](https://www.home-assistant.io/).
 
 Highlighs
 
-- Play your track, album, playlist, station from Spotify, Napster, Amazon, Deezer and more. My Sonos, Music-Library, SONOS-Playlists and SONOS-Queue are supported.
+- Play your track, album, playlist, station from Spotify, Napster, Amazon, Deezer and other music content provider.
+
+- My Sonos, Music-Library (NAS shares), SONOS-Playlists and SONOS-Queue are supported.
 
 - Control your player: play, stop, pause - modify the SONOS queue.
 
-- Change player setting such as volume, mute state, loudness, treble, bass, the LED and more.
+- Change player setting such as volume, mute state, alarms, loudness, treble, bass, the LED and more.
 
-- Group players by using their SONOS-Playernames
+- Group players by using their SONOS-Playernames.
+
+- DNS names are supported in config node (ipv4 address should still work)
 
 The picture above is a demonstrator based on [dashboard](https://flows.nodered.org/node/node-red-dashboard) and [sonos-plus](https://flows.nodered.org/node/node-red-contrib-sonos-plus).
 
 ## Quickstart
 
+> Have a look at the examples provided with this package: Node-RED, menu import, examples, sonos-plus, 00 quickstart
+
 ### Config Node For Each Player
 
-You can search in your local network for available SONOS player (ports should be open). Entering a valid, **static** ip address avoids player discovery during flow restart. That means less resources, faster and higher stability.
+The preferred option is to enter the DNS name of your SONOS_Player. Alternatively you can enter the ipv4 address or search in your local network for available SONOS-Player (ports should be open) and select one.  It is highly recommended to use **static** addresses to avoid player discovery during flow restart. That means less resources, faster and higher stability.
 
 Further information: [Config node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.3-Config-Node)
 
 ### Universal and My Sonos node
 
-This packages treats stand alone player and groups in a similar way - all group commands work on groups AND stand alone player.
+This packages treats stand alone SONOS-Player and groups in a similar way. You can use all group commands on a groups but also on stand alone SONOS-Player.
 
 Commands such `group.play`, `group.play.track`, `group.get.playbackstate`, `mysonos.export.item` can be selected in the node dialog (field Commands) or provided in the incoming msg.
 
@@ -45,17 +51,15 @@ For incoming messages:
 
 Further information about [Universal node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.1-Universal-Node) or [My Sonos node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.2-My-Sonos-Node)
 
-> ALL THE EXAMPLES ARE AVAILABLE IN NODERED, MENU IMPORT, EXAMPLES, SONOS-PLUS 00 QUICKSTART**
-
-### Get a list of all detected players in your household (simple test)
+### Get a list of players in your household (simple test)
 
 <img src= https://user-images.githubusercontent.com/17273119/128665622-715f5d59-12b6-4db1-98b7-e56a9e90bdd8.png width="70%" height="70%"/>
 
 - Wire an inject node together with universal node and a debug node.
 - Open the universal node and
   - edit field config node
-    - Name: Give a speaking name to the config node - here 'yourplayer'
-    - IP address: Push the search button, wait and select your player
+    - Name: Give a speaking name to the config node - here 'your_player_dns'
+    - Player address: Enter a DNS name or ipv4 address (you can push the search button to select from list)
     - Add the config node (Add button)
   - As Topic select 'household.get.groups
 
@@ -65,45 +69,56 @@ Further information about [Universal node](https://github.com/hklages/node-red-c
 
 - Wire an inject node together with universal node.
 - Open the universal node and
-  - edit field config node
-    - Name: Give a speaking name to the config node - here 'yourplayer'
-    - IP address: Push the search button, wait and select your player
-    - Add the config node (Add button)
+  - Select the config node from above example (your_player_dns)
   - As Topic select 'group.play.tunein'
   - As payload enter 's24896' - Done!
 
 ### Start Playing Songs from the _SONOS-Queue_ (must not be empty!)
 
-<img src= https://user-images.githubusercontent.com/17273119/128666352-9c70874b-7ebf-4d31-9e08-b5f55ae4ee6d.png width="45%" height="45%"/>
+<img src= https://user-images.githubusercontent.com/17273119/149895343-89be21e4-cc7f-48cd-b45d-6cf6de4c9ce8.jpg width="45%" height="45%"/>
 
 - Wire an inject node together with universal node.
 - Open the universal node and
-  - Reuse the config node 'youplayer' from above
+  - Select the config node from above example (your_player_dns)
   - As topic select 'group.play.queue'
 
-### Group 2 Player
+### Group 3 Player
 
 <img src= https://user-images.githubusercontent.com/17273119/128666643-19b2208f-b824-4836-a6eb-fd5913a8ad34.png width="45%" height="45%"/>)
 
-Assuming you own 2 SONOS player and did create 2 config nodes named 'kitchen' / 'living' and the SONOS player names (see SONOS app) are 'Küche', 'Wohnzimmer'.
+Assuming you own 3 SONOS-Player named "SonosKueche", "SonosBad" and "SonosWohnzimmer" and the config node "your_player_dns" uses any of them. You can group them all with "SonosKueche" as coordinator with the following flow.
 
 - Wire an inject node together with universal node.
 - Open the universal node and
-  - Reuse the config node 'youplayer' from above
+  - Select the config node from above example (your_player_dns)
   - As topic select household.create.group
-  - As payload use 'Küche,Wohnen'
+  - As payload use the real SONOS-Playernames (look up in your SONOS app) - here SonosKueche,SonosWohnzimmer,SonosBad
 
 Please notice: There is no blank after the comma!
+
+### Play Album From Music Library
+
+<img src= https://user-images.githubusercontent.com/17273119/149891384-01f43d51-083f-4a7d-afb4-507ea3fd5bf0.jpg width="45%" height="45%"/>)
+
+Assuming that you Music Library is already set up and available at your _SONOS-App_.
+
+- Wire an inject node together with universal node.
+- Open the universal node and
+  - Select the config node from above example (your_player_dns)
+  - As topic select group.play.library.artist
+  - As payload enter a valid artist name in your _SONOS-Music-Library_
 
 ## Recommendations
 
 - Read the [SONOS Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/C.-SONOS-Concept) to understand:
+  - The advantates of the special grouping feature of this node (you don't need to know the coordinator)
   - The difference between the _SONOS-Queue_ and stations.  
-  - The "My Sonos" favorites (stations, playlists, albums, songs)
-- Assign a static IP address (at your router) to your SONOS player and use that in configuration nodes.
-- Use the SONOS app and "store" your music (playlists, album, tracks, ...) in **My Sonos**. That enables you to easily use actvate and use them. It works for many Musik services (Spotify, Napster, TuneIn, Apple, ...)
+  - The advantages to use "My Sonos" (stations, playlists, albums, songs)
+  - The differences between a SONOS-Player DNS name, ipv4 address, SONOS-Playername and configuration node name
+- Use DNS names in the configuration node and assign a static ip address (at your router) to your SONOS-Player
+- Use the SONOS app and "store" your music (playlists, album, tracks, ...) in **My Sonos**. That enables you to easily actvate and use them. It works for many music services (Spotify, Napster, TuneIn, Apple, ...)
 - Use the standard "catch node" to catch all errors and warning and get informed e. g. via email
-- For debugging set log level to "debug" in settings.js.
+- In case of any error set log level to "debug" in settings.js to get more information
 
 ## Definitions & Values
 
