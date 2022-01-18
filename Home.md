@@ -10,7 +10,7 @@ Works well with [Home Assistant](https://www.home-assistant.io/).
 
 > This package is in no way connected to or supported by [Sonos Inc.](https://www.sonos.com/de-de/impressum)
 
-Highlighs
+Highlights
 
 - Play your track, album, playlist, station from Spotify, Napster, Amazon, Deezer and other music content provider.
 
@@ -20,7 +20,9 @@ Highlighs
 
 - Change player setting such as volume, mute state, alarms, loudness, treble, bass, the LED and more.
 
-- Group players by using their SONOS-Playernames.
+- Group players by using their SONOS-Playernames
+
+- Group commands automatically address the coordinator in that group
 
 - DNS names are supported in config node (ipv4 address should still work)
 
@@ -32,13 +34,13 @@ The picture above is a demonstrator based on [dashboard](https://flows.nodered.o
 
 ### Config Node For Each Player
 
-The preferred option is to enter the DNS name of your SONOS_Player. Alternatively you can enter the ipv4 address or search in your local network for available SONOS-Player (ports should be open) and select one.  It is highly recommended to use **static** addresses to avoid player discovery during flow restart. That means less resources, faster and higher stability.
+The preferred option is to enter the DNS name of your SONOS-Player. Alternatively you can enter the ipv4 address or search in your local network for available SONOS-Player (ports should be open) and select one.  It is highly recommended to use **static** addresses to avoid player discovery during flow restart. That means less resources, faster and higher stability.
 
 Further information: [Config node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.3-Config-Node)
 
 ### Universal and My Sonos node
 
-This packages treats stand alone SONOS-Player and groups in a similar way. You can use all group commands on a groups but also on stand alone SONOS-Player.
+This packages treats stand alone SONOS-Player and groups in a similar way. You can use all group commands on a groups but also on stand alone SONOS-Player. Group commands are automatically send to the coordinator in that group.
 
 Commands such `group.play`, `group.play.track`, `group.get.playbackstate`, `mysonos.export.item` can be selected in the node dialog (field Commands) or provided in the incoming msg.
 
@@ -111,27 +113,27 @@ Assuming that you Music Library is already set up and available at your _SONOS-A
 ## Recommendations
 
 - Read the [SONOS Concept](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/C.-SONOS-Concept) to understand:
-  - The advantates of the special grouping feature of this node (you don't need to know the coordinator)
+  - That group.* commands are automatically send to the group coordinator
   - The difference between the _SONOS-Queue_ and stations.  
   - The advantages to use "My Sonos" (stations, playlists, albums, songs)
   - The differences between a SONOS-Player DNS name, ipv4 address, SONOS-Playername and configuration node name
 - Use DNS names in the configuration node and assign a static ip address (at your router) to your SONOS-Player
-- Use the SONOS app and "store" your music (playlists, album, tracks, ...) in **My Sonos**. That enables you to easily actvate and use them. It works for many music services (Spotify, Napster, TuneIn, Apple, ...)
-- Use the standard "catch node" to catch all errors and warning and get informed e. g. via email
-- In case of any error set log level to "debug" in settings.js to get more information
+- Use the SONOS app and "store" your music (playlists, album, tracks, ...) in **My Sonos**. That enables you to easily activate and use them. It works for many music services (Spotify, Napster, TuneIn, Apple, ...)
+- Use the standard "catch node" to catch all errors and warnings and get notified e. g. via email
+- In case of any error set log level to "debug" in settings.js to get more detailed information
 
 ## Definitions & Values
 
 WordToBeExplained    |Meaning
 :------------------ |:---------
-SONOS-Playername    |The SONOS player name being shown in the app, e. g. Küche. Don't Mix it up with the SONOS config node name.
+SONOS-Playername    |The SONOS-Player name being shown in the app, e. g. Küche. Don't Mix it up with the SONOS config node name.
 SONOS-Queue         |The one and only (per player) SONOS queue.
 SONOS-Playlist      |A playlist, created inside the SONOS system. Is available on all player in household
-Music-Library       |The build in music library" - usually located on one or more NAS server
+Music-Library       |The build in music library - usually located on one or more NAS server
 My-Sonos            |The "My Sonos" favorites - see SONOS-App, tab with star shape. Has categories Recently Played, Albums, Audiobooks, Playlists, Podcasts, Shows, Songs, Stations, , ...
 coordinator         |In every group (also when stand alone) there is exactly one coordinator
-joiner              |All non-coordinator in a group. There are none in a group with 1 player (stand alone player)
-stereopair          |Two players bind together - each for left/right channel. They act as one player (the other one is hidden)
+joiner              |All non-coordinators in a group. There are none in a group with 1 player (stand alone player)
+stereopair          |Two players bind together - each for left/right channel. They act as one player (the other ones name is hidden)
 URI                 |A Uniform Resource Identifier (URI) is a string of characters that unambiguously identifies a particular resource. To guarantee uniformity, all URIs follow a predefined set of syntax rules, but also maintain extensibility through a separately defined hierarchical naming scheme (e.g. http://). <https://en.wikipedia.org/wiki/Uniform_Resource_Identifier>
 UUID                |A universally unique identifier (_UUID_) is a 128-bit number used to identify information in computer systems such as 'RINCON_949F3EC13B9901400'
 UDN                 |Unique Device Name such as 'uuid:RINCON_949F3EC13B9901400' (uuid:\<UUID\>)
