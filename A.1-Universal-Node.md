@@ -751,7 +751,7 @@ out  |payload         |number                |volume in range 0 to 100
 
 #### player.join.group
 
-Player (given in config node or msg.playerName) joins the group given by _Sonos-Playername_ in payload.
+Player (given in config node or msg.playerName) joins the group given by _SONOS-Playername_ in payload.
 
 Recommendation: Use household.create.group, player.become.standalone
 

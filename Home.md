@@ -34,13 +34,13 @@ The picture above is a demonstrator based on [dashboard](https://flows.nodered.o
 
 ### Config Node For Each Player
 
-The preferred option is to enter the DNS name of your _SONOS-Player_. Alternatively you can enter the ipv4 address or search in your local network for available _Sonos-Player_ (ports should be open) and select one.  It is highly recommended to use **static** addresses to avoid player discovery during flow restart. That means less resources, faster and higher stability.
+The preferred option is to enter the DNS name of your _SONOS-Player_. Alternatively you can enter the ipv4 address or search in your local network for available _SONOS-Player_ (ports should be open) and select one.  It is highly recommended to use **static** addresses to avoid player discovery during flow restart. That means less resources, faster and higher stability.
 
 Further information: [Config node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.3-Config-Node)
 
 ### Universal and My Sonos node
 
-This packages treats stand alone _Sonos-Player_ and groups in a similar way. You can use all group commands on a groups but also on stand alone _SONOS-Player_. Group commands are automatically send to the coordinator in that group.
+This packages treats stand alone _SONOS-Player_ and groups in a similar way. You can use all group commands on a groups but also on stand alone _SONOS-Player_. Group commands are automatically send to the coordinator in that group.
 
 Commands such `group.play`, `group.play.track`, `group.get.playbackstate`, `mysonos.export.item` can be selected in the node dialog (field Commands) or provided in the incoming msg.
 
@@ -88,7 +88,7 @@ Further information about [Universal node](https://github.com/hklages/node-red-c
 
 <img src= https://user-images.githubusercontent.com/17273119/128666643-19b2208f-b824-4836-a6eb-fd5913a8ad34.png width="45%" height="45%"/>)
 
-Assuming you own 3 _Sonos-Player_ named "SonosKueche", "SonosBad" and "SonosWohnzimmer" and the config node "your_player_dns" uses any of them. You can group them all with "SonosKueche" as coordinator with the following flow.
+Assuming you own 3 _SONOS-Player_ named "SonosKueche", "SonosBad" and "SonosWohnzimmer" and the config node "your_player_dns" uses any of them. You can group them all with "SonosKueche" as coordinator with the following flow.
 
 - Wire an inject node together with universal node.
 - Open the universal node and
@@ -116,7 +116,7 @@ Assuming that you _Music Library_ is already set up and available at your _SONOS
   - That group.* commands are automatically send to the group coordinator
   - The difference between the _SONOS-Queue_ and stations.  
   - The advantages to use "My Sonos" (stations, playlists, albums, songs)
-  - The differences between a _Sonos-Player_ DNS name, ipv4 address, _SONOS-Playername_ and configuration node name
+  - The differences between a _SONOS-Player_ DNS name, ipv4 address, _SONOS-Playername_ and configuration node name
 - Use DNS names in the configuration node and assign a static ip address (at your router) to your _SONOS-Player_
 - Use the _SONOS-App_ and "store" your music (playlists, album, tracks, ...) in **My Sonos**. That enables you to easily activate and use them. It works for many _Music Service_s (Spotify, Napster, TuneIn, Apple, ...)
 - Use the standard "catch node" to catch all errors and warnings and get notified e. g. via email
@@ -126,7 +126,7 @@ Assuming that you _Music Library_ is already set up and available at your _SONOS
 
 WordToBeExplained    |Meaning
 :------------------ |:---------
-_SONOS-Playername_  |The _Sonos-Playername_ being shown in the app, e. g. Küche. Don't Mix it up with the SONOS config node name.
+_SONOS-Playername_  |The _SONOS-Playername_ being shown in the app, e. g. Küche. Don't Mix it up with the SONOS config node name.
 _SONOS-Queue_       |The one and only (per player) SONOS queue.
 _SONOS-Playlist_    |A playlist, created inside the SONOS system. Is available on all player in household
 _Music Library_     |The build in _Music Library_ - usually located on one or more NAS server_

@@ -11,12 +11,12 @@ _SONOS-Player_ (Play One, Play:1, Play:3, Play:5, Playbase, Playbar, Beam, ...) 
 Sources for the first two types are:
 
 * _Music Library_, a collection of tracks, usually hosted on a NAS server or PC in the network. _Music Library_ has to be set up in the _SONOS-App_ with "manage music libraries".
-* _Music Services_ like TuneIn, Amazon, Spotify, Deezer, etc. _Music Services_ have to be added to the _SONOS-App_ except for the build-in service TuneIn and Sonos Radio.
+* _Music Services_ like TuneIn, Amazon, Spotify, Deezer, etc. _Music Services_ have to be added to the _SONOS-App_ except for the build-in service TuneIn and SONOS Radio.
 * Other sources like music on the smartphone.
 
 ### STREAMS (STATIONS, RADIOS)
 
-A stream is typically chosen from TuneIn, Sonos Radio, Radioplayer or a Amazon Station, etc but you can also provide the http address. When chosen it starts to play.
+A stream is typically chosen from TuneIn, SONOS Radio, Radioplayer or a Amazon Station, etc but you can also provide the http address. When chosen it starts to play.
 
 **TuneIn radio id** is the radio identifier. It usually looks like "s24896" - leading "s" and digits.
 
@@ -34,7 +34,7 @@ There are different types of playlists:
 
 Hint: Don't mix up _SONOS-Playlist_s with the _SONOS-Queue_.
 
-Hint: Don't mix up _SONOS-Playlist_s with _My-Sonos_.  
+Hint: Don't mix up _SONOS-Playlist_s with _My Sonos_.  
 
 ## MY SONOS
 
@@ -52,9 +52,9 @@ Hint: Don't mix up _SONOS-Playlist_s with _My-Sonos_.
 You can group two or more speakers (also called zones, rooms) together so they play the same music in sync.
 One and only one player - the so-called coordinator - is responsible for the content. All other speakers join the coordinator (therefore I call them joiner). Several commands (play, pause, stop, ...) are only accepted by the coordinator. Others like mute, volume may be used to control all players.
 
-**Bonded component:** Sonos components can be bonded to act as if they are a single player. A bonded set of components, such as a SUB and a PLAYBAR, act as a single player with one volume level and display one player name on the controller menu. Bonded components also play music in synchrony, but separate out certain frequencies or channels.
+**Bonded component:** SONOS components can be bonded to act as if they are a single player. A bonded set of components, such as a SUB and a PLAYBAR, act as a single player with one volume level and display one player name on the controller menu. Bonded components also play music in synchrony, but separate out certain frequencies or channels.
 
-**Stereo pair:** You can combine two of the same Sonos speaker together in the same room, in order to create the left and right speakers of a stereo pair. Whether that's two Sonos One, Sonos One SL, Play:1, Sonos Move, Play:3 or Play:5. You can also create a stereo pair out of a Sonos One and Sonos One SL.
+**Stereo pair:** You can combine two of the same _SONOS-Player_ together in the same room, in order to create the left and right speakers of a stereo pair. Whether that's two SONOS One, SONOS One SL, Play:1, SONOS Move, Play:3 or Play:5. You can also create a stereo pair out of a SONOS One and SONOS One SL.
 
 ## NOTIFICATION
 

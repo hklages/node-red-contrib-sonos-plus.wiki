@@ -3,7 +3,7 @@
 Player may be identified by
 
 - _SONOS-Playername_ (aka room, zone) - you can edit it in the _SONOS-App_
-- ipv4 address (DNS names are rejected by Sonos) - you can define in your local network (static address)
+- ipv4 address (DNS names are rejected by SONOS) - you can define in your local network (static address)
 - serial number (build from mac address).  
 - mac address
 - UUID (build from mac address and port with leading 0)
