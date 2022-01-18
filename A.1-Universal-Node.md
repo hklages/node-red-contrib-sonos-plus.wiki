@@ -520,7 +520,7 @@ in   |playerName      |string/number-optional   |_SONOS-Playername_, overrules c
 
 Creates a new group based on payload.
 
-Caution: For the payload (csv list) a strict REGEX check is used and will throw an error. See the following table for details. The names are SONOS-Playernames and NOT the config names!
+Caution: For the payload (csv list) a strict REGEX check is used and will throw an error. See the following table for details. The names are _SONOS-Playernames_ and NOT the config names!
 
 Depending on the required changes this command may take some seconds to complete. During this time there should not be any other commands as they might interfere (solution: queue commands)
 
@@ -533,7 +533,7 @@ in   |payload         |string, csv       |REGEX check: comma separated list of _
 #### household.create.stereopair
 
 Creates a new stereopair of players - one for left, one for right channel. Afterwards both act as one player.
-Right player gets hidden/invisible. This command only works for specific type of SONOS-Players.
+Right player gets hidden/invisible. This command only works for specific type of _SONOS-Players_.
 > payload and playerNameRight are required! Config node player is always being overruled!
 
 |||||

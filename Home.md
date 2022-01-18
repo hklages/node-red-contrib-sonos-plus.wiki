@@ -14,13 +14,13 @@ Highlights
 
 - Play your track, album, playlist, station from Spotify, Napster, Amazon, Deezer and other music content provider.
 
-- My Sonos, Music Library (NAS shares), SONOS-Playlists and _SONOS-Queue_ are supported.
+- _My Sonos_, _Music Library_ (NAS shares), _SONOS-Playlists_ and _SONOS-Queue_ are supported.
 
-- Control your player: play, stop, pause - modify the SONOS queue.
+- Control your player: play, stop, pause - modify the _SONOS-Queue_.
 
 - Change player setting such as volume, mute state, alarms, loudness, treble, bass, the LED and more.
 
-- Group players by using their SONOS-Playernames
+- Group players by using their _SONOS-Playernames_
 
 - Group commands automatically address the coordinator in that group
 
@@ -88,13 +88,13 @@ Further information about [Universal node](https://github.com/hklages/node-red-c
 
 <img src= https://user-images.githubusercontent.com/17273119/128666643-19b2208f-b824-4836-a6eb-fd5913a8ad34.png width="45%" height="45%"/>)
 
-Assuming you own 3 _Sonos-Player_named "SonosKueche", "SonosBad" and "SonosWohnzimmer" and the config node "your_player_dns" uses any of them. You can group them all with "SonosKueche" as coordinator with the following flow.
+Assuming you own 3 _Sonos-Player_ named "SonosKueche", "SonosBad" and "SonosWohnzimmer" and the config node "your_player_dns" uses any of them. You can group them all with "SonosKueche" as coordinator with the following flow.
 
 - Wire an inject node together with universal node.
 - Open the universal node and
   - Select the config node from above example (your_player_dns)
   - As topic select household.create.group
-  - As payload use the real SONOS-Playernames (look up in your _SONOS-App_) - here SonosKueche,SonosWohnzimmer,SonosBad
+  - As payload use the real _SONOS-Playernames_ (look up in your _SONOS-App_) - here SonosKueche,SonosWohnzimmer,SonosBad
 
 Please notice: There is no blank after the comma!
 
