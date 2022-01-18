@@ -1,6 +1,6 @@
 ## Overview
 
-![#FF0000](https://placehold.it/12/FF0000?text=+) Important: In `node-red-contrib-sonos-plus` **standalone player** are treated as a group (with size 1)! So you should use the group commands to control standalone player!
+Important: In `node-red-contrib-sonos-plus` **standalone player** are treated as a group (with size 1)! So you should use the group commands to control standalone player!
 
 There are 3 major command categories:
 
@@ -8,7 +8,7 @@ There are 3 major command categories:
 
 The coordinator - there is exactly one per group - leads the group. The content ist played on all players in sync. Most of the commands such as playback (stop/play/ etc) are only allowed on the coordinator and ignored (throw error message) on joiner (aka all non -coordinator in a group).
 
-Thats why in this package group commands are always and automatically being redirected to the _coordinator_.
+!!!! Thats why in this package group commands are always and automatically being redirected to the _coordinator_.
 
 The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will mute all player in the group. Group volume is very special [see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume).
 
@@ -16,11 +16,11 @@ The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will m
 
 Commands are related to specific player, for instance volume, loudness, led, mute state and more. Sometimes it is required to be coordinator or a non-coodinator (= joiner) - therefore also these prefix exist.
 
-![#FF0000](https://placehold.it/12/FF0000?text=+) Important: For all group and player commands there are 2 options to specify the group/player:
+Important: For all group and player commands there are 2 options to specify the group/player:
 
-1. Using the config node via ip-address/port or serial number (default)
+1. Using the config node (default)
 
-2. Using msg.playerName with _SONOS-Playername_  such as 'Küche'. This overrules 1.
+2. Using msg.playerName with _SONOS-Playername_  such as 'SonosKueche'. This overrules 1.
 
 ### Household
 
@@ -163,8 +163,8 @@ out  |.[].album         |string           |album name
 out  |.[].uri           |string           |URI, content
 out  |.[].metadata      |string           |DIDL-Lite
 out  |.[].artUri        |string           |URI, album Art
-out  |.[].sid           |string           |Music service id
-out  |.[].serviceName   |string           |Music service name
+out  |.[].sid           |string           |_Music Service_ id
+out  |.[].serviceName   |string           |_Music Service_ name
 out  |.[].upnpClass     |string           |UPnP Class
 out  |.[].processingType|string           | queue
 
@@ -226,8 +226,8 @@ out  |.title          |string            |current title
 out  |.artist         |string            |current artist
 out  |.album          |string            |current album
 out  |.radioId        |string            |TuneIn radio id if TuneIn is playing
-out  |.serviceId      |string            |Music service id
-out  |.serviceName    |string            |Music service name such as Spotify
+out  |.serviceId      |string            |_Music Service_ id
+out  |.serviceName    |string            |_Music Service_ name such as Spotify
 out  |.artUri         |string            |URI, albumArt  
 out  |.stationArtUri  |string            |Station art (if available)
 out  |.queueActivated |boolean           |true if _SONOS-Queue_ is activated
@@ -257,6 +257,8 @@ Please consider to use group.play.mysonos or group.play.library.* instead.
 
 Plays the given content. Payload should be exported by node My Sonos.
 
+Caution: If clearQueue = false and the exported item is of type queue it is added at the end of the queue. Queue item 1 starts to play.
+
 |||||
 :--- |:-------------- |:-------------------- |:---
 in   |payload         |object                |content, see node My Sonos, mysonos.export.item
@@ -267,11 +269,13 @@ in   |clearQueue      |boolean-optional      |if true and export.queue = true th
 
 #### group.play.library.album \| group.play.library.artist \| group.play.library.playlist \| group.play.library.track
 
-Plays the given Music Library album \| artist \| playlist \| track (first one matching) on that group.
+Plays the given _Music Library_ album \| artist \| playlist \| track (first one matching) on that group.
+
+Caution: If clearQueue = false the item it is added at the end of the queue. Queue item 1 starts to play.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
-in   |payload         |string                | search string to identify the Music Library (album\|playlist\|track) - field title
+in   |payload         |string                | search string to identify the _Music Library_ (album\|playlist\|track) - field title
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
@@ -280,6 +284,8 @@ in   |clearQueue      |boolean-optional      |if true and export.queue = true th
 #### group.play.mysonos
 
 Plays the given My Sonos title (first one matching) on that group.
+
+Caution: If clearQueue = false the item it is added at the end of the queue. Queue item 1 starts to play.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
@@ -369,11 +375,13 @@ in   |sameVolume      |boolean-optional      |if exist and true: set volume on a
 
 #### group.queue.library.album \| group.queue.library.artist \| group.queue.library.playlist \| group.queue.library.track
 
-Plays the given Music Library album \| artist \| playlist \| track (first one matching) on that group. If queue is in SHUFFLE mode, the queued song will play next.
+Plays the given _Music Library_ album \| artist \| playlist \| track (first one matching) on that group. If queue is in SHUFFLE mode, the queued song will play next.
+
+Caution: If clearQueue = false the item it is added at the end of the queue.
 
 |||||
 :--- |:-------------- |:-------------------- |:---
-in   |payload         |string                | search string to identify the Music Library (album\|playlist\|track) - field title
+in   |payload         |string                | search string to identify the _Music Library_ (album\|playlist\|track) - field title
 in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 in   |clearQueue      |boolean-optional      |if true and export.queue = true the queue is cleared. Default is true
 out  |newQueueLength  |integer               |New _SONOS-Queue_ length
@@ -525,7 +533,7 @@ in   |payload         |string, csv       |REGEX check: comma separated list of _
 #### household.create.stereopair
 
 Creates a new stereopair of players - one for left, one for right channel. Afterwards both act as one player.
-Right player gets hidden/invisible. This command only works for specific type of SONOS players.
+Right player gets hidden/invisible. This command only works for specific type of SONOS-Players.
 > payload and playerNameRight are required! Config node player is always being overruled!
 
 |||||
@@ -743,7 +751,7 @@ out  |payload         |number                |volume in range 0 to 100
 
 #### player.join.group
 
-Player (given in config node or msg.playerName) joins the group given by Sonos-Playername in payload.
+Player (given in config node or msg.playerName) joins the group given by _Sonos-Playername_ in payload.
 
 Recommendation: Use household.create.group, player.become.standalone
 

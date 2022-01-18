@@ -2,14 +2,14 @@
 
 Player may be identified by
 
-- SONOS-Playername (aka room, zone) - you can edit it in the SONOS app
+- _SONOS-Playername_ (aka room, zone) - you can edit it in the _SONOS-App_
 - ipv4 address (DNS names are rejected by Sonos) - you can define in your local network (static address)
 - serial number (build from mac address).  
 - mac address
 - UUID (build from mac address and port with leading 0)
 - the config name (which points to IP address or serial number)
 
-SONOS-Playername  |Bad                      |Wohnzimmer              |Küche
+_SONOS-Playername_  |Bad                      |Wohnzimmer              |Küche
 :---------------- |:----------------------  |:---------------------- |:------------------------
 configName        |bath DNS                 |yourTVplayer DNS        |Your player DNS
 DNS name          |sonosplay3.fritz.box     |sonosbeam.fritz.box     |sonosplay5.fritz.box
@@ -23,7 +23,7 @@ There is one more player named  "wintergarden" (config name Wintergarden) - but 
 
 UUID = `RINCON_${macAddressDigitsOnly}0${port}`
 
-baseUrl is is `http://${ipaddress}:${port}` such as "http://192.168.178.51:1400" 
+baseUrl is is `http://${ipaddress}:${port}` such as "http://192.168.178.51:1400"
 Caution: for direct access SONOS rejects DNS names - it needs the pure ipv4 address!
 
 ## 2. TransportURI
@@ -90,7 +90,7 @@ TuneIn Radio id is a string with leading digits e. g. s24896.
 
 How to get id: Either play station and use `group.get.trackplus` or add station to My Sonos
 
-## 4. SONOS-Queue: Insert a playlist, album, song and activate/play
+## 4. _SONOS-Queue_: Insert a playlist, album, song and activate/play
 
 ### Insert Playlist
 
@@ -120,7 +120,7 @@ _Music-Library_ and _SONOS-Playlist_ can be inserted without adding them to My S
 
 - album `x-rincon-playlist:RINCON_000E58FE3AEA01400#A:ALBUM/Diamond%20Life`
 
-### Activate SONOS-Queue(must not be empty) and play first song
+### Activate _SONOS-Queue_(must not be empty) and play first song
 
 node-sonos: `selectQueue` (-> setAVTransportURI with `x-rincon-queue:RINCON_5CAAFD00223601400#0`)
 

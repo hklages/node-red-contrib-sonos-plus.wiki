@@ -14,7 +14,7 @@ Highlights
 
 - Play your track, album, playlist, station from Spotify, Napster, Amazon, Deezer and other music content provider.
 
-- My Sonos, Music-Library (NAS shares), SONOS-Playlists and SONOS-Queue are supported.
+- My Sonos, Music-Library (NAS shares), SONOS-Playlists and _SONOS-Queue_ are supported.
 
 - Control your player: play, stop, pause - modify the SONOS queue.
 
@@ -34,24 +34,24 @@ The picture above is a demonstrator based on [dashboard](https://flows.nodered.o
 
 ### Config Node For Each Player
 
-The preferred option is to enter the DNS name of your SONOS-Player. Alternatively you can enter the ipv4 address or search in your local network for available SONOS-Player (ports should be open) and select one.  It is highly recommended to use **static** addresses to avoid player discovery during flow restart. That means less resources, faster and higher stability.
+The preferred option is to enter the DNS name of your _SONOS-Player_. Alternatively you can enter the ipv4 address or search in your local network for available _Sonos-Player_(ports should be open) and select one.  It is highly recommended to use **static** addresses to avoid player discovery during flow restart. That means less resources, faster and higher stability.
 
 Further information: [Config node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.3-Config-Node)
 
 ### Universal and My Sonos node
 
-This packages treats stand alone SONOS-Player and groups in a similar way. You can use all group commands on a groups but also on stand alone SONOS-Player. Group commands are automatically send to the coordinator in that group.
+This packages treats stand alone _Sonos-Player_and groups in a similar way. You can use all group commands on a groups but also on stand alone _SONOS-Player_. Group commands are automatically send to the coordinator in that group.
 
 Commands such `group.play`, `group.play.track`, `group.get.playbackstate`, `mysonos.export.item` can be selected in the node dialog (field Commands) or provided in the incoming msg.
 
-States such as on, off, URI, _SONOS player name_ ... can be entered in the node dialog (field State) or provided in the incoming message.
+States such as on, off, URI, _SONOS_Playername_ ... can be entered in the node dialog (field State) or provided in the incoming message.
 
 For incoming messages:
 
 - `msg.topic` holds the command
 - `msg.payload` holds the "state/message" like on/off, uri, ...
 
-Further information about [Universal node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.1-Universal-Node) or [My Sonos node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.2-My-Sonos-Node)
+Further information about [Universal node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.1-Universal-Node) or [My Sonos node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.2-My Sonos-Node)
 
 ### Get a List of Players
 
@@ -88,21 +88,21 @@ Further information about [Universal node](https://github.com/hklages/node-red-c
 
 <img src= https://user-images.githubusercontent.com/17273119/128666643-19b2208f-b824-4836-a6eb-fd5913a8ad34.png width="45%" height="45%"/>)
 
-Assuming you own 3 SONOS-Player named "SonosKueche", "SonosBad" and "SonosWohnzimmer" and the config node "your_player_dns" uses any of them. You can group them all with "SonosKueche" as coordinator with the following flow.
+Assuming you own 3 _Sonos-Player_named "SonosKueche", "SonosBad" and "SonosWohnzimmer" and the config node "your_player_dns" uses any of them. You can group them all with "SonosKueche" as coordinator with the following flow.
 
 - Wire an inject node together with universal node.
 - Open the universal node and
   - Select the config node from above example (your_player_dns)
   - As topic select household.create.group
-  - As payload use the real SONOS-Playernames (look up in your SONOS app) - here SonosKueche,SonosWohnzimmer,SonosBad
+  - As payload use the real SONOS-Playernames (look up in your _SONOS-App_) - here SonosKueche,SonosWohnzimmer,SonosBad
 
 Please notice: There is no blank after the comma!
 
-### Play Album From Music Library
+### Play Album From _Music Library_
 
 <img src= https://user-images.githubusercontent.com/17273119/149891384-01f43d51-083f-4a7d-afb4-507ea3fd5bf0.jpg width="45%" height="45%"/>)
 
-Assuming that you Music Library is already set up and available at your _SONOS-App_.
+Assuming that you _Music Library_ is already set up and available at your _SONOS-App_.
 
 - Wire an inject node together with universal node.
 - Open the universal node and
@@ -116,9 +116,9 @@ Assuming that you Music Library is already set up and available at your _SONOS-A
   - That group.* commands are automatically send to the group coordinator
   - The difference between the _SONOS-Queue_ and stations.  
   - The advantages to use "My Sonos" (stations, playlists, albums, songs)
-  - The differences between a SONOS-Player DNS name, ipv4 address, SONOS-Playername and configuration node name
-- Use DNS names in the configuration node and assign a static ip address (at your router) to your SONOS-Player
-- Use the SONOS app and "store" your music (playlists, album, tracks, ...) in **My Sonos**. That enables you to easily activate and use them. It works for many music services (Spotify, Napster, TuneIn, Apple, ...)
+  - The differences between a _Sonos-Player_DNS name, ipv4 address, _SONOS-Playername_ and configuration node name
+- Use DNS names in the configuration node and assign a static ip address (at your router) to your _SONOS-Player_
+- Use the _SONOS-App_ and "store" your music (playlists, album, tracks, ...) in **My Sonos**. That enables you to easily activate and use them. It works for many _Music Service_s (Spotify, Napster, TuneIn, Apple, ...)
 - Use the standard "catch node" to catch all errors and warnings and get notified e. g. via email
 - In case of any error set log level to "debug" in settings.js to get more detailed information
 
@@ -126,11 +126,12 @@ Assuming that you Music Library is already set up and available at your _SONOS-A
 
 WordToBeExplained    |Meaning
 :------------------ |:---------
-SONOS-Playername    |The SONOS-Player name being shown in the app, e. g. Küche. Don't Mix it up with the SONOS config node name.
-SONOS-Queue         |The one and only (per player) SONOS queue.
-SONOS-Playlist      |A playlist, created inside the SONOS system. Is available on all player in household
-Music-Library       |The build in music library - usually located on one or more NAS server
-My-Sonos            |The "My Sonos" favorites - see SONOS-App, tab with star shape. Has categories Recently Played, Albums, Audiobooks, Playlists, Podcasts, Shows, Songs, Stations, , ...
+_SONOS-Playername_  |The _Sonos-Player_name being shown in the app, e. g. Küche. Don't Mix it up with the SONOS config node name.
+_SONOS-Queue_       |The one and only (per player) SONOS queue.
+_SONOS-Playlist_    |A playlist, created inside the SONOS system. Is available on all player in household
+_Music Library_     |The build in _Music Library_ - usually located on one or more NAS server_
+_My Sonos_          |The "My Sonos" favorites - see _SONOS-App_, tab with star shape. Has categories Recently Played, Albums, Audiobooks, Playlists, Podcasts, Shows, Songs, Stations, , ...
+_SONOS-App_         | The official SONOS App for Android or Iphone
 coordinator         |In every group (also when stand alone) there is exactly one coordinator
 joiner              |All non-coordinators in a group. There are none in a group with 1 player (stand alone player)
 stereopair          |Two players bind together - each for left/right channel. They act as one player (the other ones name is hidden)

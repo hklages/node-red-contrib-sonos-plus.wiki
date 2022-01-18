@@ -8,7 +8,7 @@ You can act on many kind of changes such as new tracks, tv on, playbackstate, vo
 
 There are three categories of events
 
-- household - covering events related to changes in group, alarms, My Sonos, Music library updates and more.
+- household - covering events related to changes in group, alarms, My Sonos, _Music Library_ updates and more.
 You can subscribe to any player to receive the household events. Best is to define only one node and to use a link node.
 
 
@@ -210,7 +210,7 @@ Trigger: Any of the properties listed
 property             |type             |Additional information
 -------------------- |:---------------- |:----------------------
 allGroups            |Array of member[] |Coordinator always in position 0
-member.playerName    |string            |SONOS-Playername
+member.playerName    |string            |_SONOS-Playername_
 member.url           |string            |url such as http://192.178.178.35:1400
 member.uuid          |string            |uudi
 member.invisible     |boolean           |useful if paired, bounded
