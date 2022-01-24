@@ -1,6 +1,8 @@
 ## Demonstrator
 
-![Panorama](https://user-images.githubusercontent.com/17273119/95011173-15913700-062f-11eb-9ca8-039cfa59b7ce.png)
+Left hand side is based on Home Assistant Lovelace, right hand side on Node-RED dashboard.
+
+![Panorama](https://user-images.githubusercontent.com/17273119/150780206-e52568f9-7655-4621-b9d9-8a548cc68588.png)
 
 ## Abstract
 
