@@ -55,7 +55,7 @@ Further information about [Universal node](https://github.com/hklages/node-red-c
 
 ### Get a List of Players
 
-<img src= https://user-images.githubusercontent.com/17273119/128665622-715f5d59-12b6-4db1-98b7-e56a9e90bdd8.png width="70%" height="70%"/>
+<img src= https://user-images.githubusercontent.com/17273119/150776726-2d7d38eb-31e1-4011-a9ad-10a29cccbe46.jpg width="70%" height="70%"/>
 
 - Wire an inject node together with universal node and a debug node.
 - Open the universal node and
@@ -77,7 +77,7 @@ Further information about [Universal node](https://github.com/hklages/node-red-c
 
 ### Play _SONOS-Queue_
 
-<img src= https://user-images.githubusercontent.com/17273119/149895343-89be21e4-cc7f-48cd-b45d-6cf6de4c9ce8.jpg width="45%" height="45%"/>
+<img src= https://user-images.githubusercontent.com/17273119/150778334-b5065620-0eb0-40d8-a85b-f4ff458f5790.jpg  width="45%" height="45%"/>
 
 - Wire an inject node together with universal node.
 - Open the universal node and
@@ -86,7 +86,7 @@ Further information about [Universal node](https://github.com/hklages/node-red-c
 
 ### Group 3 Player
 
-<img src= https://user-images.githubusercontent.com/17273119/128666643-19b2208f-b824-4836-a6eb-fd5913a8ad34.png width="45%" height="45%"/>)
+<img src= https://user-images.githubusercontent.com/17273119/150776308-37a8f99d-2c5e-4f16-9606-1e3cf4ce6696.jpg width="45%" height="45%"/>)
 
 Assuming you own 3 _SONOS-Player_ named "SonosKueche", "SonosBad" and "SonosWohnzimmer" and the config node "your_player_dns" uses any of them. You can group them all with "SonosKueche" as coordinator with the following flow.
 
@@ -100,7 +100,7 @@ Please notice: There is no blank after the comma!
 
 ### Play Album From _Music Library_
 
-<img src= https://user-images.githubusercontent.com/17273119/149891384-01f43d51-083f-4a7d-afb4-507ea3fd5bf0.jpg width="45%" height="45%"/>)
+<img src= https://user-images.githubusercontent.com/17273119/150776018-a7258bf6-21d0-462c-923d-a62ccb03d57a.jpg width="45%" height="45%"/>)
 
 Assuming that you _Music Library_ is already set up and available at your _SONOS-App_.
 

@@ -4,10 +4,11 @@ To better understand the example flows, here is some information about my curren
 
 ### Players
 
-_SONOS-Playername_|Bad                      |Wohnzimmer               |Küche
+_SONOS-Playername_|SonosBad                 |SonosWohnzimmer          |SonosKueche
 :---------------- |:----------------------  |:----------------------  |:------------------------
-config name       |bath                     |living, yourTVplayer     |kitchen, yourplayer
-ip address        |192.168.178.35           |192.168.178.36           |192.168.178.37
+config name       |bath_dns                 |your_tvplayer_dns        |your_player
+DNS name          |sonosplay3               |sonosbeam                |sonosplay5
+ip address        |192.168.178.52           |192.168.178.53           |192.168.178.51
 serial number     |00-0E-58-FE-3A-EA:5      |94-9F-3E-C1-3B-99:8      |5C-AA-FD-00-22-36:1
 mac address       |00:0E:58:FE:3A:EA        |94:9F:3E:C1:3B:99        |5C:AA:FD:00:22:36
 _UUID_            |RINCON_000E58FE3AEA01400 |RINCON_949F3EC13B9901400 |RINCON_5CAAFD00223601400
@@ -81,37 +82,24 @@ All items - except SONOS Playlists - have to be added manually.
 
 ### Universal Node - General
 
-![universal-general](https://user-images.githubusercontent.com/17273119/128664146-d748b259-10da-4db9-8587-f7eff20a5aeb.png)
+![universal-general](https://user-images.githubusercontent.com/17273119/150777519-8db3dfd6-039e-477f-8330-4640190c812d.jpg)
 
 Can be imported in Node-RED, Import, Examples, universal-general.
 
 ### Universal Node - Queue
 
-![universal-queue](https://user-images.githubusercontent.com/17273119/128664189-a0430135-2a32-4e17-b55a-0935337fa60f.png)
+![universal-queue](https://user-images.githubusercontent.com/17273119/150777584-e0514608-44e3-43cf-a6e9-6697bc696f29.jpg)
 
 Can be imported in Node-RED, Import, Examples, universal-queue.
 
 ### My Sonos Node
 
-![mysonos](https://user-images.githubusercontent.com/17273119/128664214-fc54851b-f2aa-4be4-9ef1-70df892539a1.png)
+![mysonos](https://user-images.githubusercontent.com/17273119/150777764-a40061fb-e09a-44f2-ae9e-c57ec4cae794.jpg)
 
 Can be imported in Node-RED, Import, Examples, mysonos.
 
 ## Examples - complex
 
-Can be imported in Node-RED, Import, Examples, complex.
+Can be imported in Node-RED, Import, Examples
 
-- Example 00 Quickstart Examples
-- Example 01  Play a (Music Library, Amazon) playlist using My Sonos
-- Example 02A: Home Assistant Integration Commands
-- Example 02B: Home Assistant Integration - Events
-- Example 03: Replace _SONOS-Queue_ without playing
-- Example 04: Line in Play:5 / TV Beam or Playbar
-- Example 05: Play Playlist from Music Library in My Sonos
-- Example 06: Set a morning station but dont play right now
-
-- Example 08: Group snapshot with save queue
-- Example 09 Household snapshot and grouping
-- Example 10 Create one single group with all players
-
-![complex-examples](https://user-images.githubusercontent.com/17273119/128664916-a287b33e-b747-48dd-ab91-0c77e107d16d.png)
+![examples](https://user-images.githubusercontent.com/17273119/150777886-8b3ad599-ae6f-4ad8-9800-bf1ac3a4c01d.jpg)
