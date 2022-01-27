@@ -130,7 +130,7 @@ WordToBeExplained    |Meaning
 :------------------ |:---------
 _SONOS-Playername_  |The _SONOS-Playername_ being shown in the app, e. g. Küche. Don't Mix it up with the SONOS config node name.
 _SONOS-Queue_       |The one and only (per player) SONOS queue.
-_SONOS-Playlist_    |A playlist, created inside the SONOS system. Is available on all player in household
+_SONOS-Playlist_    |A playlist, created inside the SONOS system. Is available on all player in household. _SONOS-Playlists_ are sometimes called "Saved Queue" as that is their most important use case. They are automatically visible in My Sonos under category Playlists.
 _Music Library_     |The build in _Music Library_ - usually located on one or more NAS server_
 _My Sonos_          |The "My Sonos" favorites - see _SONOS-App_, tab with star shape. Has categories Recently Played, Albums, Audiobooks, Playlists, Podcasts, Shows, Songs, Stations, , ...
 _SONOS-App_         | The official SONOS App for Android or Iphone
