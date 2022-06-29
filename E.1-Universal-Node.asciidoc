@@ -44,11 +44,8 @@ Delegates coordinator role to another player in that group. Both player have to 
 [cols="1,1,1,1"]
 |===
 |In/Out |Property |Type |Description
-
 |in |payload |string | _SONOS-Playername_
-
 |in |playerName |string-optional | _SONOS-Playername_, overrules config node player
-
 |===
 
 === Group
