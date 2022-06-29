@@ -1,6 +1,6 @@
 == Overview
 
-Important: In `node-red-contrib-sonos-plus` *standalone player* are treated as a group (with size 1)! So you should use the group commands to control standalone player!
+Important: In this package *standalone player* are treated as a group (with size 1)! So you should use the group commands to control standalone player!
 
 There are 3 major command categories:
 
@@ -10,7 +10,7 @@ The coordinator - there is exactly one per group - leads the group. The content 
 
 !!!! Thats why in this package group commands are always and automatically being redirected to the _coordinator_.
 
-The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will mute all player in the group. Group volume is very special (https://github.com/hklages/node-red-contrib-sonos-plus/wiki=Group-Volume)[see group volume].
+The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will mute all player in the group. Group volume is very special https://github.com/hklages/node-red-contrib-sonos-plus/wiki=Group-Volume[see group volume].
 
 === Player
 
@@ -43,15 +43,9 @@ Delegates coordinator role to another player in that group. Both player have to 
 
 [cols="1,1,1,1"]
 |===
-|in
-|payload
-|string
-|_SONOS-Playername_
+|in |payload |string |_SONOS-Playername_
 
-|in 
-|playerName 
-|string-optional 
-|_SONOS-Playername_, overrules config node player
+|in |playerName |string-optional |_SONOS-Playername_, overrules config node player
 
 |===
 
