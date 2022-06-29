@@ -10,7 +10,7 @@ The coordinator - there is exactly one per group - leads the group. The content 
 
 !!!! Thats why in this package group commands are always and automatically being redirected to the _coordinator_.
 
-The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will mute all player in the group. Group volume is very special [see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki=Group-Volume).
+The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will mute all player in the group. Group volume is very special (https://github.com/hklages/node-red-contrib-sonos-plus/wiki=Group-Volume)[see group volume].
 
 === Player
 
@@ -18,9 +18,9 @@ Commands are related to specific player, for instance volume, loudness, led, mut
 
 Important: For all group and player commands there are 2 options to specify the group/player:
 
-1. Using the config node (default)
+. Using the config node (default)
 
-2. Using msg.playerName with _SONOS-Playername_ such as 'SonosKueche'. This overrules 1.
+. Using msg.playerName with _SONOS-Playername_ such as 'SonosKueche'. This overrules 1.
 
 === Household
 
