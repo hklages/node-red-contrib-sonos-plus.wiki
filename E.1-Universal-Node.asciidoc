@@ -24,7 +24,7 @@ Important: For all group and player commands there are 2 options to specify the 
 
 === Household
 
-Commands handle grouping/binding and the _SONOS-Playlist_s (available on all player)
+Commands handle grouping/binding and the _SONOS-Playlists_ (available on all player)
 
 == List of Commands
 
