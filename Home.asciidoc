@@ -28,7 +28,7 @@ Highlights
 
 - DNS names are supported in config node (ipv4 address should still work)
 
-The picture above is a demonstrator based on https://flows.nodered.org/node/node-red-dashboard[dashboard] and https://flows.nodered.org/node/node-red-contrib-sonos-plus[sonos-plus].
+The picture above is a demonstrator based on https://flows.nodered.org/node/node-red-contrib-sonos-plus[sonos-plus] and https://flows.nodered.org/node/node-red-dashboard[dashboard] / https://www.home-assistant.io/[Home Assistant]
 
 == Quickstart
 
@@ -53,7 +53,7 @@ For incoming messages:
 - `msg.topic` holds the command
 - `msg.payload` holds the "state/message" like on/off, uri, ...
 
-Further information about https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.1-Universal-Node) or [My Sonos node](https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.2-My Sonos-Node)
+Further information about https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.1-Universal-Node[Universal node] or https://github.com/hklages/node-red-contrib-sonos-plus/wiki/A.2-My-Sonos-Node[My Sonos node]
 
 === Get a List of Players
 
@@ -88,7 +88,7 @@ image::https://user-images.githubusercontent.com/17273119/150778334-b5065620-0eb
 
 === Group 3 Player
 
-image::https://user-images.githubusercontent.com/17273119/150776308-37a8f99d-2c5e-4f16-9606-1e3cf4ce6696.jpg []
+image::https://user-images.githubusercontent.com/17273119/150776308-37a8f99d-2c5e-4f16-9606-1e3cf4ce6696.jpg[]
 
 Assuming you own 3 _SONOS-Player_ named "SonosKueche", "SonosBad" and "SonosWohnzimmer" and the config node "your_player_dns" uses any of them. You can group them all with "SonosKueche" as coordinator with the following flow.
 
