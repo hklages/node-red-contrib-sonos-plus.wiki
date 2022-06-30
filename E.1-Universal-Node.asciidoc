@@ -43,7 +43,8 @@ Delegates coordinator role to another player | in that group. Both player have t
 
 [%header,cols="1,1,1,1"]
 |===
-|In/Out |Property |Type |Description
+| In/Out |Property |Type |Description
+
 | in | payload |string | _SONOS-Playername_
 | in | playerName |string-optional | _SONOS-Playername_, overrules config node player
 |===
@@ -56,6 +57,8 @@ Adjusts the group value based on the current group value [see group volume](http
 
 [%header,cols="1,1,1,1"]
 |===
+| In/Out |Property |Type |Description
+
 | in   |payload         |number/string     |volume adjustment (delta), range -100 to 100
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 | out |newVolume       |string            | new volume after adjustment
@@ -67,6 +70,8 @@ Cancels the current sleeptimer - if one exists.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player  
 |===
 
@@ -76,6 +81,8 @@ Removes all entries from the _SONOS-Queue_. If the _SONOS-Queue_ was activated i
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player  
 |===
 
@@ -86,6 +93,8 @@ Creates a snapshot of the given group. It includes the group playback state and 
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 | in   |snapVolumes     |boolean-optional  |player volumes are captured
 | in   |snapMutestates  |boolean-optional  |player mute states are captures
