@@ -10,7 +10,7 @@ The coordinator - there is exactly one per group - leads the group. The content 
 
 *Thats why in this package group commands are always and automatically being redirected to the _coordinator_*.
 
-The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will mute all player in the group. Group volume is very special https://github.com/hklages/node-red-contrib-sonos-plus/wiki=Group-Volume[see group volume].
+The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will mute all player in the group. Group volume is very special https://github.com/hklages/node-red-contrib-sonos-plus/wiki#group-volume[see group volume].
 
 === Player
 
