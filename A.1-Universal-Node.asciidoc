@@ -111,7 +111,7 @@ Creates a snapshot of the given group. It includes the group playback state and 
 
 ==== group.create.volumesnap
 
-Creates a new group volume snapshot. That is being used in group.adjust/set.volume https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume[see group volume].
+Creates a new group volume snapshot. That is being used in group.adjust/set.volume https://github.com/hklages/node-red-contrib-sonos-plus/wiki#group-volume[see group volume].
 
 
 |===
@@ -130,7 +130,7 @@ Outputs available actions of the currently played content.
 |In/Out |Property |Type |Description
 
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
-| out |payload         |string, csv list  |such as Set, Play, .. https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values[see values]
+| out |payload         |string, csv list  |such as Set, Play, .. https://github.com/hklages/node-red-contrib-sonos-plus/wiki#values[see values]
 |===
 
 ==== group.get.crossfade group.get.mutestate
@@ -224,13 +224,13 @@ Outputs several group states and properties.
 
 | in   |playerName      |string-optional  |_SONOS-Playername_, overrules config node player
 | out |payload         |object           |
-| out |.playbackstate  |string           |valid values see chapter https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values[see values]  
+| out |.playbackstate  |string           |valid values see chapter https://github.com/hklages/node-red-contrib-sonos-plus/wiki#values[see values]  
 | out |.coordinatorName|string           |_SONOS-Playername_ of _coordinator_
 | out |.volume         |string           |group volume
 | out |.muteState      |string           |group mute state - on or off  
 | out |.tvActivated    |boolean          |true if TV is activated  
 | out |.queueActivated |boolean          |true if _SONOS-Queue_ is activated  
-| out |.queueMode      |string           |_SONOS-Queue_ modes - https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values[see values]
+| out |.queueMode      |string           |_SONOS-Queue_ modes - https://github.com/hklages/node-red-contrib-sonos-plus/wiki#values[see values]
 | out |.id             |string           |group id
 | out |.size           |number           |amount of members in group
 | out |.members        |array of object  |all members in _SONOS-Queue_, coordinator is first
@@ -560,7 +560,7 @@ Caution: For the payload a strict REGEX check is used and will throw an error. S
 |===
 |In/Out |Property |Type |Description
 
-| in   |payload         |string            |REGEX check: queue mode such as SHUFFLE. Mixed case is allowed https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values[see values].
+| in   |payload         |string            |REGEX check: queue mode such as SHUFFLE. Mixed case is allowed https://github.com/hklages/node-red-contrib-sonos-plus/wiki#values[see values].
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 |===
 
@@ -589,7 +589,7 @@ Toggles the current playback state - stop turns to play and play turns to stop.
 
 ==== group.set.volume/
 
-Sets group volume https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume[see group volume].
+Sets group volume https://github.com/hklages/node-red-contrib-sonos-plus/wiki#group-volume[see group volume].
 
 
 |===
