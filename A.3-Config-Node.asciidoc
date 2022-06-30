@@ -1,4 +1,4 @@
-## Create a config node
+== Create a config node
 
 A single _SONOS-Player_ can be identified in its local network by
 
@@ -10,7 +10,7 @@ and is given a
 
 - _SONOS-Playername_ such as `SonosKueche` by the _SONOS-App_ during set up
 
-It is highly recommended to use DNS names and **static** ipv4 address (done in your router).
+It is highly recommended to use DNS names and *static* ipv4 address (done in your router).
 
 In addition Node-RED uses so called configuration nodes. The configuration node enables you to associate a label (the config node name) with a specific _SONOS-Player_. That makes it easier for you to reuse this _SONOS-Player_ in Universal/My Sonos nodes.
 
@@ -20,4 +20,4 @@ In addition Node-RED uses so called configuration nodes. The configuration node 
 
 >Recommendation: Define a config node for only one player (the one which is always connected to power and network) and use msg.playerName to select a specific player.
 
-<img src= https://user-images.githubusercontent.com/17273119/149912971-b4c8eea3-9cc7-4137-84e8-679e11745908.jpg width="45%" height="45%"/>
+image::https://user-images.githubusercontent.com/17273119/149912971-b4c8eea3-9cc7-4137-84e8-679e11745908.jpg[]
