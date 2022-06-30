@@ -1,22 +1,22 @@
 == Understanding the Examples
 
-To better understand the example flows, here is some information about my current installation:
+To better understand the example flows, here is some information about my current installation.
 
 === Players
 
 |===
-|_SONOS-Playername_|SonosBad                 |SonosWohnzimmer          |SonosKueche
+|_SONOS-Playername_|SonosBad                 |SonosWohnzimmer          |SonosKueche                  |SonosRoam
 
-|config name       |bath_dns                 |your_tvplayer_dns        |your_player
-|DNS name          |sonosplay3               |sonosbeam                |sonosplay5
-|ip address        |192.168.178.52           |192.168.178.53           |192.168.178.51
-|serial number     |00-0E-58-FE-3A-EA:5      |94-9F-3E-C1-3B-99:8      |5C-AA-FD-00-22-36:1
-|mac address       |00:0E:58:FE:3A:EA        |94:9F:3E:C1:3B:99        |5C:AA:FD:00:22:36
-|_UUID_            |RINCON_000E58FE3AEA01400 |RINCON_949F3EC13B9901400 |RINCON_5CAAFD00223601400
-|type              |Play:3                   |Beam                     |Play:5
+|config name       |bath_dns                 |your_tvplayer_dns        |your_player                  |roam 
+|DNS name          |sonosplay3               |sonosbeam                |sonosplay5                   |sonosroam
+|ip address        |192.168.178.52           |192.168.178.53           |192.168.178.51               |192.168.178.55
+|serial number     |00-0E-58-FE-3A-EA:5      |94-9F-3E-C1-3B-99:8      |5C-AA-FD-00-22-36:1          |F0-F6-C1-D5-AE-08:A
+|mac address       |00:0E:58:FE:3A:EA        |94:9F:3E:C1:3B:99        |5C:AA:FD:00:22:36            |F0:F6:C1:D5:AE:08
+|_UUID_            |RINCON_000E58FE3AEA01400 |RINCON_949F3EC13B9901400 |RINCON_5CAAFD00223601400     |RINCON_F0F6C1D5AE0801400
+|type              |Play:3                   |Beam                     |Play:5                       |Roam
 |===
 
-Usually, Küche, Wohnzimmer, Bad are grouped and coordinator is Küche. //TODO
+Usually, SonosBad, SonosWohnzimmer, SonosKueche are grouped and coordinator is SonosKueche.
 
 === SONOS Playlists
 

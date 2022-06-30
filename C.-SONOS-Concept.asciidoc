@@ -39,9 +39,9 @@ Hint: Don't mix up _SONOS-Playlist_s with _My Sonos_.
 
 == MY SONOS
 
-"My Sonos is great for those things you love listening to all the time. Adding your favorites to My Sonos makes them much more accessible, requiring just a quick tap in the bottom left of the app. Once added, there is no need to search for them or open your chosen music streaming service to find them. It works for playlists, tracks, radio stations, bands, and artists."
+`My Sonos` is great for those things you love listening to all the time. Adding your favorites to My Sonos makes them much more accessible, requiring just a quick tap in the bottom left of the app. Once added, there is no need to search for them or open your chosen music streaming service to find them. It works for playlists, tracks, radio stations, bands, and artists."
 
-- Stations: Usually from TuneIn but also from _Music Services_
+- Stations: Usually from Sonos Music or Radioplayer (not anymore from TuneIn) but also from _Music Services_
 - Playlists: _SONOS-Playlist_, created by yourself but also predefined from _Music Services_, _Music-Libraries_
 - Album: From _Music Services_ or _Music Libraries_
 - Tracks: From _Music Services_ or Music Libraries_

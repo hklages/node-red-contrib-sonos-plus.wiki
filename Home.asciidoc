@@ -10,7 +10,7 @@ image::https://user-images.githubusercontent.com/17273119/150780206-e52568f9-765
 
 Works well with https://www.home-assistant.io/[Home Assistant].
 
-This package is in no way connected to or supported by https://www.sonos.com/de-de/impressum[Sonos Inc.]
+IMPORTANT: This package is in no way connected to or supported by https://www.sonos.com/de-de/impressum[Sonos Inc.]
 
 Highlights
 

@@ -2,8 +2,8 @@
 
 There are 2 command categories:
 
-* `library`: commands are related to the _Music Library_, usually hosted on a NAS server in you local network. It has to be made accessible within the _SONOS app_.
-* `mySonos`: commands are related to _My Sonos_ favorites (see the My Sonos tab - a star - in your _SONOS-App_)
+- `library`: commands are related to the _Music Library_, usually hosted on a NAS server in you local network. It has to be made accessible within the _SONOS app_.
+- `mySonos`: commands are related to _My Sonos_ favorites (see the My Sonos tab - a star - in your _SONOS-App_)
 
 == Commands
 

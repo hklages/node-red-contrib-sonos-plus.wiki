@@ -1,6 +1,6 @@
 == Introduction
 
-To play TTS notification on _SONOS-Player_ there exist already an excellent solution: https://flows.nodered.org/node/node-red-contrib-sonospollytts[SonosPollytts]. This package provides all components:
+To play TTS notification on _SONOS-Player_ there exist already an excellent solution: https://www.npmjs.com/package/node-red-contrib-tts-ultimate[TTS Ultimate]. This package provides all components:
 
 - converts text to speech and creates a mp3 file
 - uses a cache to reduce the amount of aws (Amazon) requests
@@ -8,7 +8,7 @@ To play TTS notification on _SONOS-Player_ there exist already an excellent solu
 - queues all requests to avoid mixing up notifications
 - plays the notification on a _SONOS-Player_
 
-*SonosPollytts is a complete and reliable package and I recommend it!*
+*TTS-Ultimate is a complete and reliable package and I recommend it!*
 
 For those who want to create their own solution, I wired together the following flows. These flows provide similar functionality but use node-red-contribut-sonos-plus for playing the notifications.
 
@@ -16,7 +16,7 @@ For those who want to create their own solution, I wired together the following 
 
 . Get your Amazon AWS credentials (polly read access is needed)
 
-. Install the following nodeRED packages
+. Install the following Node-RED packages
    - node-red-contrib-polly-tts (text to speech with amazon polly)
    - node-red-contrib-fs-ops (file system operation)
    - node-red-contrib-sonos-plus (_SONOS-Player_ control)
