@@ -6,7 +6,7 @@ image::https://user-images.githubusercontent.com/17273119/150780206-e52568f9-765
 
 == Abstract
 
-*`node-red-contrib-sonos-plus`* is a set of https://nodered.org/[Node-RED] nodes to control https://www.sonos.com[SONOS-Player] in your local network.
+`node-red-contrib-sonos-plus` is a set of https://nodered.org/[Node-RED] nodes to control https://www.sonos.com[SONOS-Player] in your local network.
 
 Works well with https://www.home-assistant.io/[Home Assistant].
 
