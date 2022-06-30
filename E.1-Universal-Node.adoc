@@ -1,16 +1,16 @@
 == Overview
 
-Important: | in this package *standalone player* are treated as a group (with size 1)! So you should use the group commands to control standalone player!
+Important: In this package *standalone player* are treated as a group (with size 1)! So you should use the group commands to control standalone player!
 
 There are 3 major command categories:
 
 === Group
 
-The coordinator - there is exactly one per group - leads the group. The content ist played on all players | in sync. Most of the commands such as playback (stop/play/ etc) are only allowed on the coordinator and ignored (throw error message) on joiner (aka all non -coordinator | in a group).
+The coordinator - there is exactly one per group - leads the group. The content ist played on all players in sync. Most of the commands such as playback (stop/play/ etc) are only allowed on the coordinator and ignored (throw error message) on joiner (aka all non -coordinator in a group).
 
-!!!! Thats why | in this package group commands are always and automatically being redirected to the _coordinator_.
+!!!! Thats why in this package group commands are always and automatically being redirected to the _coordinator_.
 
-The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will mute all player | in the group. Group volume is very special https://github.com/hklages/node-red-contrib-sonos-plus/wiki=Group-Volume[see group volume].
+The coordinators _SONOS-Queue_ act as the group _SONOS-Queue_. Group mute will mute all player in the group. Group volume is very special https://github.com/hklages/node-red-contrib-sonos-plus/wiki=Group-Volume[see group volume].
 
 === Player
 
@@ -28,8 +28,8 @@ Commands handle grouping/binding and the _SONOS-Playlists_ (available on all pla
 
 == List of Commands
 
-The state (*payload*) can be given | in node dialog field payload or as msg.payload.
-The command (*topic*) can be given | in node dialog field topic or as msg.topic.
+The state (*payload*) can be given in node dialog field payload or as msg.payload.
+The command (*topic*) can be given in node dialog field topic or as msg.topic.
 
 msg.nrcspCmd is being created and holds the used commands (from msg.topic or dialog).
 
@@ -39,7 +39,7 @@ msg.payload gets modified, if you use the dialog or if the command outputs data.
 
 ==== coordinator.delegate
 
-Delegates coordinator role to another player | in that group. Both player have to be | in the same group and must be different from each other. The delegating player must be a coordinator.
+Delegates coordinator role to another player in that group. Both player have to be in the same group and must be different from each other. The delegating player must be a coordinator.
 
 [%header,cols="1,1,1,1"]
 |===
@@ -53,7 +53,7 @@ Delegates coordinator role to another player | in that group. Both player have t
 
 ==== group.adjust.volume
 
-Adjusts the group value based on the current group value [see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume).
+Adjusts the group value based on the current group value https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume[see group volume].
 
 [%header,cols="1,1,1,1"]
 |===
@@ -86,10 +86,9 @@ Removes all entries from the _SONOS-Queue_. If the _SONOS-Queue_ was activated i
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player  
 |===
 
-
 ==== group.create.snap
 
-Creates a snapshot of the given group. It includes the group playback state and for each group member additional data. That output can be directly used | in group.play.snap. The queue state such as "shuffle" and the queue content is not captured.
+Creates a snapshot of the given group. It includes the group playback state and for each group member additional data. That output can be directly used in group.play.snap. The queue state such as "shuffle" and the queue content is not captured.
 
 [%header,cols="1,1,1,1"]
 |===
@@ -104,21 +103,24 @@ Creates a snapshot of the given group. It includes the group playback state and 
 | out |.CurrentURI     |string            |URI, content
 | out |.CurrentURIMetadata|string         |URI, meta data
 | out |.NrTracks       |string            |number of tracks
-| out |.Track          |number            |position | in _SONOS-Queue_
-| out |.TrackDuration  |string            |duration of current track | in format hh:mm:ss
-| out |.RelTime        |string            |position | in track | in format hh:mm:ss
-| out |.membersData    |array of object   |each member data, first member is coordinator | in group
-| out |..[].urlSchemeAuthority  |string            |such as "http://192.168.178.37:1400"
+| out |.Track          |number            |position in _SONOS-Queue_
+| out |.TrackDuration  |string            |duration of current track in format hh:mm:ss
+| out |.RelTime        |string            |position in track in format hh:mm:ss
+| out |.membersData    |array of object   |each member data, first member is coordinator in group
+| out |..[].urlSchemeAuthority  |string   |such as "http://192.168.178.37:1400"
 | out |..[].playerName |string            |such as 'Küche'
-| out |..[].volume     |string            || in range 0 to 100 - only if requested othwerise -1
+| out |..[].volume     |string            |in range 0 to 100 - only if requested othwerise -1
 | out |..[].mutestate  |string            |on\|off - only if requested otherwise null
+|===
 
 ==== group.create.volumesnap
 
-Creates a new group volume snapshot. That is being used | in group.adjust/set.volume [see group volume](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume).
+Creates a new group volume snapshot. That is being used in group.adjust/set.volume https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Group-Volume[see group volume].
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 |===
 
@@ -129,6 +131,8 @@ Outputs available actions of the currently played content.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 | out |payload         |string, csv list  |such as Set, Play, .. [see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values)
 |===
@@ -140,6 +144,8 @@ Outputs crossfade / mute state.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 | out |payload         |string            |on\|off
 |===
@@ -147,7 +153,7 @@ Outputs crossfade / mute state.
 
 ==== group.get.members
 
-Outputs an array with all members of current group. Coordinator is first | in array.
+Outputs an array with all members of current group. Coordinator is first in array.
 Hidden player are not shown!  
 
 [%header,cols="1,1,1,1"]
@@ -168,6 +174,8 @@ Outputs playback state.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 | out |payload         |string            |such as playing, stopped, ... Valid values see chapter values.
 |===
@@ -178,6 +186,8 @@ Outputs an array of queue items. Each item is an object.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName        |string-optional  |_SONOS-Playername_, overrules config node player
 | out |payload           |array of objects |_SONOS-Queue_ items
 | out |.[].id            |string           |id  
@@ -199,8 +209,11 @@ Outputs the current length of the _SONOS-Queue_.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName        |string-optional  |_SONOS-Playername_, overrules config node player
 | out |payload           |integer          |_SONOS-Queue_ items
+|===
 
 ==== group.get.sleeptimer
 
@@ -209,7 +222,7 @@ Outputs sleeptimer.
 [%header,cols="1,1,1,1"]
 |===
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
-| out |payload         |string            |the time | in format h:mm:ss or if not set 'none'
+| out |payload         |string            |the time in format h:mm:ss or if not set 'none'
 |===
 
 ==== group.get.state
@@ -218,6 +231,8 @@ Outputs several group states and properties.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional  |_SONOS-Playername_, overrules config node player
 | out |payload         |object           |
 | out |.playbackstate  |string           |valid values see chapter [see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values)  
@@ -228,8 +243,8 @@ Outputs several group states and properties.
 | out |.queueActivated |boolean          |true if _SONOS-Queue_ is activated  
 | out |.queueMode      |string           |_SONOS-Queue_ modes - [see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values)
 | out |.id             |string           |group id
-| out |.size           |number           |amount of members | in group
-| out |.members        |array of object  |all members | in _SONOS-Queue_, coordinator is first
+| out |.size           |number           |amount of members in group
+| out |.members        |array of object  |all members in _SONOS-Queue_, coordinator is first
 | out |.[].urlObject   |string           |such as 'http://192.168.178.37:1400'
 | out |.[].playerName  |string           |such as 'Küche'
 | out |.[].uuid        |string           |_UUID_ such as 'RINCON_5CAAFD00223601400'
@@ -244,6 +259,8 @@ Outputs data related to the currently played content.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 | out |payload         |object            |
 | out |.mediaData      |object            |data related to media: CurrentURI, CurrentURIMetaData, ...
@@ -266,8 +283,10 @@ Output the group volume [see group volume](https://github.com/hklages/node-red-c
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
-| out |payload         |string                |volume | in range 0 to 100
+| out |payload         |string                |volume in range 0 to 100
 |===
 
 ==== group.play
@@ -277,7 +296,7 @@ Start playing content. Content must exist/have been set before.
 [%header,cols="1,1,1,1"]
 |===
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
-| in   |volume          |string/number-optional|if exist: new volume | in range 0 to 100 on given player. If string then REGEX check!
+| in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 | in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 |===
 
@@ -291,9 +310,11 @@ Caution: If clearQueue = false and the exported item is of type queue it is adde
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |object                |content, see node My Sonos, mysonos.export.item
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
-| in   |volume          |string/number-optional|if exist: new volume | in range 0 to 100 on given player. If string then REGEX check!
+| in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 | in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 | in   |clearQueue      |boolean-optional      |if true and export.queue = true the queue is cleared. Default is true
 |===
@@ -306,9 +327,11 @@ Caution: If clearQueue = false the item it is added at the end of the queue. Que
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |string                | search string to identify the _Music Library_ (album\|playlist\|track) - field title
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
-| in   |volume          |string/number-optional|if exist: new volume | in range 0 to 100 on given player. If string then REGEX check!
+| in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 | in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 | in   |clearQueue      |boolean-optional      |if true and export.queue = true the queue is cleared. Default is true
 |===
@@ -321,9 +344,11 @@ Caution: If clearQueue = false the item it is added at the end of the queue. Que
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |string                | search string to identify the My Sonos item - field title
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
-| in   |volume          |string/number-optional|if exist: new volume | in range 0 to 100 on given player. If string then REGEX check!
+| in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 | in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 | in   |clearQueue      |boolean-optional      |if true and export.queue = true the queue is cleared. Default is true
 |===
@@ -334,12 +359,14 @@ Executes just this action.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 |===
 
 ==== group.play.notification
 
-Plays the given content (means notification) and then returns to the previous content (stations, track | in _SONOS-Queue_). If volume is given all players uses the new volume for the notification!!!
+Plays the given content (means notification) and then returns to the previous content (stations, track in _SONOS-Queue_). If volume is given all players uses the new volume for the notification!!!
 
 Depending on the required changes this command may take some seconds to complete. During this time there should not be any other commands as they might interfere (solution: queue commands)
 
@@ -347,8 +374,10 @@ Caution: For msg.duration and msg.volume (if string) a strict REGEX check is use
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |string                |URI, content being played as notification  
-| in   |volume          |string/number-optional|if exist: new volume | in range 0 to 100 on given player. If string then REGEX check!
+| in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 | in   |sameVolume      |boolean-optional      |if exist and false: set new volume only on coordinator
 | in   |duration        |string-optional       |REGEX check. if exist: overrules the internal calculation for the notification. Format hh:mm:ss. Don't add additional blanks or whitespace.
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
@@ -360,8 +389,10 @@ Resumes playing tracks from the _SONOS-Queue_. _SONOS-Queue_ must not be empty. 
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
-| in   |volume          |string/number-optional|if exist: new volume | in range 0 to 100 on given player. If string then REGEX check!
+| in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 | in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 |===
 
@@ -371,6 +402,8 @@ Plays the given content which should have been created with command group.create
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |object                |content, the saved data - see group.create.snap
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 |===
@@ -381,9 +414,11 @@ Plays the given http/https stream. If volume is given, the given player will use
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |string                |content, must be a valid http stream address for a station/stream/radio such as <http://www.fritz.de/live.m3u>
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
-| in   |volume          |string/number-optional|if exist: new volume | in range 0 to 100 on given player
+| in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player
 | in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 |===
 
@@ -393,9 +428,11 @@ Starts playing from _SONOS-Queue_ with the given track. _SONOS-Queue_ must not b
 
 [%header,cols="1,1,1,1"]
 |===
-| in   |payload         |string                |position | in _SONOS-Queue_ - 1 to _SONOS-Queue_ length
+|In/Out |Property |Type |Description
+
+| in   |payload         |string                |position in _SONOS-Queue_ - 1 to _SONOS-Queue_ length
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
-| in   |volume          |string/number-optional|if exist: new volume | in range 0 to 100 on given player. If string then REGEX check!
+| in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 | in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 |===
 
@@ -407,20 +444,24 @@ Caution: For the payload a strict REGEX check is used and will throw an error. S
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |string                |REGEX check. the Tune| in radio station id such as 's97033'. Don't add additional blanks or whitespace.
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
-| in   |volume          |string/number-optional|if exist: new volume | in range 0 to 100 on given player. If string then REGEX check!
+| in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 | in   |sameVolume      |boolean-optional      |if exist and true: set volume on all players
 |===
 
 ==== group.queue.library.album \| group.queue.library.artist \| group.queue.library.playlist \| group.queue.library.track
 
-Plays the given _Music Library_ album \| artist \| playlist \| track (first one matching) on that group. If queue is | in SHUFFLE mode, the queued song will play next.
+Plays the given _Music Library_ album \| artist \| playlist \| track (first one matching) on that group. If queue is in SHUFFLE mode, the queued song will play next.
 
 Caution: If clearQueue = false the item it is added at the end of the queue.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |string                | search string to identify the _Music Library_ (album\|playlist\|track) - field title
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 | in   |clearQueue      |boolean-optional      |if true and export.queue = true the queue is cleared. Default is true
@@ -430,10 +471,12 @@ Caution: If clearQueue = false the item it is added at the end of the queue.
 
 ==== group.queue.uri
 
-Adds the given URI to the end of the _SONOS-Queue_. If queue is | in SHUFFLE mode, the queued song will play next.
+Adds the given URI to the end of the _SONOS-Queue_. If queue is in SHUFFLE mode, the queued song will play next.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |string                |URI, content to play
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 | out |newQueueLength  |integer               |New _SONOS-Queue_ length
@@ -443,12 +486,14 @@ Adds the given URI to the end of the _SONOS-Queue_. If queue is | in SHUFFLE mod
 ==== group.queue.urispotify
 
 Adds the given valid Spotify URI to the end of the _SONOS-Queue_.  URI can by playlist, album, track and more.
-If queue is | in SHUFFLE mode, the queued song will play next.
+If queue is in SHUFFLE mode, the queued song will play next.
 
 It is recommended to use My Sonos instead.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |string                |Spotifiy URI such as
 ||||spotify:track:5AdoS3gS47x40nBNlNmPQ8
 ||||spotify:album:1TSZDcvlPtAnekTaItI3qO
@@ -476,31 +521,37 @@ Saves the content of the _SONOS-Queue_ to a _SONOS-Playlist_.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |string                |new _SONOS-Playlist_ name
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 |===
 
 ==== group.seek
 
-Moves to given absolute position | in current song. This is only supported by some content - see group.get.actions.
+Moves to given absolute position in current song. This is only supported by some content - see group.get.actions.
 
 Caution: For the payload a strict REGEX check is used and will throw an error. See the following table for details.
 
 [%header,cols="1,1,1,1"]
 |===
-| in   |payload         |string                |REGEX check: new position | in format hh:mm:ss. Don't add additional blanks or whitespace.
+|In/Out |Property |Type |Description
+
+| in   |payload         |string                |REGEX check: new position in format hh:mm:ss. Don't add additional blanks or whitespace.
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 |===
 
 ==== group.seek.delta
 
-Moves forward/backward to given relative (ot current position) position | in current song. This is only supported by some content - see group.get.actions.
+Moves forward/backward to given relative (ot current position) position in current song. This is only supported by some content - see group.get.actions.
 
 Caution: For the payload a strict REGEX check is used and will throw an error. See the following table for details.
 
 [%header,cols="1,1,1,1"]
 |===
-| in   |payload         |string                |REGEX check: new position | in format +hh:mm:ss or -hh:mm:ss (back). Don't add additional blanks or whitespace.
+|In/Out |Property |Type |Description
+
+| in   |payload         |string                |REGEX check: new position in format +hh:mm:ss or -hh:mm:ss (back). Don't add additional blanks or whitespace.
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 |===
 
@@ -510,6 +561,8 @@ Sets current group parameter crossfade state - must be supported by current play
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |string                |on\|off
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 |===
@@ -520,6 +573,8 @@ Sets current group mute state.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |string                |on\|off
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 |===
@@ -532,6 +587,8 @@ Caution: For the payload a strict REGEX check is used and will throw an error. S
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |string            |REGEX check: queue mode such as SHUFFLE. Mixed case is allowed. [see values](https://github.com/hklages/node-red-contrib-sonos-plus/wiki#Values).
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 |===
@@ -544,7 +601,9 @@ Caution: For the payload a strict REGEX check is used and will throw an error. S
 
 [%header,cols="1,1,1,1"]
 |===
-| in   |playerName      |string            |REGEX check. new sleep timer | in format hh:mm:ss. Don't add additional blanks or whitespace.
+|In/Out |Property |Type |Description
+
+| in   |playerName      |string            |REGEX check. new sleep timer in format hh:mm:ss. Don't add additional blanks or whitespace.
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 |===
 
@@ -554,6 +613,8 @@ Toggles the current playback state - stop turns to play and play turns to stop.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 |===
 
@@ -563,8 +624,9 @@ Sets group volume [see group volume](https://github.com/hklages/node-red-contrib
 
 [%header,cols="1,1,1,1"]
 |===
-| in   |payload         |string                   |new group volume | in range of 0 .. 100 to given player
+| in   |payload         |string                   |new group volume in range of 0 .. 100 to given player
 | in   |playerName      |string/number-optional   |_SONOS-Playername_, overrules config node player. If string then REGEX check!
+|===
 
 === Household commands
 
@@ -576,11 +638,13 @@ Caution: For the payload (csv list) a strict REGEX check is used and will throw 
 
 Depending on the required changes this command may take some seconds to complete. During this time there should not be any other commands as they might interfere (solution: queue commands)
 
-| in case you prefer JSON over csv, please use the Node-RED build | in "csv" node to convert from JSON to csv (with default option comma).
+| in case you prefer JSON over csv, please use the Node-RED build in "csv" node to convert from JSON to csv (with default option comma).
 
 [%header,cols="1,1,1,1"]
 |===
-| in   |payload         |string, csv       |REGEX check: comma separated list of _SONOS-Playernames_. First player will become _coordinator_ | in that group. Don't add any additional blank or whitespace - just the _SONOS-Playernames_, separated by comma. _SONOS-Playernames_ must start with character or digit followed by blank ",:.-\_" character, digit. Only a few international characters are allowed ÄÖÜäöü. Let me know if you have a special _SONOS-Playername_.
+|In/Out |Property |Type |Description
+
+| in   |payload         |string, csv       |REGEX check: comma separated list of _SONOS-Playernames_. First player will become _coordinator_ in that group. Don't add any additional blank or whitespace - just the _SONOS-Playernames_, separated by comma. _SONOS-Playernames_ must start with character or digit followed by blank ",:.-\_" character, digit. Only a few international characters are allowed ÄÖÜäöü. Let me know if you have a special _SONOS-Playername_.
 |===
 
 ==== household.create.stereopair
@@ -591,6 +655,8 @@ Right player gets hidden/invisible. This command only works for specific type of
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |string            |left _SONOS-Playername_
 | in   |playerNameRight |string            |right _SONOS-Playername_
 |===
@@ -601,6 +667,8 @@ Enables/disables the given alarm.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |string            | alarm ID
 |===
 
@@ -610,6 +678,8 @@ Outputs an array of all alarms and the current alarm list identifier.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | out |payload         |object
 | out |currentAlarmListVersion|string  |current alarm list version
 | out |array of alarm objects
@@ -628,10 +698,12 @@ Outputs an array of all alarms and the current alarm list identifier.
 
 ==== household.get.groups
 
-Outputs an array of all groups | in household. Each group is an array of player objects. The coordinator is the first element (index 0). Invisible members are not shown.
+Outputs an array of all groups in household. Each group is an array of player objects. The coordinator is the first element (index 0). Invisible members are not shown.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | out |payload         |array of array of objects |all groups with all members (object)
 | out |.[].urlObject   |string            |such as 'http://192.168.178.37:1400'
 | out |.[].playerName  |string            |such as 'Küche'
@@ -647,6 +719,8 @@ Outputs an array of all available _SONOS-Playlist_s. Each item is an object.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | out |payload         |Object            |all groups with all members (object)
 | out |.[].artUri      |string            |URI, albumArt  
 | out |.[].title       |string            |_SONOS-Playlist_ title
@@ -662,16 +736,20 @@ Removes the given _SONOS-Playlist_.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |string            |_SONOS-Playlist_ name
 | in   |ignoreNotExists |boolean           |if not exist: true
 |===
 
 ==== household.separate.group
 
-All players | in given group (defined by config node or msg.playerName) become standalone players
+All players in given group (defined by config node or msg.playerName) become standalone players
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 |===
 
@@ -681,14 +759,18 @@ Separates a stereopair of players.
 
 [%header,cols="1,1,1,1"]
 |===
-| in   |pa|===
+|In/Out |Property |Type |Description
 
+| in   |pa|===
+|===
 ==== household.test.player
 
-Tests whether a player is available. The player | in config node should be different to the checked player!
+Tests whether a player is available. The player in config node should be different to the checked player!
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |string            |_SONOS-Playername_ to be checked
 | out |payload         |boolean           |true if available
 |===
@@ -705,8 +787,10 @@ Caution: For msg.duration and msg.volume (if string) a strict REGEX check is don
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |object                |URI, content being played as notification  
-| in   |volume          |string/number-optional|if exist: new volume | in range 0 to 100 on given player. If string then REGEX check!
+| in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 | in   |duration        |string-optional       |REGEX check. if exist: overrules the internal calculation for the notification. Format hh:mm:ss. Don't add additional blanks or whitespace.
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 |===
@@ -719,6 +803,8 @@ Adjusts volume - base is current volume.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |string/number     |corresponding value + (increase), - (decrease). If string then REGEX check!
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 | out |newVolume       |number            | the new volume
@@ -730,6 +816,8 @@ Become standalone player and leaves any group.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 |===
 
@@ -739,6 +827,8 @@ Outputs the corresponding value.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 | out |payload         |number            |corresponding value, range -10 to 10
 |===
@@ -749,6 +839,8 @@ Outputs the corresponding value.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional |_SONOS-Playername_, overrules config node player  
 | out |payload|string  |on\|off  
 |===
@@ -759,6 +851,8 @@ Outputs the button lock state.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 | out |payload         |string            | on \| off
 |===
@@ -769,6 +863,8 @@ Outputs the battery level (only if supported by device)
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 | out |payload         |integer           | Battery level, range 0 to 100
 |===
@@ -779,6 +875,8 @@ Outputs the device properties.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 | out |payload         |object           |see below
 | out |.playerName     |string           |_SONOS-Playername_ such 'Küche'
@@ -797,6 +895,8 @@ Outputs array of _SONOS-Queue_ items. Each item is an object -see group.get.queu
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 |===
 
@@ -806,6 +906,8 @@ Outputs the current role.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 | out |payload         |string            |standalone \|joiner \|coordinator  
 | out |playerName      |string            |_SONOS-Playername_
@@ -817,52 +919,62 @@ Outputs the corresponding value.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
-| out |payload         |number                |volume | in range 0 to 100
+| out |payload         |number                |volume in range 0 to 100
 |===
 
 ==== player.join.group
 
-Player (given | in config node or msg.playerName) joins the group given by _SONOS-Playername_ | in payload.
+Player (given in config node or msg.playerName) joins the group given by _SONOS-Playername_ in payload.
 
 Recommendation: Use household.create.group, player.become.standalone
 
 [%header,cols="1,1,1,1"]
 |===
-| in   |payload         |string                |_SONOS-Playername_ of any player | in group to be joined
+|In/Out |Property |Type |Description
+
+| in   |payload         |string                |_SONOS-Playername_ of any player in group to be joined
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 |===
 
 ==== player.leave.group
 
-Player (given | in config node or msg.playerName) will leave any group.
+Player (given in config node or msg.playerName) will leave any group.
 
 Recommendation: Use household.create.group, player.become.standalone
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 |===
 
 ==== player.play.linein
 
-Activates the line | in at the given player. If player belongs to group (as joiner) it will leave the group.
+Activates the line in at the given player. If player belongs to group (as joiner) it will leave the group.
 
 [%header,cols="1,1,1,1"]
 |===
-| in   |volume          |string/number-optional|if exist: new volume | in range 0 to 100 on given player. If string then REGEX check!
+|In/Out |Property |Type |Description
+
+| in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 |===
 
 ==== player.play.avtransport
 
-This command is depreciated as | in many cases a uri is not sufficient and metadata is needed.
+This command is depreciated as in many cases a uri is not sufficient and metadata is needed.
 Please use group.play.queue, player.play.tv, player.playlinein, group.play.tunein, group.play.httpstream instead.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |string                |new avTransport such as: x-rincon-stream:RINCON_5CAAFD00223601400 (last digits: mac + 0 + port)
-| in   |volume          |string/number-optional|if exist: new volume | in range 0 to 100 on given player. If string then REGEX check!
+| in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 | in   |info            |string                | info being shown as station title
 | in   |artUri          |string                | uri to art/cover
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
@@ -874,7 +986,9 @@ Activates the TV at the given player. If player belongs to group (as joiner) it 
 
 [%header,cols="1,1,1,1"]
 |===
-| in   |volume          |string/number-optional|if exist: new volume | in range 0 to 100 on given player. If string then REGEX check!
+|In/Out |Property |Type |Description
+
+| in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 |===
 
@@ -884,7 +998,9 @@ Sets device properties to the given values.
 
 [%header,cols="1,1,1,1"]
 |===
-| in   |payload         |string/number     |value | in range -10 to 10. If string then REGEX check!
+|In/Out |Property |Type |Description
+
+| in   |payload         |string/number     |value in range -10 to 10. If string then REGEX check!
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 |===
 
@@ -894,6 +1010,8 @@ Set the device property to given payload.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |string            |on\|off
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 |===
@@ -904,6 +1022,8 @@ Sets button lock state.
 
 [%header,cols="1,1,1,1"]
 |===
+|In/Out |Property |Type |Description
+
 || in   |payload         |string            | on \| off
 || in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 |===
@@ -914,6 +1034,8 @@ Sets the device to the payload value.
 
 [%header,cols="1,1,1,1"]
 |===
-|| in   |payload         |string/string     |value | in range 0 to 100. If string then REGEX check!
+|In/Out |Property |Type |Description
+
+|| in   |payload         |string/string     |value in range 0 to 100. If string then REGEX check!
 || in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 |===
