@@ -109,7 +109,7 @@ Creates a snapshot of the given group. It includes the group playback state and 
 | out |.membersData    |array of object   |each member data, first member is coordinator in group
 | out |..[].urlSchemeAuthority  |string   |such as "http://192.168.178.37:1400"
 | out |..[].playerName |string            |such as 'Küche'
-| out |..[].volume     |string            |in range 0 to 100 - only if requested othwerise -1
+| out |..[].volume     |string            |in range 0 to 100 - only if requested otherwise -1
 | out |..[].mutestate  |string            |on\|off - only if requested otherwise null
 |===
 
@@ -821,7 +821,7 @@ Become standalone player and leaves any group.
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 |===
 
-==== player.get.bass player.get.subga| in player.get.treble
+==== player.get.bass player.get.subgain player.get.treble
 
 Outputs the corresponding value.
 
@@ -992,7 +992,7 @@ Activates the TV at the given player. If player belongs to group (as joiner) it 
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
 |===
 
-==== player.set.bass player.set.subga| in player.set.treble
+==== player.set.bass player.set.subgain player.set.treble
 
 Sets device properties to the given values.
 
