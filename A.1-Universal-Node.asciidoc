@@ -761,8 +761,6 @@ See also `household.get.musiclibrary.options`
 ==== household.wakeup.player
 
 Wakes up a SONOS-Player from light sleep (but not from deep sleep/off). If you don't know the mac address then use `player.get.properties`.
-The node, sending this command should have the "Do NOT check the availability of Sonos-Player." ticked! Otherwise you have to ensure that during deployment
-the SONOS Roam/Move is available. 
 
 NOTE: This is a special command, as it sends a UDP magic package as broadcast. So in fact a config node is not needed what means you can select any. 
 
@@ -856,7 +854,9 @@ Outputs the button lock state.
 
 ==== player.get.batterylevel
 
-Outputs the battery level (only if supported by device)
+Outputs the battery level (only if supported by device).
+The node, sending this command should have the "Do NOT check the availability of Sonos-Player." ticked! Otherwise you have to ensure that during deployment
+the SONOS Roam/Move is available.
 
 
 |===
