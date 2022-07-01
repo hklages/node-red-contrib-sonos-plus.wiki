@@ -1,6 +1,6 @@
 == Overview
 
-There are 2 command categories:
+There are two command categories:
 
 - `library`: commands are related to the _Music Library_, usually hosted on a NAS server in you local network. It has to be made accessible within the _SONOS app_.
 - `mySonos`: commands are related to _My Sonos_ favorites (see the My Sonos tab - a star - in your _SONOS-App_)
@@ -9,9 +9,9 @@ There are 2 command categories:
 
 === Music Library Commands
 
-==== library.export.album, library.export.artist, library.export.playlist, library.export.track
+==== library.export.album, library.export.artist, library.export.playlist, library.export.track - depreciated
 
-Please use instead universal node: group.play.library.album, playlist, track!
+NOTE: Please use instead universal node: group.play.library or album or playlist or track!
 
 Outputs album, playlist, track object - first one matching search string. The data work together with Universal node `group.play.export`.
 
@@ -52,7 +52,7 @@ You always have the option to use these commands without any search string and u
 
 ==== mysonos.export.item - depreciated
 
-Please use instead the Universal node commands.
+NOTE: Please use instead the Universal node commands.
 
 Outputs a specific item - first one matching search string. The data work together with Universal node `group.play.export`.
 
@@ -88,6 +88,6 @@ Outputs an array of all My Sonos items. Each items is an object.
 
 ==== mysonos.stream.item and mysonos.queue.item - depreciated
 
-Please use instead the Universal node commands.
+NOTE: Please use instead the Universal node commands.
 
 Both are shortcuts and play the selected item.

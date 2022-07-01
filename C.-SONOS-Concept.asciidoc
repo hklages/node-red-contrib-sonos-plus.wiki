@@ -28,7 +28,7 @@ The _SONOS-Queue_ can be filled by queuing (adding/inserting) tracks from a play
 
 There are different types of playlists:
 
-- _SONOS-Playlists_ can easily be created, modified, stored, renamed, deleted, tracks reordered or replaced with the _SONOS-App_ (e. g. save current queue). _SONOS-Playlist_s are stored within the SONOS system. Their file name is something like `file:///jffs/settings/savedqueues.rsq#28`
+- _SONOS-Playlists_ can easily be created, modified, stored, renamed, deleted, tracks reordered or replaced with the _SONOS-App_ (e. g. save current queue). _SONOS-Playlist_s are stored within the SONOS system. Their file name is something like `file:///jffs/settings/savedqueues.rsq#28`. Sometimes the SONOS-Playlist are also names `Saved Queue` (abbreviation SQ) because that is the major use case.
 
 - Playlists from other _Music Services_. These can not be modified in the _SONOS-App_. Some services provide their own tools to create and modify playlists.
 - Playlists from the _Music Library_.

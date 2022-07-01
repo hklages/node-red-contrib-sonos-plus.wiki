@@ -25,9 +25,9 @@ For each event, there is a one or more trigger (after that, new data will show u
 
 - Select "Sonos events" node.
 - In dialog
-  - config node field: use the edit button to get in config node edit dialog but leave everything and do update
-  - player name: use the search button and select a player
-  - events: add ZoneGroupTopology allGroups
+  * config node field: use the edit button to get in config node edit dialog but leave everything and do update
+  * player name: use the search button and select a player
+  * events: add ZoneGroupTopology allGroups
 - close the node
 - Connect all outputs with a debug node and deploy
 - You should receive the initial event and more in case of changes

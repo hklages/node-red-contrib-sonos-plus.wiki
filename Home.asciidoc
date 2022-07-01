@@ -1,4 +1,4 @@
-== Demonstrator
+== Showcase
 
 Beneath my personal use case and motivation to create this package is shown. Left hand side is based on Home Assistant dashboard (new), right hand side on Node-RED dashboard (not anymore in use).
 
@@ -59,7 +59,7 @@ image::https://user-images.githubusercontent.com/17273119/150776726-2d7d38eb-31e
 
 - Wire an inject node together with universal node and a debug node.
 - Open the universal node and
-  - edit field config node
+  - Edit field config node
     - Name: Give a speaking name to the config node - here 'your_player_dns'
     - Player address: Enter a DNS name or ipv4 address (you can push the search button to select from list)
     - Add the config node (Add button)
@@ -74,6 +74,8 @@ image::https://user-images.githubusercontent.com/17273119/128666149-ef9a4ee3-d7e
   - Select the config node from above example (your_player_dns)
   - As Topic select 'group.play.tunein'
   - As payload enter 's24896' - Done!
+
+NOTE: Since 2022 there is a strong link between TuneIn Service and SONOS Radio. When playing a TuneIn station the service shown is "SONOS Radio" and when playing a SONOS Radio station very often the TuneIn ad is being played. Radioplayer is a good alternative to avoid the TuneIn advertisement.
 
 === Play _SONOS-Queue_
 
@@ -113,19 +115,19 @@ Assuming that you _Music Library_ is already set up and available at your _SONOS
 == Recommendations
 
 - Read the https://github.com/hklages/node-red-contrib-sonos-plus/wiki/C.-SONOS-Concept[SONOS Concept] to understand:
-  - That group.* commands are automatically send to the group coordinator
-  - The difference between the _SONOS-Queue_ and stations.  
-  - The advantages to use "My Sonos" (stations, playlists, albums, songs)
-  - The differences between a _SONOS-Player_ DNS name, ipv4 address, _SONOS-Playername_ and configuration node name
+  * That group.* commands are automatically send to the group coordinator
+  * The difference between the _SONOS-Queue_ and stations.  
+  * The advantages to use "My Sonos" (stations, playlists, albums, songs)
+  * The differences between a _SONOS-Player_ DNS name, ipv4 address, _SONOS-Playername_ and configuration node name
 - Use DNS names in the configuration node and assign a static ip address (at your router) to your _SONOS-Player_
 - Use the _SONOS-App_ and "store" your music (playlists, album, tracks, ...) in *My Sonos*. That enables you to easily activate and use them. It works for many _Music Service_s (Spotify, Napster, TuneIn, Apple, ...)
 - Use the standard "catch node" to catch all errors and warnings and get notified e. g. via email
 - In case of any error set log level to "debug" in settings.js to get more detailed information
 
-== Definitions & Values
+== Glossar
 
 |===
-|WordToBeExplained    |Meaning
+|Idiom    |Meaning
 
 |_SONOS-Playername_  |The _SONOS-Playername_ being shown in the app, e. g. Küche. Don't Mix it up with the SONOS config node name.
 |_SONOS-Queue_       |The one and only (per player) SONOS queue.
@@ -141,18 +143,18 @@ Assuming that you _Music Library_ is already set up and available at your _SONOS
 |UDN                 |Unique Device Name such as 'uuid:RINCON_949F3EC13B9901400' (uuid:\<UUID\>)
 |===
 
-=== Group Volume
+== Group Volume
 
-Although it is the average of all player volumes any change to it will taken in account the relation of player volumes to each others captured as a special point in time. You can create a new snapshot with group.create.snapvolume.
+Group volume is the average of all player volumes and any change to it will taken in account the relation of player volumes to each others captured as a specific point in time. You can create a new snapshot with group.create.snapvolume.
 
 See also: https://community.webcore.co/t/sonos-group-volume-control/14341[Understanding group volume]
 
-=== Values
+== Values
 
 |===
 |Type               |Valid values
 
-|Player with TV     |'Sonos Beam'  'Sonos Playbar'  'Sonos Playbase'  'Sonos Arc'
+|Player with TV     |'Sonos Beam'  'Sonos Playbar'  'Sonos Playbase'  'Sonos Arc' 
 |Playback states    |'stopped'  'playing'  'paused_playback'  'transitioning'  'no_media_present'
 |SONOS queue modes  |'NORMAL' 'REPEAT_ONE' 'REPEAT_ALL'  'SHUFFLE'  'SHUFFLE_NOREPEAT'  'SHUFFLE_REPEAT_ONE'
 |Actions            | 'Set' 'Stop' 'Pause' 'Play' 'X_DLNA_SeekTime' 'Next' 'Previous' 'X_DLNA_SeekTrackNr'

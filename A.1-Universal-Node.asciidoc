@@ -356,6 +356,7 @@ Depending on the required changes this command may take some seconds to complete
 
 Caution: For msg.duration and msg.volume (if string) a strict REGEX check is used and will throw an error.
 
+Position may fail as it sometimes takes some time to reload the song. Currently the position starts 1 sec after having initiated to reload the song.  
 
 |===
 |In/Out |Property |Type |Description
@@ -642,7 +643,6 @@ Enables/disables the given alarm.
 
 Outputs an array of all alarms and the current alarm list identifier.
 
-
 |===
 |In/Out |Property |Type |Description
 
@@ -666,7 +666,6 @@ Outputs an array of all alarms and the current alarm list identifier.
 
 Outputs an array of all groups in household. Each group is an array of player objects. The coordinator is the first element (index 0). Invisible members are not shown.
 
-
 |===
 |In/Out |Property |Type |Description
 
@@ -679,10 +678,19 @@ Outputs an array of all groups in household. Each group is an array of player ob
 | out |.[].groupId     |string            |group id
 |===
 
+==== household.get.musiclibrary.options
+
+Outputs the Music Library Album Artist display option.
+
+|===
+|In/Out |Property |Type |Description
+
+| out |payload  |string | Music Library Album Artist display option - "WMP" "ITUNES" "NONE"
+|===
+
 ==== household.get.sonosplaylists
 
 Outputs an array of all available _SONOS-Playlist_s. Each item is an object.
-
 
 |===
 |In/Out |Property |Type |Description
@@ -700,7 +708,6 @@ Outputs an array of all available _SONOS-Playlist_s. Each item is an object.
 
 Removes the given _SONOS-Playlist_.
 
-
 |===
 |In/Out |Property |Type |Description
 
@@ -712,7 +719,6 @@ Removes the given _SONOS-Playlist_.
 
 All players in given group (defined by config node or msg.playerName) become standalone players
 
-
 |===
 |In/Out |Property |Type |Description
 
@@ -722,7 +728,6 @@ All players in given group (defined by config node or msg.playerName) become sta
 ==== household.separate.stereopair
 
 Separates a stereopair of players.
-
 
 |===
 |In/Out |Property |Type |Description
@@ -734,12 +739,35 @@ Separates a stereopair of players.
 
 Tests whether a player is available. The player in config node should be different to the checked player!
 
-
 |===
 |In/Out |Property |Type |Description
 
 | in   |payload         |string            |_SONOS-Playername_ to be checked
 | out |payload         |boolean           |true if available
+|===
+
+==== household.update.musiclibrary
+
+Starts an update of the music library. 
+
+|===
+|In/Out |Property |Type |Description
+
+| in   |payload |string |Naming scheme for album artist displayOption - one of "WMP" "ITUNES" "NONE"
+|===
+
+See also `household.get.musiclibrary.options`
+
+==== household.wakeup.player
+
+Wakes up a SONOS-Player from light sleep (but not from deep sleep/off). If you don't know the mac address then use `player.get.properties`. 
+
+NOTE: This is a special command, as it sends a UDP magic package as broadcast. So in fact a config node is not needed what means you can select any. 
+
+|===
+|In/Out |Property |Type |Description
+
+| in   |payload         |string            | mac address of the player (SONOS Roam, SONOS Move) to be waked up
 |===
 
 === Joiner Commands
@@ -752,6 +780,7 @@ Depending on the required changes this command may take some seconds to complete
 
 Caution: For msg.duration and msg.volume (if string) a strict REGEX check is done and will throw an error.
 
+Position may fail as it sometimes takes some time to reload the song. Currently the position starts 1 sec after having initiated to reload the song.  
 
 |===
 |In/Out |Property |Type |Description
@@ -767,7 +796,6 @@ Caution: For msg.duration and msg.volume (if string) a strict REGEX check is don
 ==== player.adjust.volume
 
 Adjusts volume - base is current volume.
-
 
 |===
 |In/Out |Property |Type |Description
@@ -832,8 +860,9 @@ Outputs the battery level (only if supported by device)
 |===
 |In/Out |Property |Type |Description
 
-| in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
+| in  |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 | out |payload         |integer           | Battery level, range 0 to 100
+| out |powerSource     |string            | power source such as "BATTERY" or "USB_POWER"
 |===
 
 ==== player.get.properties
