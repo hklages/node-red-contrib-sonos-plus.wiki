@@ -40,7 +40,7 @@ Track changes, display group volume, playbackstate mute, art - act on new player
 
 In Node-RED use "Import", "Examples" and select the one you would like to use/explore.
 
-image::https://user-images.githubusercontent.com/17273119/105467625-3ccf4b00-5c96-11eb-8166-40efb2cebb0b.png[Examples]
+image::https://user-images.githubusercontent.com/17273119/177054427-6c115bfb-bdc2-472d-a56e-77bcfe198e9b.jpg[Examples]
 
 
 === Event description
