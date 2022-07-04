@@ -5,29 +5,29 @@ To better understand the example flows, here is some information about my curren
 === Players
 
 |===
-|_SONOS-Playername_|SonosBad                 |SonosWohnzimmer          |SonosKueche                  |SonosRoam
+|_SONOS-Playername_|SonosBad                 |SonosWohnzimmer         |SonosKueche             |SonosWintergarten
 
-|config name       |bath_dns                 |your_tvplayer_dns        |your_player                  |roam 
-|DNS name          |sonosplay3               |sonosbeam                |sonosplay5                   |sonosroam
-|ip address        |192.168.178.52           |192.168.178.53           |192.168.178.51               |192.168.178.55
-|serial number     |00-0E-58-FE-3A-EA:5      |94-9F-3E-C1-3B-99:8      |5C-AA-FD-00-22-36:1          |F0-F6-C1-D5-AE-08:A
-|mac address       |00:0E:58:FE:3A:EA        |94:9F:3E:C1:3B:99        |5C:AA:FD:00:22:36            |F0:F6:C1:D5:AE:08
-|_UUID_            |RINCON_000E58FE3AEA01400 |RINCON_949F3EC13B9901400 |RINCON_5CAAFD00223601400     |RINCON_F0F6C1D5AE0801400
-|type              |Play:3                   |Beam                     |Play:5                       |Roam
+|configName        |bath_dns                 |your_tvplayer_dns       |your_player_dns         | wintergarden_dns
+|DNS name          |sonosplay3.fritz.box     |sonosbeam.fritz.box     |sonosplay5.fritz.box    | sonosplay1.fritz.box
+|ip address        |192.168.178.52           |192.168.178.53          |192.168.178.51          | 192.168.178.54
+|serial number     |00-0E-58-FE-3A-EA:5      |94-9F-3E-C1-3B-99:8     |5C-AA-FD-00-22-36:1     |B8-E9-37-58-31-C0:A
+|mac address       |00:0E:58:FE:3A:EA        |94:9F:3E:C1:3B:99       |5C:AA:FD:00:22:36       |B8:E9:37:58:31:C0
+|UUID              |RINCON_000E58FE3AEA01400 |RINCON_949F3EC13B9901400|RINCON_5CAAFD00223601400|RINCON_B8E9375831C001400
+|type              |Play:3                   |Beam                    |Play:5                  | Play:1
 |===
 
 Usually, SonosBad, SonosWohnzimmer, SonosKueche are grouped and coordinator is SonosKueche.
 
 === SONOS Playlists
 
-I don't use SONOS playlists - except for the snap command and testing. The playlist automatically show up in My Sonos under category Playlists.
+Usually, SonosBad, SonosWohnzimmer, SonosKueche are grouped and coordinator is SonosKueche; SonosWintergarden is power off. There is also a SONOS Roam with ip address 192.168.178.55 and dns name sonosroam.fitz.box for testing.
 
 - TestSonosPl
 - Backup
 
 === Music Library
 
-The _Music-Library_ is hosted on a NAS system with address '//hkNas/Multimedia/Music/MyMusic/'. The directory structure (directory levels) is: artist - album - track
+The _Music-Library_ is hosted on a NAS system with address '//hhNas/Multimedia/Music/MyMusic/'. The directory structure (directory levels) is: artist - album - track
 
 There are only a few playlists and about 2.500 tracks.
 

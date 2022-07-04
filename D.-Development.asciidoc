@@ -6,27 +6,27 @@ Player may be identified by
 - ipv4 address (DNS names are rejected by SONOS) - you can define in your local network (static address)
 - serial number (build from mac address).  
 - mac address
-- UUID (build from mac address and port with leading 0)
+- UUID (build from mac address and port with leading 0): `RINCON_${macAddressDigitsOnly}0${port}`
 - the config name (which points to IP address or serial number)
 
+
 |===
-|_SONOS-Playername_  |Bad                      |Wohnzimmer              |Küche
+|_SONOS-Playername_|SonosBad                 |SonosWohnzimmer         |SonosKueche             |SonosWintergarten
 
-|configName        |bath DNS                 |yourTVplayer DNS        |Your player DNS
-|DNS name          |sonosplay3.fritz.box     |sonosbeam.fritz.box     |sonosplay5.fritz.box
-|ip address        |192.168.178.52           |192.168.178.53          |192.168.178.51
-|serial number     |00-0E-58-FE-3A-EA:5      |94-9F-3E-C1-3B-99:8     |5C-AA-FD-00-22-36:1
-|mac address       |00:0E:58:FE:3A:EA        |94:9F:3E:C1:3B:99       |5C:AA:FD:00:22:36
-|UUID              |RINCON_000E58FE3AEA01400 |RINCON_949F3EC13B9901400|RINCON_5CAAFD00223601400
-|type              |Play:3                   |Beam                    |Play:5
+|configName        |bath_dns                 |your_tvplayer_dns       |your_player_dns         | wintergarden_dns
+|DNS name          |sonosplay3.fritz.box     |sonosbeam.fritz.box     |sonosplay5.fritz.box    | sonosplay1.fritz.box
+|ip address        |192.168.178.52           |192.168.178.53          |192.168.178.51          | 192.168.178.54
+|serial number     |00-0E-58-FE-3A-EA:5      |94-9F-3E-C1-3B-99:8     |5C-AA-FD-00-22-36:1     |B8-E9-37-58-31-C0:A
+|mac address       |00:0E:58:FE:3A:EA        |94:9F:3E:C1:3B:99       |5C:AA:FD:00:22:36       |B8:E9:37:58:31:C0
+|UUID              |RINCON_000E58FE3AEA01400 |RINCON_949F3EC13B9901400|RINCON_5CAAFD00223601400|RINCON_B8E9375831C001400
+|type              |Play:3                   |Beam                    |Play:5                  | Play:1
 |===
 
-There is one more player named  "wintergarden" (config name Wintergarden) - but that one is usually off and for testing.
-
-UUID = `RINCON_${macAddressDigitsOnly}0${port}`
+Usually, SonosBad, SonosWohnzimmer, SonosKueche are grouped and coordinator is SonosKueche; SonosWintergarden is power off. There is also a SONOS Roam with ip address 192.168.178.55 and dns name sonosroam.fitz.box for testing.
 
 baseUrl is is `http://${ipaddress}:${port}` such as "http://192.168.178.51:1400"
 Caution: for direct access SONOS rejects DNS names - it needs the pure ipv4 address!
+
 
 == TransportURI
 
@@ -55,7 +55,6 @@ player.play.streamhttp - node-sonos: `setAVTransportURI`
 |===
 TV and line are only available on specific player.
 
-- TuneIn `x-sonosapi-stream:s42824?sid=254&flags=8224&sn=0`
 - Amazon `x-sonosapi-radio:catalog%2fstations%2***%2f%23chunk-***?sid=201&flags=8300&sn=14`
 - Internet `x-rincon-mp3radio://http://www.fritz.de/live.m3u`
 - Internet `x-rincon-mp3radio://http://live.radioarabella.de/stream?ref=radioarabella.de`
