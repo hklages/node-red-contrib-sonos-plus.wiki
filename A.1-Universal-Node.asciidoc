@@ -467,6 +467,12 @@ Adds the given URI to the end of the _SONOS-Queue_. If queue is in SHUFFLE mode,
 Adds the given valid Spotify URI to the end of the _SONOS-Queue_.  URI can by playlist, album, track and more.
 If queue is in SHUFFLE mode, the queued song will play next.
 
+To switch to region US (that also works in Australia, New Zealand) put the following line
+
+`process.env.SONOS_REGION_SPOTIFY = "3079"`
+
+at the top (before module.exports) of your settings.js file in your user node-red directory.
+
 It is recommended to use My Sonos instead.
 
 |===
