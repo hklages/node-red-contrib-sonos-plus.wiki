@@ -1,1 +1,1 @@
-node-red-contrib-sonos-plus      2022
+node-red-contrib-sonos-plus      2023

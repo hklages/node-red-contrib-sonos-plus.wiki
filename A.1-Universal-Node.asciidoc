@@ -600,11 +600,46 @@ Sets group volume https://github.com/hklages/node-red-contrib-sonos-plus/wiki#gr
 
 
 |===
+|In/Out |Property |Type |Description
+
 | in   |payload         |string                   |new group volume in range of 0 .. 100 to given player
 | in   |playerName      |string/number-optional   |_SONOS-Playername_, overrules config node player. If string then REGEX check!
 |===
 
 === Household commands
+
+==== household.add.satellites
+
+Adds two satellites to a SONOS-Player. 
+
+Satellites should be off same time. The main SONOS-Player need to support satellites - see SONOS documentation.
+This command works also in combination with household.add.subwoofer and results in a surround system. 
+
+This command may take some seconds to complete.
+
+|===
+|In/Out |Property |Type |Description
+
+| in   |payload            |string    |_SONOS-Playername_ of main SONOS-Player
+| in   |playerNameLeftRear |string    |_SONOS-Playername_ of left rear SONOS-Player
+| in   |playerNameRightRear|string    |_SONOS-Playername_ of right rear SONOS-Player
+|===
+
+==== household.add.subwoofer
+
+Adds a subwoofer to a SONOS-Player. 
+
+The main SONOS-Player needs to support a subwoofer - see SONOS documentation.
+This command works also in combination with household.add.satellites and results in a surround system. 
+
+This command may take some seconds to complete.
+
+|===
+|In/Out |Property |Type |Description
+
+| in   |payload            |string    |_SONOS-Playername_ of main SONOS-Player
+| in   |playerNameSubwoofer|string    |_SONOS-Playername_ of left rear SONOS-Player
+|===
 
 ==== household.create.group
 
@@ -708,6 +743,16 @@ Outputs an array of all available _SONOS-Playlist_s. Each item is an object.
 | out |.[].upnpClass   |string            |upnp class
 | out |.[].Id          |string            |object id
 | out |.[].processingType|string          |queue or stream
+|===
+
+==== household.remove.satellites
+
+Removes all satellites from given SONOS-Player.
+
+|===
+|In/Out |Property |Type |Description
+
+| in   |payload  |string    |_SONOS-Playername_ of main SONOS-Player
 |===
 
 ==== household.remove.sonosplaylist
