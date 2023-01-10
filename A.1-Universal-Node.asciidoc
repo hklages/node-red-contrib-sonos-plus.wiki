@@ -612,8 +612,8 @@ Sets group volume https://github.com/hklages/node-red-contrib-sonos-plus/wiki#gr
 
 Adds two satellites to a SONOS-Player. 
 
-Satellites should be off same time. The main SONOS-Player need to support satellites - see SONOS documentation.
-This command works also in combination with household.add.subwoofer and results in a surround system. 
+Satellites should be of same type. The main SONOS-Player need to support satellites - see SONOS documentation.
+This command works also in combination with household.add.subwoofer and creates in a surround system. 
 
 This command may take some seconds to complete.
 
@@ -630,7 +630,7 @@ This command may take some seconds to complete.
 Adds a subwoofer to a SONOS-Player. 
 
 The main SONOS-Player needs to support a subwoofer - see SONOS documentation.
-This command works also in combination with household.add.satellites and results in a surround system. 
+This command works also in combination with household.add.satellites and creates in a surround system. 
 
 This command may take some seconds to complete.
 
@@ -715,8 +715,9 @@ Outputs an array of all groups in household. Each group is an array of player ob
 | out |.[].playerName  |string            |such as 'Küche'
 | out |.[].uuid        |string            |_UUID_ such as 'RINCON_5CAAFD00223601400'
 | out |.[].invisible   |boolean           |player is hidden, invisible
-| out |.[].channelMapSet|string           |channel Map - indicator for paired
-| out |.[].groupId     |string            |group id
+| out |.[].channelMapSet  |string         |channel Map - indicator for paired
+| out |.[].HTSatChanMapSet|string         |HTchannel Map - shows satellites and sub if bound
+| out |.[].groupId        |string          |group id
 |===
 
 ==== household.get.musiclibrary.options
