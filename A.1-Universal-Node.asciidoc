@@ -637,8 +637,8 @@ This command may take some seconds to complete.
 |===
 |In/Out |Property |Type |Description
 
-| in   |payload            |string    |_SONOS-Playername_ of main SONOS-Player
-| in   |playerNameSubwoofer|string    |_SONOS-Playername_ of left rear SONOS-Player
+| in   |payload    |string    |_SONOS-Playername_ of main SONOS-Player
+| in   |ipSubwoofer|string    |ip of the subwoofer
 |===
 
 ==== household.create.group
