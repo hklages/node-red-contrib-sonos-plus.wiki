@@ -613,7 +613,7 @@ Sets group volume https://github.com/hklages/node-red-contrib-sonos-plus/wiki#gr
 Adds two satellites to a SONOS-Player. 
 
 Satellites should be of same type. The main SONOS-Player need to support satellites - see SONOS documentation.
-This command works also in combination with household.add.subwoofer and creates in a surround system. 
+This command works in combination with household.add.subwoofer and creates a surround system. 
 
 This command may take some seconds to complete.
 
@@ -629,8 +629,9 @@ This command may take some seconds to complete.
 
 Adds a subwoofer to a SONOS-Player. 
 
-The main SONOS-Player needs to support a subwoofer - see SONOS documentation.
-This command works also in combination with household.add.satellites and creates in a surround system. 
+Some _SONOS-Player_ (Arc, Beam, ... ) support Home Theater Surround System (HT), some only support an additional subwoofer. 
+Home Theater may have 2 satellites and a subwoofer - see also add.satellites. If your _SONOS-Player_ does not support HT then 
+use the property isHTsystem with boolean value "false".  
 
 This command may take some seconds to complete.
 
@@ -639,6 +640,7 @@ This command may take some seconds to complete.
 
 | in   |payload    |string    |_SONOS-Playername_ of main SONOS-Player
 | in   |ipSubwoofer|string    |ip of the subwoofer
+| in   |isHTsystem |string-optional |default is true 
 |===
 
 ==== household.create.group
@@ -672,12 +674,12 @@ Right player gets hidden/invisible. This command only works for specific type of
 
 ==== household.disable, enable.alarm
 
-Enables/disables the given alarm.
+Enables/disables the given alarm. 
 
 |===
 |In/Out |Property |Type |Description
 
-| in   |payload         |string            | alarm ID
+| in   |payload         |string            | alarm ID (see household.get.alarms)
 |===
 
 ==== household.get.alarms
@@ -786,6 +788,19 @@ Separates a stereopair of players.
 
 |in   |payload         |string            |_SONOS-Playername_ of the left player
 |===
+
+==== household.set.alarm
+
+Sets the start time of a given alarm. 
+
+|===
+|In/Out |Property |Type |Description
+
+| in   |payload         |string            | alarm ID (see household.get.alarms)
+| in   |alarmTime       |string hh:mm:ss   | start time of the alarm
+
+|===
+
 
 ==== household.test.player
 
@@ -1054,7 +1069,7 @@ Sets device properties to the given values.
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 |===
 
-==== player.set.dialoglevel player.set.led player.set.loudness player.set.mutestate player.set.nightmode
+==== player.set.dialoglevel player.set.led player.set.loudness player.set.mutestate player.set.nightmode player.set.subwoofer
 
 Set the device property to given payload.
 

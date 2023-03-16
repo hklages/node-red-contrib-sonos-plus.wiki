@@ -84,7 +84,8 @@ All items - except SONOS Playlists - have to be added manually.
 
 === Universal Node - General
 
-image::https://user-images.githubusercontent.com/17273119/150777519-8db3dfd6-039e-477f-8330-4640190c812d.jpg[universal-general]
+image::https://user-images.githubusercontent.com/17273119/225548148-778e3b17-2dae-4cf4-a38c-9759745b95f4.png[universal-general]
+
 
 Can be imported in Node-RED, Import, Examples, universal-general.
 
