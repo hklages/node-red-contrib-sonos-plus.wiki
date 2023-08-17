@@ -14,7 +14,7 @@ Player may be identified by
 |_SONOS-Playername_|SonosBad                 |SonosWohnzimmer         |SonosKueche             |SonosWintergarten
 
 |configName        |bath_dns                 |your_tvplayer_dns       |your_player_dns         |wintergarden_dns
-|DNS name          |sonosplay3.fritz.box     |sonosbeam.fritz.box     |sonosplay5.fritz.box    |sonosplay1.fritz.box
+|DNS name          |sonosbath.fritz.box      |sonosliving.fritz.box  |sonoskitchen.fritz.box    |sonoswintergarden.fritz.box
 |ip address        |192.168.178.52           |192.168.178.56          |192.168.178.51          |192.168.178.53
 |serial number     |00-0E-58-FE-3A-EA:5      |94-9F-3E-C1-3B-99:8     |5C-AA-FD-00-22-36:1     |B8-E9-37-58-31-C0:A
 |mac address       |00:0E:58:FE:3A:EA        |94:9F:3E:C1:3B:99       |5C:AA:FD:00:22:36       |B8:E9:37:58:31:C0
