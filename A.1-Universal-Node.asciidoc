@@ -338,9 +338,11 @@ Caution: If clearQueue = false the item it is added at the end of the queue. Que
 | in   |clearQueue      |boolean-optional      |if true and export.queue = true the queue is cleared. Default is true
 |===
 
-==== group.pause group.stop group.next.track group.previous track
+==== group.pause group.stop group.next.track group.previous.track
 
-Executes just this action.
+Executes just this action. 
+group.previous.track: An error is thrown in case of queue position 1 (beginning of queue).
+group.next.track: An error is thrown in case of queue position at end. 
 
 |===
 |In/Out |Property |Type |Description
