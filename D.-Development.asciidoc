@@ -9,6 +9,18 @@ Player may be identified by
 - UUID (build from mac address and port with leading 0): `RINCON_${macAddressDigitsOnly}0${port}`
 - the config name (which points to IP address or serial number)
 
+graph TD
+    A[Design 3D Model] --> B[Export as STL]
+    B --> C[Load STL into Slicing Software]
+    C --> D[Configure Print Settings]
+    D --> E[Generate G-code]
+    E --> F[Transfer G-code to 3D Printer]
+    F --> G[Start Printing]
+    G --> H[Layer-by-Layer Build]
+    H --> I[Completed 3D Print]
+
+
+
 
 |===
 |_SONOS-Playername_|SonosBad                 |SonosWohnzimmer         |SonosKueche             |SonosWintergarten
