@@ -78,18 +78,15 @@ Currently subscription only for YouTube, and not for Amazon Prime, Napster, Spot
 
 === Universal Node - General
 
-image::https://user-images.githubusercontent.com/17273119/225548148-778e3b17-2dae-4cf4-a38c-9759745b95f4.png[universal-general]
-
+image::https://github.com/hklages/node-red-contrib-sonos-plus/assets/17273119/7352d217-4c51-4849-a76b-a94913450ed3[universal-general]
 
 === Universal Node - Queue
 
-image::https://user-images.githubusercontent.com/17273119/150777584-e0514608-44e3-43cf-a6e9-6697bc696f29.jpg[universal-queue]
-
+image::https://github.com/hklages/node-red-contrib-sonos-plus/assets/17273119/de410644-87c8-4b64-8adb-1c315667295d[universal-queue]
 
 === My Sonos Node
 
-image::https://user-images.githubusercontent.com/17273119/150777764-a40061fb-e09a-44f2-ae9e-c57ec4cae794.jpg[mysonos]
-
+image::https://github.com/hklages/node-red-contrib-sonos-plus/assets/17273119/b472aff4-a9b2-4439-abcf-59329903a524[mysonos]
 
 == Examples - complex
 

@@ -9,7 +9,7 @@ Player may be identified by
 - UUID (build from mac address and port with leading 0): `RINCON_${macAddressDigitsOnly}0${port}`
 - the config name (which points to IP address or serial number)
 
-See examples
+*See a list of all players and there data in section Examples!*
 
 baseUrl is is `http://${ipaddress}:${port}` such as "http://192.168.178.51:1400"
 Caution: for direct access SONOS rejects DNS names - it needs the pure ipv4 address!
