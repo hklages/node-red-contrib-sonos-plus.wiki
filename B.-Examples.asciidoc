@@ -90,4 +90,6 @@ image::https://github.com/hklages/node-red-contrib-sonos-plus/assets/17273119/b4
 
 == Examples - complex
 
-image::https://user-images.githubusercontent.com/17273119/150777886-8b3ad599-ae6f-4ad8-9800-bf1ac3a4c01d.jpg[examples]
+image::https://github.com/hklages/node-red-contrib-sonos-plus/assets/17273119/fa721714-02ce-47c6-b991-0c9034bb19ad[examples]
+
+You can import this data from inside Node-RED, import, example. 
