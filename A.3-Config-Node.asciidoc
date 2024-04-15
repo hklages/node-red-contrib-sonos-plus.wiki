@@ -10,7 +10,7 @@ and is given a
 
 - _SONOS-Playername_ such as `SonosKueche` by the _SONOS-App_ during set up
 
-It is highly recommended to use DNS names and *static* ipv4 address (see your router manual).
+It is highly recommended to use DNS names. If you use ipv4 address you should make them *static* (see your router manual).
 
 In addition Node-RED uses so called configuration nodes. The configuration node enables you to associate a label (the config node name) with a specific _SONOS-Player_. That makes it easier for you to reuse this _SONOS-Player_ in Universal/My Sonos nodes.
 

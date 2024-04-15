@@ -1,6 +1,6 @@
 == Overview
 
-IMPORTANT: In this package *standalone player* are treated as a group (with size 1)! So you should use the group commands to control standalone player!
+Important: In this package *standalone player* are treated as a group (with size 1)! So you should use the group commands to control standalone player!
 
 There are three major command categories:
 
@@ -341,8 +341,7 @@ Caution: If clearQueue = false the item it is added at the end of the queue. Que
 ==== group.pause group.stop group.next.track group.previous.track
 
 Executes just this action. 
-group.previous.track: An error is thrown in case of queue position 1 (beginning of queue).
-group.next.track: An error is thrown in case of queue position at end. 
+group.previous.track, group.next.track: The behavour of "next" at the end of a queue or "previous" at the beginning of the queue depends on the queue node. Since release 6.7 errors are captured.
 
 |===
 |In/Out |Property |Type |Description

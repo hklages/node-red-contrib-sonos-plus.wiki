@@ -2,7 +2,7 @@
 
 There are two command categories:
 
-- `library`: commands are related to the _Music Library_, usually hosted on a NAS server in you local network. It has to be made accessible within the _SONOS app_.
+- `library`: commands are related to the _Music Library_, usually hosted on a NAS server in you local network. It has to be made accessible within the _SONOS app_ - settings - systems - Music Library.
 - `mySonos`: commands are related to _My Sonos_ favorites (see the My Sonos tab - a star - in your _SONOS-App_)
 
 == Commands
@@ -11,7 +11,7 @@ There are two command categories:
 
 ==== library.export.album, library.export.artist, library.export.playlist, library.export.track - depreciated
 
-NOTE: Please use instead universal node: group.play.library or album or playlist or track!
+NOTE: Please use instead universal node: group.play.library, group.play.album, group.play.playlist or group.play.track!
 
 Outputs album, playlist, track object - first one matching search string. The data work together with Universal node `group.play.export`.
 

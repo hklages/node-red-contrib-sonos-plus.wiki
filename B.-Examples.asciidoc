@@ -8,36 +8,32 @@ To better understand the example flows, here is some information about my curren
 |_SONOS-Playername_|SonosBad                 |SonosWohnzimmer         |SonosKueche             |SonosWintergarten
 
 |configName        |bath_dns                 |your_tvplayer_dns       |your_player_dns         | wintergarden_dns
-|DNS name          |sonosplay3.fritz.box     |sonosbeam.fritz.box     |sonosplay5.fritz.box    | sonosplay1.fritz.box
-|ip address        |192.168.178.52           |192.168.178.53          |192.168.178.51          | 192.168.178.54
-|serial number     |00-0E-58-FE-3A-EA:5      |94-9F-3E-C1-3B-99:8     |5C-AA-FD-00-22-36:1     |B8-E9-37-58-31-C0:A
-|mac address       |00:0E:58:FE:3A:EA        |94:9F:3E:C1:3B:99       |5C:AA:FD:00:22:36       |B8:E9:37:58:31:C0
-|UUID              |RINCON_000E58FE3AEA01400 |RINCON_949F3EC13B9901400|RINCON_5CAAFD00223601400|RINCON_B8E9375831C001400
-|type              |Play:3                   |Beam                    |Play:5                  | Play:1
+|DNS name          |sonosbath.fritz.box      |sonosliving.fritz.box   |sonoskitchen.fritz.box  | sonoswintergarden.fritz.box
+|ip address        |192.168.178.52           |192.168.178.56          |192.168.178.51          | 192.168.178.53
+|serial number     |F0-F6-C1-A4-CE-3C-B      |94-9F-3E-C1-3B-99:8     |5C-AA-FD-00-22-36:1     |B8-E9-37-58-31-C0:A
+|mac address       |F0:F6:C1:A4:CE:3C        |94:9F:3E:C1:3B:99       |5C:AA:FD:00:22:36       |B8:E9:37:58:31:C0
+|UUID              |RINCON_F0F6C1A4CE3C0140  |RINCON_949F3EC13B9901400|RINCON_5CAAFD00223601400|RINCON_B8E9375831C001400
+|type              |Era100                   |Beam                    |Play:5                  | Play:1
 |===
 
 Usually, SonosBad, SonosWohnzimmer, SonosKueche are grouped and coordinator is SonosKueche.
+SonosWintergarden is powered off.
 
 === SONOS Playlists
-
-Usually, SonosBad, SonosWohnzimmer, SonosKueche are grouped and coordinator is SonosKueche; SonosWintergarden is power off. There is also a SONOS Roam with ip address 192.168.178.55 and dns name sonosroam.fitz.box for testing.
 
 - TestSonosPl
 - Backup
 
 === Music Library
 
-The _Music-Library_ is hosted on a NAS system with address '//hhNas/Multimedia/Music/MyMusic/'. The directory structure (directory levels) is: artist - album - track
+The _Music-Library_ is hosted on a SMB server with address '//unraid/Multimedia/Music/'. The directory structure (directory levels) is: artist - album - track.
 
 There are only a few playlists and about 2.500 tracks.
 
 Playlists:
 
-- MLAdele
-- ML10CC
-- MLDireStraits
-- BestEver
-- MLMyBestOf
+- LibPl_Adele
+- LibPl_10CC
 
 Albums (selection - for testing search string)
 
@@ -52,33 +48,31 @@ Artists
 
 All items - except SONOS Playlists - have to be added manually.
 
-==== Playlists (selection)
+==== Playlists
 
-(Currently no subscription for Napster, Spotify - but for Amazon Prime)
+Currently subscription only for YouTube, and not for Amazon Prime, Napster, Spotify.
 
-- Spotify: Daily Mix 2, GloomySunday
-- Amazon: Best of Prime Music, Blowin in the Wind
+- YouTube: Feel Good R&b, Pop Hotlist, Happy Pop Hits
+- _Music-Library_: LibPl_Adele, LibPl_10CC (all from imported playlists)
+- SONOS-Playlist: TestSonosPlaylist, Backup
+- Spotify: Daily Mix 2, GloomySunday 
 - Napster: 20 Jahre Napster
-- _Music-Library_: MLAdele, ML10CC, MLDireStraits (imported)
-- SONOS-Playlists: SonosMix (automatically show up)
 
-==== Stations (selection)
+==== Stations
 
-- TuneIn: Radio Arabella, B5, Bayern 3, KEXP, hr 3, NDR 2
-- Amazon: Best Of Lovesongs, Pop-Hits, Entspannter Pop, Gute-Laune-Pop, Best of Charts
+- Sonos Radio: Radio Arabella, B5, Bayern 3, KEXP, hr 3, NDR 2
 - Radioplayer: 1A Fitness Hits
 
-==== Album (selection)
+==== Album
 
-- Spotify: 25, x (Deluxe Edition)
-- Amazon: Thriller, 1. HERZ KRAFT WERKE
+- YouTube: Leonard Cohen
 - _Music-Library_: Diamond Life
+- Spotify: 25, x (Deluxe Edition)
 
 ==== Tracks
 
+- YouTube: Blowin' in the Wind
 - _Music-Library_: Angi
-- Napster: Dust in the Wind
-- Amazon: Blowin' in the Wind
 
 == Examples
 
@@ -87,22 +81,16 @@ All items - except SONOS Playlists - have to be added manually.
 image::https://user-images.githubusercontent.com/17273119/225548148-778e3b17-2dae-4cf4-a38c-9759745b95f4.png[universal-general]
 
 
-Can be imported in Node-RED, Import, Examples, universal-general.
-
 === Universal Node - Queue
 
 image::https://user-images.githubusercontent.com/17273119/150777584-e0514608-44e3-43cf-a6e9-6697bc696f29.jpg[universal-queue]
 
-Can be imported in Node-RED, Import, Examples, universal-queue.
 
 === My Sonos Node
 
 image::https://user-images.githubusercontent.com/17273119/150777764-a40061fb-e09a-44f2-ae9e-c57ec4cae794.jpg[mysonos]
 
-Can be imported in Node-RED, Import, Examples, mysonos.
 
 == Examples - complex
-
-Can be imported in Node-RED, Import, Examples
 
 image::https://user-images.githubusercontent.com/17273119/150777886-8b3ad599-ae6f-4ad8-9800-bf1ac3a4c01d.jpg[examples]

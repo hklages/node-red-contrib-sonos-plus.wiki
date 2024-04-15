@@ -9,20 +9,7 @@ Player may be identified by
 - UUID (build from mac address and port with leading 0): `RINCON_${macAddressDigitsOnly}0${port}`
 - the config name (which points to IP address or serial number)
 
-
-|===
-|_SONOS-Playername_|SonosBad                 |SonosWohnzimmer         |SonosKueche             |SonosWintergarten
-
-|configName        |bath_dns                 |your_tvplayer_dns       |your_player_dns         |wintergarden_dns
-|DNS name          |sonosbath.fritz.box      |sonosliving.fritz.box  |sonoskitchen.fritz.box    |sonoswintergarden.fritz.box
-|ip address        |192.168.178.52           |192.168.178.56          |192.168.178.51          |192.168.178.53
-|serial number     |                         |94-9F-3E-C1-3B-99:8     |5C-AA-FD-00-22-36:1     |00-0E-58-FE-3A-EA:5
-|mac address       |                         |94:9F:3E:C1:3B:99       |5C:AA:FD:00:22:36       |00:0E:58:FE:3A:EA
-|UUID              |                         |RINCON_949F3EC13B9901400|RINCON_5CAAFD00223601400|RINCON_000E58FE3AEA01400
-|type              |Era100                   |Beam                    |Play:5                  |Play:3  
-|===
-
-Usually, SonosBad, SonosWohnzimmer, SonosKueche are grouped and coordinator is SonosKueche; SonosWintergarden is power off. There is also a SONOS Roam with ip address 192.168.178.55 and dns name sonosroam.fitz.box for testing.
+See examples
 
 baseUrl is is `http://${ipaddress}:${port}` such as "http://192.168.178.51:1400"
 Caution: for direct access SONOS rejects DNS names - it needs the pure ipv4 address!
