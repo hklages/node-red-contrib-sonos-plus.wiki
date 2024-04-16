@@ -13,7 +13,7 @@ To better understand the example flows, here is some information about my curren
 |serial number     |F0-F6-C1-A4-CE-3C-B      |94-9F-3E-C1-3B-99:8     |5C-AA-FD-00-22-36:1     |B8-E9-37-58-31-C0:A
 |mac address       |F0:F6:C1:A4:CE:3C        |94:9F:3E:C1:3B:99       |5C:AA:FD:00:22:36       |B8:E9:37:58:31:C0
 |UUID              |RINCON_F0F6C1A4CE3C0140  |RINCON_949F3EC13B9901400|RINCON_5CAAFD00223601400|RINCON_B8E9375831C001400
-|type              |Era100                   |Beam                    |Play:5                  | Play:1
+|type              |Era100                   |Beam                    |Play:5                  | Play:3
 |===
 
 Usually, SonosBad, SonosWohnzimmer, SonosKueche are grouped and coordinator is SonosKueche.
