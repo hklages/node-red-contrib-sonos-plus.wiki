@@ -790,7 +790,7 @@ Separates a stereopair of players.
 |in   |payload         |string            |_SONOS-Playername_ of the left player
 |===
 
-==== household.set.alarm
+==== household.set.alarmtime
 
 Sets the start time of a given alarm. 
 
