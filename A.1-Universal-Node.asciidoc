@@ -884,6 +884,19 @@ Become standalone player and leaves any group.
 | in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 |===
 
+==== player.get.balance
+
+Outputs the corresponding value where -20 stands for "+20L" and +20 stands for "+20R".
+
+
+|===
+|In/Out |Property |Type |Description
+
+| in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
+| out  |payload         |number            |corresponding value, range -20 to +20
+|===
+
+
 ==== player.get.bass player.get.subgain player.get.treble
 
 Outputs the corresponding value.
@@ -1056,6 +1069,22 @@ Activates the TV at the given player. If player belongs to group (as joiner) it 
 
 | in   |volume          |string/number-optional|if exist: new volume in range 0 to 100 on given player. If string then REGEX check!
 | in   |playerName      |string-optional       |_SONOS-Playername_, overrules config node player
+|===
+
+==== player.set.balance
+
+Sets device balance to the given values where -20 stands for "+20L" and +20 stands for "+20R".
+
+"-20" means that the sound is only coming from the right channel, "+20" means that the sound is only coming from the left channel. "0" means that the sound is balanced between left and right channel.
+
+Internally SONOS-Players volume left channel (LF) and right channel (RF) are being set. 
+
+
+|===
+|In/Out |Property |Type |Description
+
+| in   |payload         |string/number     |value in range -20 to +20. If string then REGEX check!
+| in   |playerName      |string-optional   |_SONOS-Playername_, overrules config node player
 |===
 
 ==== player.set.bass player.set.subgain player.set.treble
